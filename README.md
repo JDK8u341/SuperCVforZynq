@@ -1,6 +1,6 @@
 # Zynq-7020 生命游戏结构搜索
 
-板上入口是 [LifeSearch.ipynb](LifeSearch.ipynb)。部署示例使用 `/home/xilinx/jupyter_notebooks/LifeSearch`。规则是无限死背景上的 Conway B3/S23。
+在 PYNQ 的 Jupyter 中从仓库根目录打开 [LifeSearch.ipynb](LifeSearch.ipynb)。搜索采用无限死背景上的 Conway B3/S23。
 
 首个阶段性稳定快照见[项目总结](PROJECT_SUMMARY.md)。按任务选择 PYNQ、Ryzen 或 CUDA 可参考[搜索选型建议](SEARCH_GUIDE.md)。桌面统一入口为 `python -m desktop.search`，[查询示例和构建方法](desktop/README.md)。
 
@@ -12,7 +12,7 @@
 | 给定矩形中所有静物或振荡器 | `python3 -m exact.query` 或 `exact/life-exact` | 最小周期、无定子、边界、人口、指定格、左右对称、八连通 |
 | 更大的图样、多时刻约束、任意位置的未知格 | `python3 -m general.search` | 初态固定/自由格、多个时刻的模板与人口、两时刻间的整体平移 |
 
-优化后的 32 通道硬件已上板。常驻会话中，两种四代平移搜索相对本机最快受测 CUDA 分别快 1.40、1.84 倍。全域 256 代闪烁器前驱搜索以 32.849 ms 完成，比同样采用八方向消重的 CUDA 快 1.99 倍。空白 8×8 框内的无定子 P2 可由板上精确搜索器在 79.98 ms 内穷尽。[新实现与完整基准](bench/accelerators/RESULTS.md)
+32 通道优化设计已通过 Zynq-7020 实板验证。常驻会话中，两种四代平移搜索相对受测的最快 CUDA 实现分别快 1.40、1.84 倍。全域 256 代闪烁器前驱搜索以 32.849 ms 完成，比同样采用八方向消重的 CUDA 快 1.99 倍。空白 8×8 框内的无定子 P2 可由板上精确搜索器在 79.98 ms 内穷尽。[新实现与完整基准](bench/accelerators/RESULTS.md)
 
 ## FPGA 数据通路
 
@@ -24,7 +24,7 @@
 
 ## 同板实测
 
-另有本机 Ryzen 7 8745H、RTX 4060 Laptop GPU 与同一块 FPGA 的对照，涵盖 Golly、lifelib、lifealg、Logic Life Search 和专用 CUDA 实现。[桌面多工具实测](bench/desktop/RESULTS.md)
+另有 Ryzen 7 8745H、RTX 4060 Laptop GPU 与 Zynq-7020 FPGA 的对照，涵盖 Golly、lifelib、lifealg、Logic Life Search 和专用 CUDA 实现。[桌面多工具实测](bench/desktop/RESULTS.md)
 
 | 查询 | 种子编号数 | 命中 | FPGA | 双核 NEON | 双核 Golly QuickLife |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -68,14 +68,13 @@ print(search(q, samples=1))
 
 ## 板上命令
 
-通过 SSH 使用 FPGA 时，在 `sudo -i` 后执行以下命令。PYNQ 自带的 Jupyter 内核也能加载硬件。ARM 搜索和 MiniSat 可直接以普通用户运行。
+在 PYNQ 板上的仓库根目录运行以下命令。先激活板卡镜像提供的 PYNQ Python 环境，再用其中的 `python3`。FPGA 查询需要加载位流和访问寄存器的权限，也可在 PYNQ 的 Jupyter 内核运行。ARM 搜索和 MiniSat 可直接以普通用户运行。
 
 ```sh
-cd /home/xilinx/jupyter_notebooks/LifeSearch
-/usr/local/share/pynq-venv/bin/python life_search.py examples/precursor.json --samples 3
-/usr/local/share/pynq-venv/bin/python life_search.py examples/glider.json --engine fpga --samples 1
-/usr/local/share/pynq-venv/bin/python life_search.py examples/oscillator.json --samples 3
-/usr/local/share/pynq-venv/bin/python life_search.py examples/blinker_precursors_256.json --samples 3
+python3 life_search.py examples/precursor.json --samples 3
+python3 life_search.py examples/glider.json --engine fpga --samples 1
+python3 life_search.py examples/oscillator.json --samples 3
+python3 life_search.py examples/blinker_precursors_256.json --samples 3
 ./exact/life-exact --width 8 --height 8 --period 1 --count-only
 ./exact/life-exact --width 3 --height 3 --period 2 --tight
 python3 -m general.search general/gosper_recovery.json --limit 1 --timeout 30
@@ -94,30 +93,31 @@ python3 -m general.search general/gosper_recovery.json --limit 1 --timeout 30
 要保存某项 FPGA 查询的全部命中编号，可运行以下命令。文件每四字节表示一个小端无符号种子编号，原生读取器使用固定的 32 KiB 缓冲区。
 
 ```sh
-/usr/local/share/pynq-venv/bin/python -m fpga.export_ids examples/glider.json gliders.u32
+python3 -m fpga.export_ids examples/glider.json gliders.u32
 ```
 
 ## 重建和核验
 
-板上已经安装编译好的可执行文件。重新构建 ARM 组件可运行 `sh build_arm.sh`。通用求解器使用 Ubuntu armhf 的 MiniSat 包，可通过 `sh general/install_minisat.sh` 安装到本项目内部。
+在 PYNQ 板上构建 ARM 组件可运行 `sh build_arm.sh`。通用求解器使用 Ubuntu armhf 的 MiniSat 包，可通过 `sh general/install_minisat.sh` 安装到本项目内部。
 
 Vivado 2026.1 使用 `fpga/build.tcl` 为 `xc7z020clg484-2` 生成同名 BIT/HWH、布线后时序及利用率报告。运行脚本时提供空的构建目录，临时文件可放在项目之外。寄存器、仿真与周期计算见 [FPGA 设计说明](fpga/README.md)。
 
 ```sh
 python3 -m cpu.check
 python3 exact/check.py ./exact/life-exact --extended
-/usr/local/share/pynq-venv/bin/python bench/check_pl.py
+python3 bench/check_pl.py
 # 运行含导出、ARM、SAT 和 FPGA 的完整实板验收
-/usr/local/share/pynq-venv/bin/python bench/verify.py
+python3 bench/verify.py
 ```
 
 与已有工具的对照采用 Golly QuickLife 的 C++ 内核，版本为 `53bdb74e48cd0792f87a2e3e6a5bb0c5d7d5af0e`。每批在同一无限平面放置最多 1,024 个相互隔离的种子，双核分工。五细胞查询只生成符合人口的组合。所有后端必须给出相同的命中数。可在板上重建并重跑。
 
 ```sh
-git clone https://github.com/AlephAlpha/golly.git /tmp/life-golly
-git -C /tmp/life-golly checkout 53bdb74e48cd0792f87a2e3e6a5bb0c5d7d5af0e
-sh bench/build_quicklife.sh /tmp/life-golly /tmp/quicklife
-/usr/local/share/pynq-venv/bin/python bench/measure.py --quicklife /tmp/quicklife
+work_dir=$(mktemp -d)
+git clone https://github.com/AlephAlpha/golly.git "$work_dir/golly"
+git -C "$work_dir/golly" checkout 53bdb74e48cd0792f87a2e3e6a5bb0c5d7d5af0e
+sh bench/build_quicklife.sh "$work_dir/golly" "$work_dir/quicklife"
+python3 bench/measure.py --quicklife "$work_dir/quicklife"
 ```
 
 ## 许可证

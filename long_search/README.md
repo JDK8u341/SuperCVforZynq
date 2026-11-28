@@ -18,9 +18,10 @@ with session() as accelerator:
 
 24 条通道、100 MHz 的实板实现对全部 33,554,432 个编号计数用时 248.36 ms，七轮暖会话墙钟中位数；命中 1,599,112，编号之和 26,155,588,885,306。板上还在 T=0、1、8、256 验证了较小编号前缀的全部具体输出。用于比较的先前 24 通道固定位流用时 3.636 s。[实测记录](../bench/accelerators/long24.json)
 
-在项目根目录可用 Vivado 和 PYNQ 复测。
+从仓库根目录用 Vivado 生成位流。将 BIT/HWH 放入板上检出的仓库，再用 PYNQ 的 Python 环境运行基准。
 
 ```sh
-vivado -mode batch -source long_search/build.tcl -tclargs /tmp/life-long-build long_search/output 100 24
-/usr/local/share/pynq-venv/bin/python bench/accelerators/measure.py long /tmp/life-long-results.json
+build_dir=$(mktemp -d)
+vivado -mode batch -source long_search/build.tcl -tclargs "$build_dir" long_search/output 100 24
+python3 -m bench.accelerators.measure long life-long-results.json
 ```

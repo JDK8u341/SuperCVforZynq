@@ -15,7 +15,7 @@ gcc -O3 -std=c99 -mcpu=cortex-a9 exact/life_exact.c -o life-exact
 
 ## 搜无定子振荡器
 
-在板上的 `/home/xilinx/jupyter_notebooks/LifeSearch` 中运行以下命令。第一项从整个 8×8 框开始，无需提供活格、人口或图样。搜索得到两个最小周期 2 的初态，分别是 Phoenix 1 的两个相位。第二、三项从部分已知的初态和特征恢复结构，分别返回一个结果。
+在 PYNQ 板上，先在仓库根目录运行 `sh build_arm.sh`，再执行以下查询。第一项从整个 8×8 框开始，无需提供活格、人口或图样。搜索得到两个最小周期 2 的初态，分别是 Phoenix 1 的两个相位。第二、三项从部分已知的初态和特征恢复结构，分别返回一个结果。
 
 ```sh
 ./exact/life-exact --width 8 --height 8 --period 2 --statorless

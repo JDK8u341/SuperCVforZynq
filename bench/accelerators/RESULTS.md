@@ -1,8 +1,8 @@
-# Zynq-7020 与本机 CUDA 的优化后对照
+# Zynq-7020 与 CUDA 的优化后对照
 
 后续复测覆盖无定子 P2、P4 和 P15、静物、一般二周期、通用多时刻查询，以及使用相同反射剪枝的四种第三方演化器。[同算法复测和逐轮数据](retest/RESULTS.md)
 
-2026 年 11 月 28 日实测。板上为 100 MHz 的 Zynq-7020，本机为 Ryzen 7 8745H 和 RTX 4060 Laptop GPU，驱动 621.01、CUDA 12.8。机器完成布局布线后再测桌面 GPU；各 GPU 测试串行执行。每次都重新计算，结果包含完整命中数和命中编号之和。
+2026 年 11 月 28 日实测。板上为 100 MHz 的 Zynq-7020，桌面测试平台为 Ryzen 7 8745H 和 RTX 4060 Laptop GPU，驱动 621.01、CUDA 12.8。机器完成布局布线后再测桌面 GPU；各 GPU 测试串行执行。每次都重新计算，结果包含完整命中数和命中编号之和。
 
 | 完整查询 | 先前通用 FPGA | 本次专用 FPGA | 本次最快 CUDA | 板卡相对 CUDA |
 | --- | ---: | ---: | ---: | ---: |
@@ -22,10 +22,10 @@
 
 通用多时刻搜索在板上组合使用位板、候选人口约束、因果分解和 SAT。四代多时刻飞船查询返回全部 4 份见证并回放的墙钟耗时从 1,769.17 ms 降至 6.108 ms；34 代 Gosper 枪修复从 908.43 ms 降至 56.66 ms。每次重新提交 JSON 并完整计数时，RTX 在这两项分别用 0.1334 ms 和 0.2041 ms，板上分别用 2.049 ms 和 7.239 ms。[通用搜索算法与见证计时](../../general/README.md)
 
-在可独立分解的一代局部观测上，板上的 Cortex-A9 使用组合计数。测试布局有八个独立观测点、72 个真正影响结果的未知初态位。板上和 CUDA 都预先准备坐标，不预计算任何答案；乱序输入 256 个不同的目标位图，每次返回任意精度的完整整数。公开 Python 接口 `plan.count(mask)` 的中位数为板上 **9.836 µs**、CUDA **14.800 µs**。本机 Ryzen 原生 CPU 在同一布局约 **0.2 µs**。板卡优势出现在低延迟单次调用；批量查询和完整 JSON 的对照见详细报告。[相同接口的 CUDA 与 CPU 对照](../../general/BENCHMARK_CUDA.md)
+在可独立分解的一代局部观测上，板上的 Cortex-A9 使用组合计数。测试布局有八个独立观测点、72 个真正影响结果的未知初态位。板上和 CUDA 都预先准备坐标，不预计算任何答案；乱序输入 256 个不同的目标位图，每次返回任意精度的完整整数。公开 Python 接口 `plan.count(mask)` 的中位数为板上 **9.836 µs**、CUDA **14.800 µs**。受测的 Ryzen CPU 在同一布局约 **0.2 µs**。板卡优势出现在低延迟单次调用；批量查询和完整 JSON 的对照见详细报告。[相同接口的 CUDA 与 CPU 对照](../../general/BENCHMARK_CUDA.md)
 
 ## 复测
 
 板上入口为项目根目录的 `LifeSearch.ipynb`。常驻四代计数使用 `fpga_optimized.search.session` 和 `prepare_count`，长任务使用 `long_symmetric.search.session`。要求取得样例时，额外的编号回读、排序、稀疏回放时间依样例数而变。通用种子查询 `life_search.search(..., engine="auto")` 会按特征选择已安装的实现。
 
-本机长查询复测使用 `bench/desktop/cuda/build.cmd` 编译 CUDA 程序，向 `bench/desktop/run_workers.py` 指定 `--workers 1 --warmup-ms 250 --repeats 9 --job 33554432:256`。环境变量 `LIFE_CUDA_D4=1` 选择八方向消重，`LIFE_CUDA_TRANSPOSE=1` 选择转置消重，均未设置时逐号扫描。选择一个变体后再启动工作进程。[CUDA 实现](../desktop/cuda/search.cu) · [D4 的四方向越界历史](../desktop/cuda/d4.cuh)
+桌面长查询复测使用 `bench/desktop/cuda/build.cmd` 编译 CUDA 程序，向 `bench/desktop/run_workers.py` 指定 `--workers 1 --warmup-ms 250 --repeats 9 --job 33554432:256`。环境变量 `LIFE_CUDA_D4=1` 选择八方向消重，`LIFE_CUDA_TRANSPOSE=1` 选择转置消重，均未设置时逐号扫描。选择一个变体后再启动工作进程。[CUDA 实现](../desktop/cuda/search.cu) · [D4 的四方向越界历史](../desktop/cuda/d4.cuh)

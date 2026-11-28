@@ -5,8 +5,9 @@
 在 Linux 项目根目录构建并运行。参数依次为种子编号上界（不含）、查询号 256、分片编号、总进程数。
 
 ```sh
-bash bench/desktop/native/build.sh
-"$HOME/.cache/supercv-desktop/native-t256" 33554432 256 0 1
+work_dir=$(mktemp -d)
+bash bench/desktop/native/build.sh "$work_dir/native-t256"
+"$work_dir/native-t256" 33554432 256 0 1
 ```
 
 每个进程独立分配交错的 4096 个种子区块，汇总计数及命中编号的 64 位和。`eligible` 是此分片实际扫描的初态数。设置 `LIFE_BENCH_PERSIST=1` 后，程序发送 `READY`。每行 `GO` 会执行完整分片并输出一行 JSON，标准输入结束时退出。这是项目自身的 CPU 参考实现。

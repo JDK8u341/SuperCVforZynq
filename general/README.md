@@ -8,7 +8,7 @@ python3 -m general.search general/multitime_glider.json --count-only
 python3 -m general.check --native-checks
 ```
 
-默认 `--engine auto` 会根据特征与搜索空间选择算法。板上已编译原生引擎。重建使用 `sh general/build.sh`，Windows 可以在装有 Clang 的终端运行 `general\build_windows.cmd`。大规模集中约束可走原有 MiniSat 路径。使用 `--engine sat` 或指定 `--solver /path/to/minisat` 可复测 SAT。安装板上 MiniSat 使用 `sh general/install_minisat.sh`。
+默认 `--engine auto` 会根据特征与搜索空间选择算法。在 Linux 或 PYNQ 上，构建原生引擎使用 `sh general/build.sh`，Windows 可以在装有 Clang 的终端运行 `general\build_windows.cmd`。大规模集中约束可走原有 MiniSat 路径。使用 `--engine sat` 或指定 `--solver /path/to/minisat` 可复测 SAT。安装板上 MiniSat 使用 `sh general/install_minisat.sh`。
 
 ## 搜索算法
 
@@ -51,7 +51,7 @@ batch.run()
 print([batch.value(i) for i in range(8)])
 ```
 
-`batch.templates` 为可复用的 uint64 输入缓冲区，`batch.counts` 以每个结果 `batch.words` 个小端 32 位字输出精确整数。单个批对象一次只承载一个调用。需要独立常驻原生进程时使用 `with LocalCounterService(spec) as service:`，在上下文内调用 `service.count(mask)`，类位于 `general.local_service`。CPU 版二进制由 `general/build.sh` 在本机编译。上下文退出时关闭子进程。
+`batch.templates` 为可复用的 uint64 输入缓冲区，`batch.counts` 以每个结果 `batch.words` 个小端 32 位字输出精确整数。单个批对象一次只承载一个调用。需要独立常驻原生进程时使用 `with LocalCounterService(spec) as service:`，在上下文内调用 `service.count(mask)`，类位于 `general.local_service`。CPU 版二进制由 `general/build.sh` 编译。上下文退出时关闭子进程。
 
 板上安装了 CPython 扩展，一代独立局部观测的 `plan.count(mask)` 可直接由动态位掩码返回 Python 任意精度整数。各运行入口的参数与 CUDA 实测见 [板卡与 RTX 4060 对照](BENCHMARK_CUDA.md)。
 
@@ -84,7 +84,7 @@ SAT 后端把每代可能出现活细胞的有限邻域展开为计数及布尔�
 
 ## Zynq-7020 ARM 实测
 
-同一块板上各预热一次，原有 SAT 路径取三轮中位数，原生位板取十一轮。启动 Python 后测量整个查询调用，含生成计划、搜索、构造坐标列表及独立稀疏重放。两种引擎返回的全部坐标逐项一致。[板上原始数据](benchmark_zynq.json) · [本机 x86 对照](benchmark_x86.json)
+同一块板上各预热一次，原有 SAT 路径取三轮中位数，原生位板取十一轮。启动 Python 后测量整个查询调用，含生成计划、搜索、构造坐标列表及独立稀疏重放。两种引擎返回的全部坐标逐项一致。[板上原始数据](benchmark_zynq.json) · [桌面 x86 对照](benchmark_x86.json)
 
 | 任意特征 JSON 查询 | 全部命中 | 原有 SAT | 新位板 | 倍率 |
 | --- | ---: | ---: | ---: | ---: |

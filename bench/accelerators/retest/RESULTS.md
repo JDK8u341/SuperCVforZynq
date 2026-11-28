@@ -1,6 +1,6 @@
 # Zynq-7020、RTX 4060 Laptop 与 Ryzen 7 8745H 搜索实测
 
-2026 年 11 月 28 日在 PYNQ 和本机重新计时。三项专用 FPGA 查询比本轮最快 CUDA 分别快 **1.40、1.85、1.96 倍**。无定子和通用精确搜索目前在板上的 Cortex-A9 执行。六项精确搜索中 RTX 均快于板上 ARM，Ryzen 单核在两项无定子 P2 盲搜中最快。所有时间均为墙钟。表中精确搜索和桌面演化器都计入将结果送回调用方的时间。
+2026 年 11 月 28 日在 PYNQ 和桌面测试平台上重新计时。三项专用 FPGA 查询比本轮最快 CUDA 分别快 **1.40、1.85、1.96 倍**。无定子和通用精确搜索目前在板上的 Cortex-A9 执行。六项精确搜索中 RTX 均快于板上 ARM，Ryzen 单核在两项无定子 P2 盲搜中最快。所有时间均为墙钟。表中精确搜索和桌面演化器都计入将结果送回调用方的时间。
 
 ## 四代平移
 
@@ -72,11 +72,15 @@ P2 无定子搜索同时约束 A→B 和 B→A，每格取空、仅 A、仅 B �
 
 ## 复测
 
-在 PYNQ 项目根目录可直接运行已部署的同源码基准。脚本会打印六项时间，并在输出 JSON 中保存每轮时间、所有无定子初态及板上正式 CLI 对照。
+在 PYNQ 板上的仓库根目录，先构建原生组件和基准程序。使用板卡镜像提供的 Python 环境运行基准。脚本会打印六项时间，并在输出 JSON 中保存每轮时间、所有无定子初态及板上正式 CLI 对照。
 
 ```sh
-cd /home/xilinx/jupyter_notebooks/LifeSearch
-python3 bench/accelerators/bench_exact_matched.py bench/accelerators/exact-matched-arm /tmp/exact-rerun.json --label Cortex-A9 --oracle exact/life-exact --repeats 15
+sh build_arm.sh
+work_dir=$(mktemp -d)
+c++ -O3 -std=c++17 -mcpu=cortex-a9 -x c++ bench/accelerators/exact_matched.cu \
+  -o "$work_dir/exact-matched-arm"
+python3 bench/accelerators/bench_exact_matched.py "$work_dir/exact-matched-arm" \
+  exact-rerun.json --label Cortex-A9 --oracle exact/life-exact --repeats 15
 ```
 
 Windows 的 CUDA 对照使用仓库内的批处理构建，要求 CUDA 12.8 和 VS 2022 C++ 工具。在项目根目录运行以下命令，之后用同一个 Python 计时器读取二进制程序的完整回答。

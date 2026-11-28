@@ -1,6 +1,6 @@
 # ARM 搜索后端
 
-此后端接受与 FPGA 搜索器相同的 `Query`，对相同的种子 ID 序列计数。两个 ARM 核共享只读配置，各自搜索一段连续的序列，输出按原始查询顺序合并。Python 通过 `ctypes.CDLL` 调用本机代码，C 函数运行期间释放 GIL。
+此后端接受与 FPGA 搜索器相同的 `Query`，对相同的种子 ID 序列计数。两个 ARM 核共享只读配置，各自搜索一段连续的序列，输出按原始查询顺序合并。Python 通过 `ctypes.CDLL` 调用原生 C 代码，C 函数运行期间释放 GIL。
 
 ```sh
 gcc -O3 -std=c99 -mcpu=cortex-a9 -mfpu=neon -mfloat-abi=hard -shared -fPIC cpu/life_cpu.c -o cpu/liblife_cpu.so

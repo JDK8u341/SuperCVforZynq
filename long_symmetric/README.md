@@ -14,11 +14,12 @@ Vivado 2026.1 可复用项目的 Zynq PS、总线和时钟脚本。生成器在�
 
 ```sh
 python3 long_symmetric/check.py
-cc -O3 -march=native -std=c99 -fopenmp long_symmetric/model.c -o /tmp/long-orbit-model
-/tmp/long-orbit-model 33554432 256
+work_dir=$(mktemp -d)
+cc -O3 -march=native -std=c99 -fopenmp long_symmetric/model.c -o "$work_dir/long-orbit-model"
+"$work_dir/long-orbit-model" 33554432 256
 ```
 
-CPU 核对程序使用原有位板演化器，独立计算每个通道的结果和时钟数。额外的 RTL 仿真 `tb.sv` 使用 `check.py --output wanted.txt` 输出的独立命中清单，在每个暂停握手上检查编号、计数及编号和。项目根目录中运行 `/usr/local/share/pynq-venv/bin/python -m long_symmetric.benchmark` 可复测板载计时和抽样见证。
+CPU 核对程序使用原有位板演化器，独立计算每个通道的结果和时钟数。额外的 RTL 仿真 `tb.sv` 使用 `check.py --output wanted.txt` 输出的独立命中清单，在每个暂停握手上检查编号、计数及编号和。从仓库根目录用 PYNQ 的 Python 环境运行 `python3 -m long_symmetric.benchmark` 可复测板载计时和抽样见证。
 
 板载计数驱动直接通过一组有序的 MMIO 写读提交任务并收回 32 个通道的计数和编号校验和。重建该可选驱动可在 ARM 上执行 `gcc -O3 -std=c99 -mcpu=cortex-a9 -mfpu=neon -mfloat-abi=hard -fPIC -shared long_symmetric/mmio.c -o long_symmetric/liborbit.so`。样例捕获使用 PYNQ 的 MMIO 和显式握手，每个返回编号都会通过独立回放。
 

@@ -5,11 +5,12 @@
 在 x86-64 Linux 或 WSL2 的项目根目录中构建。使用与板上基准相同的 Golly 源码版本。
 
 ```sh
-git clone https://github.com/AlephAlpha/golly.git /tmp/golly-source
-git -C /tmp/golly-source checkout 53bdb74e48cd0792f87a2e3e6a5bb0c5d7d5af0e
-sh bench/desktop/golly/build.sh /tmp/golly-source /tmp/golly-search
-/tmp/golly-search quicklife 1048576 0 0 1
-/tmp/golly-search hashlife 33554432 5 0 1
+work_dir=$(mktemp -d)
+git clone https://github.com/AlephAlpha/golly.git "$work_dir/golly"
+git -C "$work_dir/golly" checkout 53bdb74e48cd0792f87a2e3e6a5bb0c5d7d5af0e
+sh bench/desktop/golly/build.sh "$work_dir/golly" "$work_dir/golly-search"
+"$work_dir/golly-search" quicklife 1048576 0 0 1
+"$work_dir/golly-search" hashlife 33554432 5 0 1
 ```
 
 参数依次为引擎名、种子编号上界（不含）、人口筛选、分片编号、分片总数和可选的批大小。人口参数 0 枚举所有非空种子；参数 5 用组合数定位分片起点，再按编号递增枚举恰有五个活格的种子。多核运行时同时启动分片 0 到 N−1，测量所有分片完成的墙钟时间。各分片的 `hits`、`sum_ids` 和 `evolved` 可以相加，`xor_ids` 可以按位异或。

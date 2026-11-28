@@ -3,10 +3,11 @@
 从源码构建通用位流需要 Vivado 2026.1。脚本默认目标为 `xc7z020clg484-2`，采用已验证的 100 MHz、24 通道配置，将 BIT/HWH 输出到 `fpga/output`。从仓库根目录运行，选择一个空的构建目录。
 
 ```sh
-vivado -mode batch -source fpga/build.tcl -tclargs /tmp/life-base-build
+build_dir=$(mktemp -d)
+vivado -mode batch -source fpga/build.tcl -tclargs "$build_dir"
 ```
 
-板上部署的镜像在 100 MHz 下同时搜索 24 个候选。每条通道对外使用 16×16 坐标，内部只存储并演化中央 14×14 个元胞。每行先并行计算横向三个元胞的二位计数，上下三行复用这些结果。九宫格含中心元胞，因此下一代存活的条件是九格合计为 3，或中心存活且合计为 4。
+实板验证的位流在 100 MHz 下同时搜索 24 个候选。每条通道对外使用 16×16 坐标，内部只存储并演化中央 14×14 个元胞。每行先并行计算横向三个元胞的二位计数，上下三行复用这些结果。九宫格含中心元胞，因此下一代存活的条件是九格合计为 3，或中心存活且合计为 4。
 
 外圈 60 个位置用于检验有限棋盘与无限空白平面的演化是否一致。初态外圈存在活元胞时，立即淘汰候选。如果当前外圈为空，下一代在边上新生的充要条件是紧邻这条边的内侧行或列存在连续三个活元胞。四个外角不可能新生。硬件每代检查四侧，并记住曾触边的候选。模板若要求外圈存在活元胞便无法命中。平移后若有目标元胞落在外圈，周期比较也会失败。
 
@@ -53,7 +54,7 @@ vivado -mode batch -source fpga/build.tcl -tclargs /tmp/life-base-build
 
 上板程序可通过寄存器核对时钟数，再除以实际频率得到内核时间。读取命中、主机配置及 MMIO 的时间应计入端到端吞吐量。
 
-已部署的 24 通道镜像启用了重叠加载和零位移最小周期过滤。100 MHz 实现占用器件 72.59% 的 Slice LUT，布线后建立和保持余量分别为 +0.751 ns 和 +0.066 ns。该镜像通过 40 项实板 AXI 查询及下述三项全域计数。
+实板验证的 24 通道位流启用了重叠加载和零位移最小周期过滤。100 MHz 实现占用器件 72.59% 的 Slice LUT，布线后建立和保持余量分别为 +0.751 ns 和 +0.066 ns。该镜像通过 40 项实板 AXI 查询及下述三项全域计数。
 
 SystemVerilog 测试覆盖全部 512 种九宫格，另外通过完整 AXI 接口比较逐元胞参考模型的 20 项任务 / 133 个候选，覆盖滑翔机、闪烁器、最小周期、平移、边界、模板、命中握手和计数。可在项目根目录运行（例为 24 通道）。
 
@@ -65,20 +66,22 @@ vvp tb
 可选差分测试将紧凑内核与保留全部 256 个元胞的参考 RTL 逐拍比较。2,172 项任务覆盖初态外圈、邻边三连新生、平移到外圈及随机掩码和上下文。
 
 ```sh
-iverilog -g2012 -s diff -o /tmp/life_diff fpga/tests/full.v fpga/life_lane.v fpga/tests/diff.sv
-vvp /tmp/life_diff
+work_dir=$(mktemp -d)
+iverilog -g2012 -s diff -o "$work_dir/life_diff" fpga/tests/full.v fpga/life_lane.v fpga/tests/diff.sv
+vvp "$work_dir/life_diff"
 ```
 
 `test_census.c` 提供独立的完整域计数。它以每个 5×5 种子为初态，第一代使用 7×7，第二代使用 9×9，包含原种子框外的全部新生位置。取 T=0、活细胞数至少为 1、无位移、无模板时，33,554,432 个候选（空图案因人口被排除）有 416 个 P1 命中、560 个 P2 重现、144 个最小周期为 2 的命中。平移、旋转、镜像和不同相位均按各自初态编号计数。可在 Linux 或 WSL 的项目根目录复算。
 
 ```sh
-cc -std=c99 -O3 fpga/test_census.c -o /tmp/life_census
-/tmp/life_census
+work_dir=$(mktemp -d)
+cc -std=c99 -O3 fpga/test_census.c -o "$work_dir/life_census"
+"$work_dir/life_census"
 ```
 
 ## 导出全部命中
 
-在板上项目根目录编译本机采集库，再运行导出命令。目标路径必须是新文件。
+在板上项目根目录编译原生采集库，再运行导出命令。目标路径必须是新文件。
 
 ```sh
 cc -std=c99 -O3 -fPIC -shared fpga/capture.c -o fpga/libcapture.so

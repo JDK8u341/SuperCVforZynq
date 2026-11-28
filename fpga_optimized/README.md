@@ -36,17 +36,18 @@ with session() as pl:
 生成器需 Python 3.10 以上。按实际须构建的通道数传入 `--lanes 16` 或 `--lanes 32`。使用空构建目录。
 
 ```sh
-python fpga_optimized/generate.py /tmp/p4-build/rtl --lanes 32
-vivado -mode batch -source fpga_optimized/build.tcl -tclargs /tmp/p4-build fpga_optimized/output
-iverilog -g2012 -s tb -o /tmp/p4-test /tmp/p4-build/rtl/design.v fpga_optimized/tb.sv
-vvp /tmp/p4-test
+build_dir=$(mktemp -d)
+python3 fpga_optimized/generate.py "$build_dir/rtl" --lanes 32
+vivado -mode batch -source fpga_optimized/build.tcl -tclargs "$build_dir" fpga_optimized/output
+iverilog -g2012 -s tb -o "$build_dir/p4-test" "$build_dir/rtl/design.v" fpga_optimized/tb.sv
+vvp "$build_dir/p4-test"
 ```
 
-在板上执行 `sh fpga_optimized/build_arm.sh` 构建原生驱动、Python 计数绑定和常驻测量程序。实板校验会核对 48 组人口、窗口尺寸及方向的全部见证，另含固定格、掩码别名、空态、大计数、步长和区间回绕的 6 组回归。
+在 PYNQ 的 Python 环境中，从仓库根目录执行 `sh fpga_optimized/build_arm.sh` 构建原生驱动、Python 计数绑定和常驻测量程序。实板校验会核对 48 组人口、窗口尺寸及方向的全部见证，另含固定格、掩码别名、空态、大计数、步长和区间回绕的 6 组回归。
 
 ```sh
-PYTHONPATH=. /usr/local/share/pynq-venv/bin/python -m fpga_optimized.bench_board bench/desktop/results/board.json /tmp/p4.json --reload
-PYTHONPATH=. /usr/local/share/pynq-venv/bin/python -m fpga_optimized.latency_board /tmp/p4_latency.json
+python3 -m fpga_optimized.bench_board bench/desktop/results/board.json p4-results.json --reload
+python3 -m fpga_optimized.latency_board p4-latency.json
 ```
 
 相同四代查询的 CUDA Python 对照直接绑定已有的 CUDA 内核。用 Visual Studio x64 开发者环境和 CUDA 12.8 编译后，在项目根目录运行。结果中 `native_seconds` 包含计数清零、kernel 启动、同步和结果回传，`wall_seconds` 还包含 Python 调用和返回。

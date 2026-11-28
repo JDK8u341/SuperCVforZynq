@@ -1,6 +1,6 @@
-# Zynq-7020 与本机生命游戏搜索基准
+# Zynq-7020 与桌面生命游戏搜索基准
 
-2026 年 11 月 28 日在用户的 PYNQ 板和 Ryzen 7 8745H 笔记本上实测。三项查询中，本机 RTX 4060 Laptop GPU 的用时最短。四代密集搜索中，FPGA 以 2.997 ms 完成，速度是桌面 Golly QuickLife 的 29.8 倍。Windows 原生 lifealg 用时 1.528 ms，专用 CUDA 用时 0.308 ms。
+2026 年 11 月 28 日在 Zynq-7020 PYNQ 和搭载 Ryzen 7 8745H 的桌面测试平台上实测。三项查询中，RTX 4060 Laptop GPU 的用时最短。四代密集搜索中，FPGA 以 2.997 ms 完成，速度是桌面 Golly QuickLife 的 29.8 倍。Windows 原生 lifealg 用时 1.528 ms，专用 CUDA 用时 0.308 ms。
 
 ## 四代平移搜索
 
@@ -50,16 +50,18 @@ LLS 使用独立命令行全解流程，表中取三次完整启动的中位数�
 ## 运行环境与复测
 
 - Windows 11 专业版 build 26200，Ryzen 7 8745H，8 核 16 线程，系统可见内存约 15.3 GiB。Windows CPU 对照使用 Clang 22.1.8 构建原生 x64 程序。RTX 4060 Laptop GPU 有 8,188 MiB 显存，驱动 621.01，CUDA 12.8.93，目标 sm_89。
-- 本机 WSL2 使用 Ubuntu 22.04.5、内核 6.6.87.2、GCC 11.4.0，现有配置向虚拟机提供 6 核 12 线程。原生 Windows 和 WSL2 的结果同时受编译器、调度和可用核心数影响。
+- WSL2 测试环境 使用 Ubuntu 22.04.5、内核 6.6.87.2、GCC 11.4.0，为虚拟机分配了 6 核 12 线程。原生 Windows 和 WSL2 的结果同时受编译器、调度和可用核心数影响。
 - PYNQ 2.7.0，Zynq-7020，PL 实测 99.999999 MHz。三组计数分别消耗 218,457、6,990,512、363,506,522 个 PL 活动时钟。位流 SHA-256 为 `cd22d028153974dd3c3c75b901388bd0ed4321959a359377907d69dfafbe0b24`。
 - QuickLife、HashLife、lifelib 和 lifealg 使用固定版本的上游演化内核，专门编写的适配器负责批量装填、分片及特征匹配。LLS 直接运行上游命令行。CUDA 和长查询 CPU 行均为本项目实现。构建说明见 [Golly](golly/README.md)、[lifelib](lifelib/README.md)、[lifealg](lifealg/README.md)、[Logic Life Search](lls/README.md)、[CUDA](cuda/README.md) 和 [CPU 位板](native/README.md)。
 
 例如，在项目根目录构建 lifelib 后，可用以下命令复测同一组短查询。
 
 ```sh
-python3 bench/desktop/run_workers.py --engine lifelib --binary /var/tmp/supercv-desktop-lifelib \
+work_dir=$(mktemp -d)
+LIFELIB_SOURCE="$work_dir/lifelib" sh bench/desktop/lifelib/build.sh "$work_dir/lifelib-search"
+python3 bench/desktop/run_workers.py --engine lifelib --binary "$work_dir/lifelib-search" \
   --workers 6 12 --warmup-ms 250 --repeats 51 --job 1048576:0 --job 33554432:5 \
-  --out /tmp/lifelib-steady.json
+  --out "$work_dir/lifelib-steady.json"
 ```
 
-板上使用已部署的项目目录和 PYNQ Python 运行 [board.py](board.py)。传入 `--project /home/xilinx/jupyter_notebooks/LifeSearch --steady-short` 执行四代稳态测试，省略 `--steady-short` 执行全部查询及完整编号导出校验。
+在 PYNQ 的 Python 环境中，从仓库根目录运行 [board.py](board.py)。传入 `--steady-short` 执行四代稳态测试，省略 `--steady-short` 执行全部查询及完整编号导出校验。

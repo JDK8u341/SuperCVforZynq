@@ -1,6 +1,6 @@
 # Ryzen 和 CUDA 生命游戏搜索工具
 
-先按文末命令把所需的 Ryzen 或 CUDA 后端构建到 `desktop/bin`。在项目根目录运行 `python -m desktop.search`，Windows 也可使用 `.\desktop\search.ps1`。PowerShell 入口会查找 `LIFE_PYTHON`、PATH 中的 Python 或本机 Codex Python。两个后端共用查询格式，已有的 PYNQ 查询文件可以直接复用。Python 3.8 或更新版本即可运行，无需安装 Python 第三方包。选择依据和完整测量条件见[搜索选型建议](../SEARCH_GUIDE.md)。
+先按文末命令把所需的 Ryzen 或 CUDA 后端构建到 `desktop/bin`。在项目根目录运行 `python -m desktop.search`，Windows 也可使用 `.\desktop\search.ps1`。PowerShell 入口默认使用 PATH 中的 Python，也可通过 `LIFE_PYTHON` 指定解释器。两个后端共用查询格式，已有的 PYNQ 查询文件可以直接复用。Python 3.8 或更新版本即可运行，无需安装 Python 第三方包。选择依据和完整测量条件见[搜索选型建议](../SEARCH_GUIDE.md)。
 
 ## 运行
 
@@ -27,7 +27,7 @@ python -m desktop.search seed examples/blinker_precursors_256.json --backend cud
 | 命令 | 输入与输出 | 后端适用范围 |
 |---|---|---|
 | `exact` | [矩形与周期 JSON](../exact/README.md)，逐行 JSON 返回完整位图和末尾汇总。可用 `--count-only` 或 `--limit N` | Ryzen 支持整个原生查询格式，含人口、连通、对称和边界。CUDA 支持下述紧凑搜索 |
-| `general` | [多时刻约束 JSON](../general/README.md)，一个 JSON 对象返回 `hits`、`solutions`、`exhaustive`。默认返回全部解，支持 `--count-only`、`--limit N`、`--timeout 秒` | 两端共用因果分解与独立回放。CUDA 紧凑位板每个分量最多 30 个相关未知格，并要求位板与快照能放进每块约 48 KiB 的共享内存。Ryzen 可用 `--solver` 指向本机 MiniSat 作 SAT 搜索 |
+| `general` | [多时刻约束 JSON](../general/README.md)，一个 JSON 对象返回 `hits`、`solutions`、`exhaustive`。默认返回全部解，支持 `--count-only`、`--limit N`、`--timeout 秒` | 两端共用因果分解与独立回放。CUDA 紧凑位板每个分量最多 30 个相关未知格，并要求位板与快照能放进每块约 48 KiB 的共享内存。Ryzen 可用 `--solver` 指向已安装的 MiniSat 作 SAT 搜索 |
 | `seed` | [5×5 种子编号查询 JSON](../README.md)，返回完整命中数。CUDA 和 Ryzen 的 D4 前驱还返回 `sum_ids`。Ryzen 可用 `--samples N` 返回重放过的样本，`--workers N` 调整线程数 | Ryzen 通用位板接受完整种子格式，匹配的三活格 P2 前驱计数会使用并行 D4 后端。CUDA 支持下述两个四代域和三活格 P2 前驱 |
 | `local` | 用 `--masks masks.json` 提交非空整数数组。返回每个模板的完整整数计数和位序 `sites` | 适用于第 1 代的 1–64 个独立观测点，各点依赖的初态未知格不能重叠 |
 
@@ -39,7 +39,7 @@ CUDA 的 `seed` 支持 5×4 全部非空种子和 5×5 恰有五活格的四代�
 
 ## 在 Python 中复用
 
-通用搜索可以在同一个进程中复用 CUDA 扫描器，节省反复启动进程的时间。下面的 `binary()` 会按操作系统找到本机已构建的动态库。
+通用搜索可以在同一个进程中复用 CUDA 扫描器，节省反复启动进程的时间。下面的 `binary()` 会按操作系统选择对应平台的动态库。
 
 ```python
 import json
