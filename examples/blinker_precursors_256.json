@@ -1,0 +1,7 @@
+{
+  "transient": 256,
+  "period": 2,
+  "primitive": true,
+  "min_pop": 3,
+  "max_pop": 3
+}

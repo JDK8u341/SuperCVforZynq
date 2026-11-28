@@ -1,0 +1,252 @@
+{
+  "measured_utc": "2026-11-28T13:43:43.689426+00:00",
+  "bitstream_sha256": "cd22d028153974dd3c3c75b901388bd0ed4321959a359377907d69dfafbe0b24",
+  "handoff_sha256": "82230ab55932035ae8915264788532a80cc22f771acba8ae2437a563067ea23d",
+  "pl": {
+    "jobs": 40,
+    "seed_cases": 1005,
+    "matches": 309,
+    "lanes": 24,
+    "fclk_mhz": 99.999999,
+    "full_seed_census": {
+      "p1": {
+        "engine": "fpga",
+        "processed": 33554432,
+        "hits": 416,
+        "lanes": 24,
+        "clock_mhz": 99.999999,
+        "active_cycles": 5592410,
+        "batch_seconds": 0.05662386099993455,
+        "candidates_per_second": 592584670.268931
+      },
+      "p2": {
+        "engine": "fpga",
+        "processed": 33554432,
+        "hits": 560,
+        "lanes": 24,
+        "clock_mhz": 99.999999,
+        "active_cycles": 5592410,
+        "batch_seconds": 0.05664393000006385,
+        "candidates_per_second": 592374716.9372283
+      },
+      "p2_primitive": {
+        "engine": "fpga",
+        "processed": 33554432,
+        "hits": 144,
+        "lanes": 24,
+        "clock_mhz": 99.999999,
+        "active_cycles": 5592410,
+        "batch_seconds": 0.05661967400010326,
+        "candidates_per_second": 592628491.6430074
+      }
+    },
+    "result": "pass"
+  },
+  "export": {
+    "result": "pass",
+    "dense_ids": 24583,
+    "sparse_ids": 3,
+    "abort_recovery": true
+  },
+  "exact_8x8": {
+    "type": "summary",
+    "solutions": 4782724,
+    "row_candidates": 6141128,
+    "cache_hits": 145221,
+    "row_queries": 968050,
+    "memo_hits": 2064719,
+    "cpu_seconds": 4.532885,
+    "exhaustive": true,
+    "stop": "complete"
+  },
+  "gosper_recovery": {
+    "solutions": [
+      {
+        "seed": [
+          [
+            24,
+            0
+          ],
+          [
+            22,
+            1
+          ],
+          [
+            24,
+            1
+          ],
+          [
+            12,
+            2
+          ],
+          [
+            13,
+            2
+          ],
+          [
+            20,
+            2
+          ],
+          [
+            21,
+            2
+          ],
+          [
+            34,
+            2
+          ],
+          [
+            35,
+            2
+          ],
+          [
+            11,
+            3
+          ],
+          [
+            15,
+            3
+          ],
+          [
+            20,
+            3
+          ],
+          [
+            21,
+            3
+          ],
+          [
+            34,
+            3
+          ],
+          [
+            35,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            10,
+            4
+          ],
+          [
+            16,
+            4
+          ],
+          [
+            20,
+            4
+          ],
+          [
+            21,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            14,
+            5
+          ],
+          [
+            16,
+            5
+          ],
+          [
+            17,
+            5
+          ],
+          [
+            22,
+            5
+          ],
+          [
+            24,
+            5
+          ],
+          [
+            10,
+            6
+          ],
+          [
+            16,
+            6
+          ],
+          [
+            24,
+            6
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            15,
+            7
+          ],
+          [
+            12,
+            8
+          ],
+          [
+            13,
+            8
+          ]
+        ],
+        "free_live": [
+          [
+            14,
+            5
+          ],
+          [
+            22,
+            1
+          ]
+        ],
+        "verified": true
+      }
+    ],
+    "hits": 1,
+    "exhaustive": true,
+    "stop": "complete",
+    "horizon": 34,
+    "free_cells": 4,
+    "variables": 5,
+    "clauses": 17,
+    "seconds": 0.9189268790005372
+  },
+  "exact_crosscheck": [
+    "1x1 p1 {} => 0",
+    "2x3 p1 {} => 2",
+    "3x3 p1 {} => 11",
+    "3x3 p2 {} => 2",
+    "3x3 p3 {} => 0",
+    "3x3 p4 {} => 0",
+    "4x3 p2 {} => 4",
+    "3x4 p2 {} => 4",
+    "4x3 p1 {'tight': True, 'only_connected': True} => 1",
+    "3x4 p1 {'tight': True, 'pins_on': [(0, 1)], 'population': 5} => 0",
+    "3x4 p2 {'pins_on': [(1, 1)], 'pins_off': [(0, 0)], 'symmetry': True, 'population': 3} => 3",
+    "3x3 p4 {'any_period': True, 'tight': True} => 9",
+    "4x4 p1 {} => 82",
+    "4x4 p2 {} => 24",
+    "All exhaustive comparisons passed."
+  ],
+  "arm_crosscheck": "Passed native/scalar-oracle comparisons and full 25-bit glider count.",
+  "sat_crosscheck": "Passed SAT/brute-force seed-set comparisons, gun emission replay, limit and timeout checks."
+}

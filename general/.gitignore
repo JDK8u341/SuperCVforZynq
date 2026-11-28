@@ -1,0 +1,10 @@
+/libbitboard.so
+/bitboard.dll
+/bitboard.lib
+/bitboard.exp
+/life-local
+/life-local.exe
+/_local_native.so
+/_local_native.pyd
+/_local_native.lib
+/_local_native.exp

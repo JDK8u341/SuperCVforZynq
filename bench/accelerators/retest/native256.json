@@ -1,0 +1,52 @@
+{
+  "engine": "native",
+  "binary": "native-t256",
+  "sha256": "5168e25e9126e7e3d1f0b65cd3eda3be0365fafe2b9be3b725bd9f1adb4b8a6d",
+  "prefix": [],
+  "measured_utc": "2026-11-28T15:18:27.922443+00:00",
+  "machine": "x86_64",
+  "kernel": "6.6.87.2-microsoft-standard-WSL2",
+  "python": "3.10.12",
+  "online_cpus": 12,
+  "warmup_ms": 0,
+  "repeats": 3,
+  "results": [
+    {
+      "count": 33554432,
+      "population": 256,
+      "workers": 12,
+      "warmup_rounds": 1,
+      "eligible": 33554432,
+      "hits": 1599112,
+      "sum_ids": 26155588885306,
+      "wall_seconds": [
+        2.1481642880000003,
+        2.118548778,
+        2.1021547540000003
+      ],
+      "max_worker_seconds": [
+        2.147854406,
+        2.118267159,
+        2.101927621
+      ],
+      "median_wall_seconds": 2.118548778,
+      "median_max_worker_seconds": 2.118267159
+    }
+  ],
+  "warmups": 1,
+  "allowed_cpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "cpu_model": "AMD Ryzen 7 8745H with Radeon 780M Graphics"
+}

@@ -1,0 +1,243 @@
+{
+  "measured_utc": "2026-11-28T14:56:54.097461+00:00",
+  "bitstream_sha256": "93d17e963b0f3997acc1c582fa74669083a227ef8db06a0b72af7e579e5facf5",
+  "timing_scope": "Wall clock around warmed run including AXI start, completion, per-lane counts and checksums; sampled replay measured separately.",
+  "queries": [
+    {
+      "count": 8192,
+      "horizon": 7,
+      "hits": 243,
+      "sum_ids": 1004856,
+      "active_cycles": 526892,
+      "warmup_wall_seconds": 0.005911520000154269,
+      "wall_seconds": [
+        0.005566492000070866,
+        0.005514250000487664,
+        0.005556461999731255,
+        0.005517055000382243,
+        0.005522904999452294,
+        0.005500540000866749,
+        0.005536292999750003,
+        0.005505582999830949,
+        0.005495670999152935,
+        0.0054655509993608575,
+        0.005493529000887065,
+        0.005488464999871212,
+        0.005487414999151952,
+        0.0055250519999390235,
+        0.0055879660012578825
+      ],
+      "median_wall_seconds": 0.005514250000487664,
+      "samples": [
+        {
+          "seed": 7,
+          "population": 3,
+          "origin": [
+            6,
+            4
+          ],
+          "rle": "x = 1, y = 3, rule = B3/S23\no$o$o!",
+          "initial_rle": "x = 3, y = 1, rule = B3/S23\n3o!"
+        },
+        {
+          "seed": 14,
+          "population": 3,
+          "origin": [
+            7,
+            4
+          ],
+          "rle": "x = 1, y = 3, rule = B3/S23\no$o$o!",
+          "initial_rle": "x = 3, y = 1, rule = B3/S23\n3o!"
+        },
+        {
+          "seed": 23,
+          "population": 3,
+          "origin": [
+            6,
+            4
+          ],
+          "rle": "x = 1, y = 3, rule = B3/S23\no$o$o!",
+          "initial_rle": "x = 5, y = 1, rule = B3/S23\n3obo!"
+        },
+        {
+          "seed": 28,
+          "population": 3,
+          "origin": [
+            8,
+            4
+          ],
+          "rle": "x = 1, y = 3, rule = B3/S23\no$o$o!",
+          "initial_rle": "x = 3, y = 1, rule = B3/S23\n3o!"
+        },
+        {
+          "seed": 29,
+          "population": 3,
+          "origin": [
+            8,
+            4
+          ],
+          "rle": "x = 1, y = 3, rule = B3/S23\no$o$o!",
+          "initial_rle": "x = 5, y = 1, rule = B3/S23\nob3o!"
+        }
+      ]
+    },
+    {
+      "count": 32768,
+      "horizon": 0,
+      "hits": 14,
+      "sum_ids": 84560,
+      "active_cycles": 527875,
+      "warmup_wall_seconds": 0.005617224000161514,
+      "wall_seconds": [
+        0.005586838000454009,
+        0.005567373998928815,
+        0.005563626998991822,
+        0.005571024001255864,
+        0.0055662880004092585,
+        0.005572682999627432,
+        0.005564938001043629,
+        0.005571495001277071,
+        0.005565678999118973,
+        0.005560925999816391,
+        0.005567107000388205,
+        0.005567531999986386,
+        0.005568577000303776,
+        0.005570608000198263,
+        0.005583345000559348
+      ],
+      "median_wall_seconds": 0.005567531999986386,
+      "samples": [
+        {
+          "seed": 7,
+          "population": 3,
+          "origin": [
+            5,
+            5
+          ],
+          "rle": "x = 3, y = 1, rule = B3/S23\n3o!",
+          "initial_rle": "x = 3, y = 1, rule = B3/S23\n3o!"
+        },
+        {
+          "seed": 14,
+          "population": 3,
+          "origin": [
+            6,
+            5
+          ],
+          "rle": "x = 3, y = 1, rule = B3/S23\n3o!",
+          "initial_rle": "x = 3, y = 1, rule = B3/S23\n3o!"
+        },
+        {
+          "seed": 28,
+          "population": 3,
+          "origin": [
+            7,
+            5
+          ],
+          "rle": "x = 3, y = 1, rule = B3/S23\n3o!",
+          "initial_rle": "x = 3, y = 1, rule = B3/S23\n3o!"
+        },
+        {
+          "seed": 224,
+          "population": 3,
+          "origin": [
+            5,
+            6
+          ],
+          "rle": "x = 3, y = 1, rule = B3/S23\n3o!",
+          "initial_rle": "x = 3, y = 1, rule = B3/S23\n3o!"
+        },
+        {
+          "seed": 448,
+          "population": 3,
+          "origin": [
+            6,
+            6
+          ],
+          "rle": "x = 3, y = 1, rule = B3/S23\n3o!",
+          "initial_rle": "x = 3, y = 1, rule = B3/S23\n3o!"
+        }
+      ]
+    },
+    {
+      "count": 33554432,
+      "horizon": 256,
+      "hits": 1599112,
+      "sum_ids": 26155588885306,
+      "active_cycles": 8921988,
+      "warmup_wall_seconds": 0.08943693199944391,
+      "wall_seconds": [
+        0.08943309400092403,
+        0.08949081500031753,
+        0.08945516899984796,
+        0.08944321099988883,
+        0.0894931450002332,
+        0.08941235700149264,
+        0.08951751499989768,
+        0.08941049999884854,
+        0.08947294099925784,
+        0.08957937199920707,
+        0.08941509899887023,
+        0.08952749600030074,
+        0.08950222200110147,
+        0.08947577300023113,
+        0.0895337269994343
+      ],
+      "median_wall_seconds": 0.08947577300023113,
+      "samples": [
+        {
+          "seed": 7,
+          "population": 3,
+          "origin": [
+            5,
+            5
+          ],
+          "rle": "x = 3, y = 1, rule = B3/S23\n3o!",
+          "initial_rle": "x = 3, y = 1, rule = B3/S23\n3o!"
+        },
+        {
+          "seed": 14,
+          "population": 3,
+          "origin": [
+            6,
+            5
+          ],
+          "rle": "x = 3, y = 1, rule = B3/S23\n3o!",
+          "initial_rle": "x = 3, y = 1, rule = B3/S23\n3o!"
+        },
+        {
+          "seed": 23,
+          "population": 3,
+          "origin": [
+            5,
+            5
+          ],
+          "rle": "x = 3, y = 1, rule = B3/S23\n3o!",
+          "initial_rle": "x = 5, y = 1, rule = B3/S23\n3obo!"
+        },
+        {
+          "seed": 28,
+          "population": 3,
+          "origin": [
+            7,
+            5
+          ],
+          "rle": "x = 3, y = 1, rule = B3/S23\n3o!",
+          "initial_rle": "x = 3, y = 1, rule = B3/S23\n3o!"
+        },
+        {
+          "seed": 29,
+          "population": 3,
+          "origin": [
+            7,
+            5
+          ],
+          "rle": "x = 3, y = 1, rule = B3/S23\n3o!",
+          "initial_rle": "x = 5, y = 1, rule = B3/S23\nob3o!"
+        }
+      ]
+    }
+  ],
+  "lanes": 32,
+  "clock_mhz": 99.999999
+}

@@ -1,0 +1,48 @@
+{
+  "engine": "transpose",
+  "binary": "life-all256-cuda.exe",
+  "sha256": "477ceb47eac5eaf536ad100638d82325c4fc05808a5b17b24743b18435888a59",
+  "prefix": [],
+  "measured_utc": "2026-11-28T15:16:11.974333+00:00",
+  "machine": "AMD64",
+  "kernel": "11",
+  "python": "3.12.14",
+  "online_cpus": 16,
+  "warmup_ms": 250,
+  "repeats": 9,
+  "results": [
+    {
+      "count": 33554432,
+      "population": 256,
+      "workers": 1,
+      "warmup_rounds": 4,
+      "eligible": 33554432,
+      "hits": 1599112,
+      "sum_ids": 26155588885306,
+      "wall_seconds": [
+        0.0757874,
+        0.0758818,
+        0.0758935,
+        0.07645740000000001,
+        0.0756709,
+        0.0764167,
+        0.07665330000000001,
+        0.0784141,
+        0.0797557
+      ],
+      "max_worker_seconds": [
+        0.075727,
+        0.0758007,
+        0.0757494,
+        0.07638,
+        0.0755225,
+        0.0763157,
+        0.076584,
+        0.078342,
+        0.0796895
+      ],
+      "median_wall_seconds": 0.0764167,
+      "median_max_worker_seconds": 0.0763157
+    }
+  ]
+}

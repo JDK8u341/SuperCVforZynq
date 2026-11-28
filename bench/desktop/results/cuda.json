@@ -1,0 +1,99 @@
+{
+  "engine": "cuda",
+  "binary": "life-desktop-cuda.exe",
+  "sha256": "48cf2e5cc1d8e77c1d7c1a4ec5d9e60e8af4e1d1ff5cf8a843743233b9977d2e",
+  "prefix": [],
+  "measured_utc": "2026-11-28T13:58:42.084896+00:00",
+  "machine": "AMD64",
+  "kernel": "11",
+  "python": "3.12.14",
+  "online_cpus": 16,
+  "warmups": 1,
+  "repeats": 7,
+  "results": [
+    {
+      "count": 1048576,
+      "population": 0,
+      "workers": 1,
+      "eligible": 1048575,
+      "hits": 24,
+      "sum_ids": 4415796,
+      "wall_seconds": [
+        0.0004195,
+        0.0004063,
+        0.00040040000000000003,
+        0.0003998,
+        0.0007561,
+        0.0004489,
+        0.0006802
+      ],
+      "max_worker_seconds": [
+        0.0003915,
+        0.0003852,
+        0.0003837,
+        0.0003798,
+        0.0007197,
+        0.0004108,
+        0.0006243
+      ],
+      "median_wall_seconds": 0.0004195,
+      "median_max_worker_seconds": 0.0003915
+    },
+    {
+      "count": 33554432,
+      "population": 5,
+      "workers": 1,
+      "eligible": 53130,
+      "hits": 36,
+      "sum_ids": 141439284,
+      "wall_seconds": [
+        0.0004106,
+        0.0003333,
+        0.0001754,
+        0.0001965,
+        0.0001066,
+        0.0001043,
+        0.00010290000000000001
+      ],
+      "max_worker_seconds": [
+        0.0001561,
+        0.0002787,
+        0.0001417,
+        0.0001632,
+        7.06e-05,
+        7.31e-05,
+        7.06e-05
+      ],
+      "median_wall_seconds": 0.0001754,
+      "median_max_worker_seconds": 0.0001417
+    },
+    {
+      "count": 33554432,
+      "population": 256,
+      "workers": 1,
+      "eligible": 33554432,
+      "hits": 1599112,
+      "sum_ids": 26155588885306,
+      "wall_seconds": [
+        0.1511999,
+        0.1496424,
+        0.15116300000000002,
+        0.1493941,
+        0.1500909,
+        0.1501615,
+        0.15102400000000002
+      ],
+      "max_worker_seconds": [
+        0.1511205,
+        0.1495117,
+        0.1510825,
+        0.149292,
+        0.1500079,
+        0.1500739,
+        0.1509448
+      ],
+      "median_wall_seconds": 0.1501615,
+      "median_max_worker_seconds": 0.1500739
+    }
+  ]
+}

@@ -1,0 +1,624 @@
+{
+  "measured_utc": "2026-11-28T14:53:18.007730+00:00",
+  "checks": [
+    {
+      "height": 4,
+      "pop": 0,
+      "dx": 1,
+      "dy": 1,
+      "hits": 24,
+      "sum_ids": 4415796,
+      "representatives": 311296
+    },
+    {
+      "height": 4,
+      "pop": 1,
+      "dx": 1,
+      "dy": 1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 14
+    },
+    {
+      "height": 4,
+      "pop": 2,
+      "dx": 1,
+      "dy": 1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 100
+    },
+    {
+      "height": 4,
+      "pop": 3,
+      "dx": 1,
+      "dy": 1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 486
+    },
+    {
+      "height": 4,
+      "pop": 4,
+      "dx": 1,
+      "dy": 1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 1785
+    },
+    {
+      "height": 4,
+      "pop": 5,
+      "dx": 1,
+      "dy": 1,
+      "hits": 24,
+      "sum_ids": 4415796,
+      "representatives": 5184
+    },
+    {
+      "height": 4,
+      "pop": 0,
+      "dx": 1,
+      "dy": -1,
+      "hits": 24,
+      "sum_ids": 2997918,
+      "representatives": 311296
+    },
+    {
+      "height": 4,
+      "pop": 1,
+      "dx": 1,
+      "dy": -1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 14
+    },
+    {
+      "height": 4,
+      "pop": 2,
+      "dx": 1,
+      "dy": -1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 100
+    },
+    {
+      "height": 4,
+      "pop": 3,
+      "dx": 1,
+      "dy": -1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 486
+    },
+    {
+      "height": 4,
+      "pop": 4,
+      "dx": 1,
+      "dy": -1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 1785
+    },
+    {
+      "height": 4,
+      "pop": 5,
+      "dx": 1,
+      "dy": -1,
+      "hits": 24,
+      "sum_ids": 2997918,
+      "representatives": 5184
+    },
+    {
+      "height": 4,
+      "pop": 0,
+      "dx": -1,
+      "dy": 1,
+      "hits": 24,
+      "sum_ids": 4349268,
+      "representatives": 311296
+    },
+    {
+      "height": 4,
+      "pop": 1,
+      "dx": -1,
+      "dy": 1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 14
+    },
+    {
+      "height": 4,
+      "pop": 2,
+      "dx": -1,
+      "dy": 1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 100
+    },
+    {
+      "height": 4,
+      "pop": 3,
+      "dx": -1,
+      "dy": 1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 486
+    },
+    {
+      "height": 4,
+      "pop": 4,
+      "dx": -1,
+      "dy": 1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 1785
+    },
+    {
+      "height": 4,
+      "pop": 5,
+      "dx": -1,
+      "dy": 1,
+      "hits": 24,
+      "sum_ids": 4349268,
+      "representatives": 5184
+    },
+    {
+      "height": 4,
+      "pop": 0,
+      "dx": -1,
+      "dy": -1,
+      "hits": 24,
+      "sum_ids": 2931390,
+      "representatives": 311296
+    },
+    {
+      "height": 4,
+      "pop": 1,
+      "dx": -1,
+      "dy": -1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 14
+    },
+    {
+      "height": 4,
+      "pop": 2,
+      "dx": -1,
+      "dy": -1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 100
+    },
+    {
+      "height": 4,
+      "pop": 3,
+      "dx": -1,
+      "dy": -1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 486
+    },
+    {
+      "height": 4,
+      "pop": 4,
+      "dx": -1,
+      "dy": -1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 1785
+    },
+    {
+      "height": 4,
+      "pop": 5,
+      "dx": -1,
+      "dy": -1,
+      "hits": 24,
+      "sum_ids": 2931390,
+      "representatives": 5184
+    },
+    {
+      "height": 5,
+      "pop": 0,
+      "dx": 1,
+      "dy": 1,
+      "hits": 36,
+      "sum_ids": 141439284,
+      "representatives": 9961472
+    },
+    {
+      "height": 5,
+      "pop": 1,
+      "dx": 1,
+      "dy": 1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 19
+    },
+    {
+      "height": 5,
+      "pop": 2,
+      "dx": 1,
+      "dy": 1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 180
+    },
+    {
+      "height": 5,
+      "pop": 3,
+      "dx": 1,
+      "dy": 1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 1136
+    },
+    {
+      "height": 5,
+      "pop": 4,
+      "dx": 1,
+      "dy": 1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 5360
+    },
+    {
+      "height": 5,
+      "pop": 5,
+      "dx": 1,
+      "dy": 1,
+      "hits": 36,
+      "sum_ids": 141439284,
+      "representatives": 20040
+    },
+    {
+      "height": 5,
+      "pop": 0,
+      "dx": 1,
+      "dy": -1,
+      "hits": 36,
+      "sum_ids": 96024222,
+      "representatives": 9961472
+    },
+    {
+      "height": 5,
+      "pop": 1,
+      "dx": 1,
+      "dy": -1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 19
+    },
+    {
+      "height": 5,
+      "pop": 2,
+      "dx": 1,
+      "dy": -1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 180
+    },
+    {
+      "height": 5,
+      "pop": 3,
+      "dx": 1,
+      "dy": -1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 1136
+    },
+    {
+      "height": 5,
+      "pop": 4,
+      "dx": 1,
+      "dy": -1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 5360
+    },
+    {
+      "height": 5,
+      "pop": 5,
+      "dx": 1,
+      "dy": -1,
+      "hits": 36,
+      "sum_ids": 96024222,
+      "representatives": 20040
+    },
+    {
+      "height": 5,
+      "pop": 0,
+      "dx": -1,
+      "dy": 1,
+      "hits": 36,
+      "sum_ids": 139308372,
+      "representatives": 9961472
+    },
+    {
+      "height": 5,
+      "pop": 1,
+      "dx": -1,
+      "dy": 1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 19
+    },
+    {
+      "height": 5,
+      "pop": 2,
+      "dx": -1,
+      "dy": 1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 180
+    },
+    {
+      "height": 5,
+      "pop": 3,
+      "dx": -1,
+      "dy": 1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 1136
+    },
+    {
+      "height": 5,
+      "pop": 4,
+      "dx": -1,
+      "dy": 1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 5360
+    },
+    {
+      "height": 5,
+      "pop": 5,
+      "dx": -1,
+      "dy": 1,
+      "hits": 36,
+      "sum_ids": 139308372,
+      "representatives": 20040
+    },
+    {
+      "height": 5,
+      "pop": 0,
+      "dx": -1,
+      "dy": -1,
+      "hits": 36,
+      "sum_ids": 93893310,
+      "representatives": 9961472
+    },
+    {
+      "height": 5,
+      "pop": 1,
+      "dx": -1,
+      "dy": -1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 19
+    },
+    {
+      "height": 5,
+      "pop": 2,
+      "dx": -1,
+      "dy": -1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 180
+    },
+    {
+      "height": 5,
+      "pop": 3,
+      "dx": -1,
+      "dy": -1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 1136
+    },
+    {
+      "height": 5,
+      "pop": 4,
+      "dx": -1,
+      "dy": -1,
+      "hits": 0,
+      "sum_ids": 0,
+      "representatives": 5360
+    },
+    {
+      "height": 5,
+      "pop": 5,
+      "dx": -1,
+      "dy": -1,
+      "hits": 36,
+      "sum_ids": 93893310,
+      "representatives": 20040
+    }
+  ],
+  "queries": [
+    {
+      "name": "recurrence",
+      "wall_seconds": [
+        0.00014384600000000002,
+        0.000142535,
+        0.000140867,
+        0.000140999,
+        0.00014108300000000002,
+        0.000140678,
+        0.000140831,
+        0.000140354,
+        0.000141359,
+        0.000141611,
+        0.000140717,
+        0.00014071100000000002,
+        0.00014045300000000002,
+        0.00014027,
+        0.000140394,
+        0.00014054400000000002,
+        0.000140289,
+        0.00014134800000000002,
+        0.00014082300000000002,
+        0.000141654,
+        0.000140187,
+        0.000139689,
+        0.00013935300000000002,
+        0.00014032700000000001,
+        0.000140294,
+        0.000140111,
+        0.000140876,
+        0.000140636,
+        0.000141593,
+        0.000140654,
+        0.00014111900000000002,
+        0.000140471,
+        0.000140273,
+        0.00014108,
+        0.00014054,
+        0.000140159,
+        0.000151007,
+        0.000143222,
+        0.000141626,
+        0.000141365,
+        0.00014103500000000002,
+        0.00014061500000000002,
+        0.00014081300000000002,
+        0.000140702,
+        0.00014124800000000001,
+        0.00014029100000000002,
+        0.00014013800000000002,
+        0.00014024300000000002,
+        0.000140822,
+        0.00014033,
+        0.00013976600000000002
+      ],
+      "median_wall_seconds": 0.000140702,
+      "warmup_rounds": 1548,
+      "engine": "fpga-p4",
+      "processed": 1048576,
+      "lanes": 32,
+      "clock_mhz": 99.999999,
+      "hits": 24,
+      "sum_ids": 4415796,
+      "active_cycles": 9853,
+      "representatives": 311296
+    },
+    {
+      "name": "five_cell_gliders",
+      "wall_seconds": [
+        5.204e-05,
+        5.1201e-05,
+        5.0892e-05,
+        5.0228e-05,
+        4.9989000000000005e-05,
+        5.0063000000000005e-05,
+        5.0289000000000006e-05,
+        4.9587000000000005e-05,
+        4.9313e-05,
+        4.9935e-05,
+        4.9475e-05,
+        4.9470000000000006e-05,
+        5.0478e-05,
+        4.9701000000000004e-05,
+        4.956e-05,
+        4.9793e-05,
+        5.0559e-05,
+        5.1273e-05,
+        4.9839e-05,
+        5.0655e-05,
+        4.9922e-05,
+        4.9029e-05,
+        4.9671000000000006e-05,
+        4.9473000000000006e-05,
+        4.9590000000000005e-05,
+        4.9442000000000005e-05,
+        5.0448e-05,
+        4.9181e-05,
+        4.9077000000000005e-05,
+        5.0037e-05,
+        7.105100000000001e-05,
+        5.5185e-05,
+        5.1632e-05,
+        5.0988e-05,
+        5.1744000000000005e-05,
+        5.1884e-05,
+        5.1459e-05,
+        5.0984000000000005e-05,
+        5.1054e-05,
+        5.0448e-05,
+        5.0475e-05,
+        5.0241e-05,
+        5.0837e-05,
+        5.0421000000000004e-05,
+        5.0529000000000004e-05,
+        4.9683000000000005e-05,
+        4.9614e-05,
+        5.0255000000000006e-05,
+        5.0124e-05,
+        4.9676000000000003e-05,
+        5.0364e-05
+      ],
+      "median_wall_seconds": 5.0241e-05,
+      "warmup_rounds": 3637,
+      "engine": "fpga-p4",
+      "processed": 33554432,
+      "lanes": 32,
+      "clock_mhz": 99.999999,
+      "hits": 36,
+      "sum_ids": 141439284,
+      "active_cycles": 795,
+      "representatives": 20040
+    }
+  ],
+  "entry_seconds": 4.85778995,
+  "forced_download": false,
+  "filtered_checks": [
+    {
+      "hits": 33554432,
+      "sum_ids": 562949936644096,
+      "samples": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "hits": 33554432,
+      "sum_ids": 562949936644096,
+      "samples": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "hits": 1,
+      "sum_ids": 2245,
+      "samples": [
+        2245
+      ]
+    },
+    {
+      "hits": 1,
+      "sum_ids": 2245,
+      "samples": [
+        2245
+      ]
+    },
+    {
+      "hits": 64,
+      "sum_ids": 1073741728,
+      "samples": [
+        33554368,
+        33554369,
+        33554372,
+        33554373
+      ]
+    },
+    {
+      "hits": 0,
+      "sum_ids": 0,
+      "samples": []
+    }
+  ]
+}

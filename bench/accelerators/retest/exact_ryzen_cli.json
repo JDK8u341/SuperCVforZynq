@@ -1,0 +1,248 @@
+{
+  "measured_utc": "2026-11-28T15:18:27.669730+00:00",
+  "sha256": "4749cbe4639b0c5c77eec606cca47b07178e1ad17094f51e320d0b2e09bccde1",
+  "queries": {
+    "all_p2_tall": {
+      "spec": {
+        "width": 5,
+        "height": 10,
+        "period": 2,
+        "count_only": true
+      },
+      "optimized": {
+        "warmup": {
+          "hits": 39580,
+          "native_matches": 39580,
+          "wall_seconds": 0.019230128000003788,
+          "process_and_parse_seconds": 0.019229096000003665,
+          "process_cpu_seconds": 0.017635,
+          "row_candidates": 144003
+        },
+        "runs": [
+          {
+            "hits": 39580,
+            "native_matches": 39580,
+            "wall_seconds": 0.01928507999997464,
+            "process_and_parse_seconds": 0.01928294599997571,
+            "process_cpu_seconds": 0.017912,
+            "row_candidates": 144003
+          },
+          {
+            "hits": 39580,
+            "native_matches": 39580,
+            "wall_seconds": 0.017249411000022974,
+            "process_and_parse_seconds": 0.017248179000034725,
+            "process_cpu_seconds": 0.015812,
+            "row_candidates": 144003
+          },
+          {
+            "hits": 39580,
+            "native_matches": 39580,
+            "wall_seconds": 0.020135392999975466,
+            "process_and_parse_seconds": 0.020133919999977934,
+            "process_cpu_seconds": 0.018338,
+            "row_candidates": 144003
+          }
+        ],
+        "median_wall_seconds": 0.01928507999997464
+      }
+    },
+    "statorless_6x6": {
+      "spec": {
+        "width": 6,
+        "height": 6,
+        "period": 2,
+        "statorless": true
+      },
+      "optimized": {
+        "warmup": {
+          "hits": 0,
+          "native_matches": 0,
+          "wall_seconds": 0.00153825299997834,
+          "process_and_parse_seconds": 0.0015371509999795308,
+          "process_cpu_seconds": 0.000242,
+          "row_candidates": 1903
+        },
+        "runs": [
+          {
+            "hits": 0,
+            "native_matches": 0,
+            "wall_seconds": 0.0013004909999949632,
+            "process_and_parse_seconds": 0.001299469000002773,
+            "process_cpu_seconds": 0.000274,
+            "row_candidates": 1903
+          },
+          {
+            "hits": 0,
+            "native_matches": 0,
+            "wall_seconds": 0.001190527000005659,
+            "process_and_parse_seconds": 0.001189524999972491,
+            "process_cpu_seconds": 0.000217,
+            "row_candidates": 1903
+          },
+          {
+            "hits": 0,
+            "native_matches": 0,
+            "wall_seconds": 0.0011090649999800917,
+            "process_and_parse_seconds": 0.0011084639999694446,
+            "process_cpu_seconds": 0.000248,
+            "row_candidates": 1903
+          }
+        ],
+        "median_wall_seconds": 0.001190527000005659
+      }
+    },
+    "phoenix": {
+      "spec": {
+        "width": 8,
+        "height": 8,
+        "period": 2,
+        "statorless": true
+      },
+      "optimized": {
+        "warmup": {
+          "hits": 2,
+          "native_matches": 2,
+          "wall_seconds": 0.0032508710000342944,
+          "process_and_parse_seconds": 0.003250110000010409,
+          "process_cpu_seconds": 0.002445,
+          "row_candidates": 25800
+        },
+        "runs": [
+          {
+            "hits": 2,
+            "native_matches": 2,
+            "wall_seconds": 0.003547142000002168,
+            "process_and_parse_seconds": 0.0035460400000033587,
+            "process_cpu_seconds": 0.002458,
+            "row_candidates": 25800
+          },
+          {
+            "hits": 2,
+            "native_matches": 2,
+            "wall_seconds": 0.0038292790000014065,
+            "process_and_parse_seconds": 0.003828287000033015,
+            "process_cpu_seconds": 0.002774,
+            "row_candidates": 25800
+          },
+          {
+            "hits": 2,
+            "native_matches": 2,
+            "wall_seconds": 0.003728921000003993,
+            "process_and_parse_seconds": 0.0037277289999906316,
+            "process_cpu_seconds": 0.002701,
+            "row_candidates": 25800
+          }
+        ],
+        "median_wall_seconds": 0.003728921000003993
+      }
+    },
+    "mazing": {
+      "spec": {
+        "period": 4,
+        "statorless": true,
+        "initial": [
+          "........",
+          "...##...",
+          ".#??....",
+          "?.....?.",
+          ".?...?#.",
+          "...?....",
+          "...#?#..",
+          "....??.."
+        ]
+      },
+      "optimized": {
+        "warmup": {
+          "hits": 1,
+          "native_matches": 1,
+          "wall_seconds": 0.00104043700002876,
+          "process_and_parse_seconds": 0.0010398360000181128,
+          "process_cpu_seconds": 0.000129,
+          "row_candidates": 0
+        },
+        "runs": [
+          {
+            "hits": 1,
+            "native_matches": 1,
+            "wall_seconds": 0.0008580069999766238,
+            "process_and_parse_seconds": 0.0008575159999963944,
+            "process_cpu_seconds": 0.000125,
+            "row_candidates": 0
+          },
+          {
+            "hits": 1,
+            "native_matches": 1,
+            "wall_seconds": 0.0010303879999469245,
+            "process_and_parse_seconds": 0.0010295359999759057,
+            "process_cpu_seconds": 0.000241,
+            "row_candidates": 0
+          },
+          {
+            "hits": 1,
+            "native_matches": 1,
+            "wall_seconds": 0.0011213480000265008,
+            "process_and_parse_seconds": 0.0011207770000396522,
+            "process_cpu_seconds": 0.000129,
+            "row_candidates": 0
+          }
+        ],
+        "median_wall_seconds": 0.0010303879999469245
+      }
+    },
+    "pentadecathlon": {
+      "spec": {
+        "period": 15,
+        "statorless": true,
+        "initial": [
+          "................",
+          "................",
+          "................",
+          ".....#?..?#.....",
+          "...#??#??#?##...",
+          ".....?..???.....",
+          "...?............",
+          "................",
+          "................"
+        ]
+      },
+      "optimized": {
+        "warmup": {
+          "hits": 1,
+          "native_matches": 1,
+          "wall_seconds": 0.003087248000042564,
+          "process_and_parse_seconds": 0.003086356000039814,
+          "process_cpu_seconds": 0.002205,
+          "row_candidates": 0
+        },
+        "runs": [
+          {
+            "hits": 1,
+            "native_matches": 1,
+            "wall_seconds": 0.0027735430000461747,
+            "process_and_parse_seconds": 0.0027725610000288725,
+            "process_cpu_seconds": 0.001908,
+            "row_candidates": 0
+          },
+          {
+            "hits": 1,
+            "native_matches": 1,
+            "wall_seconds": 0.0028682189999926777,
+            "process_and_parse_seconds": 0.002867207999997845,
+            "process_cpu_seconds": 0.001905,
+            "row_candidates": 0
+          },
+          {
+            "hits": 1,
+            "native_matches": 1,
+            "wall_seconds": 0.0029893550000110736,
+            "process_and_parse_seconds": 0.0029883529999779057,
+            "process_cpu_seconds": 0.001928,
+            "row_candidates": 0
+          }
+        ],
+        "median_wall_seconds": 0.0028682189999926777
+      }
+    }
+  }
+}

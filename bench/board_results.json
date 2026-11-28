@@ -1,0 +1,490 @@
+{
+  "measured_utc": "2026-11-28T13:41:48.352670+00:00",
+  "machine": "armv7l",
+  "kernel": "5.4.0-xilinx-v2020.2",
+  "pynq": "2.7.0",
+  "bitstream_sha256": "cd22d028153974dd3c3c75b901388bd0ed4321959a359377907d69dfafbe0b24",
+  "handoff_sha256": "82230ab55932035ae8915264788532a80cc22f771acba8ae2437a563067ea23d",
+  "quicklife_source_commit": "53bdb74e48cd0792f87a2e3e6a5bb0c5d7d5af0e",
+  "repeats": 3,
+  "queries": {
+    "recurrence": {
+      "query": {
+        "first": 0,
+        "count": 1048576,
+        "stride": 1,
+        "seed_mask": 33554431,
+        "transient": 0,
+        "period": 4,
+        "dx": 1,
+        "dy": 1,
+        "primitive": false,
+        "min_pop": 1,
+        "max_pop": 256,
+        "fixed": [],
+        "live": [],
+        "dead": []
+      },
+      "fpga": [
+        {
+          "engine": "fpga",
+          "processed": 1048576,
+          "hits": 24,
+          "lanes": 24,
+          "clock_mhz": 99.999999,
+          "active_cycles": 218457,
+          "batch_seconds": 0.002996746999997413,
+          "candidates_per_second": 349904746.7139886
+        },
+        {
+          "engine": "fpga",
+          "processed": 1048576,
+          "hits": 24,
+          "lanes": 24,
+          "clock_mhz": 99.999999,
+          "active_cycles": 218457,
+          "batch_seconds": 0.003130371999759518,
+          "candidates_per_second": 334968495.7827868
+        },
+        {
+          "engine": "fpga",
+          "processed": 1048576,
+          "hits": 24,
+          "lanes": 24,
+          "clock_mhz": 99.999999,
+          "active_cycles": 218457,
+          "batch_seconds": 0.0031771710000612075,
+          "candidates_per_second": 330034486.6485938
+        }
+      ],
+      "arm": [
+        {
+          "processed": 1048576,
+          "hits": 24,
+          "workers": 2,
+          "engine": "armv7-neon",
+          "state_trials": 1048575,
+          "batch_seconds": 0.5451756200000091,
+          "candidates_per_second": 1923372.8756982614
+        },
+        {
+          "processed": 1048576,
+          "hits": 24,
+          "workers": 2,
+          "engine": "armv7-neon",
+          "state_trials": 1048575,
+          "batch_seconds": 0.5481367720003618,
+          "candidates_per_second": 1912982.4043246415
+        },
+        {
+          "processed": 1048576,
+          "hits": 24,
+          "workers": 2,
+          "engine": "armv7-neon",
+          "state_trials": 1048575,
+          "batch_seconds": 0.5508203979998143,
+          "candidates_per_second": 1903662.2532638188
+        }
+      ],
+      "quicklife": [
+        {
+          "engine": "Golly QuickLife",
+          "count": 1048576,
+          "population": 0,
+          "workers": 2,
+          "hits": 24,
+          "evolved": 1048575,
+          "seconds": 5.60089744600009,
+          "max_worker_seconds": 5.58333988,
+          "candidates_per_second": 187215.71143011126
+        },
+        {
+          "engine": "Golly QuickLife",
+          "count": 1048576,
+          "population": 0,
+          "workers": 2,
+          "hits": 24,
+          "evolved": 1048575,
+          "seconds": 5.668017683000471,
+          "max_worker_seconds": 5.64985796,
+          "candidates_per_second": 184998.71712554657
+        },
+        {
+          "engine": "Golly QuickLife",
+          "count": 1048576,
+          "population": 0,
+          "workers": 2,
+          "hits": 24,
+          "evolved": 1048575,
+          "seconds": 6.004959500000041,
+          "max_worker_seconds": 5.98734908,
+          "candidates_per_second": 174618.33006533896
+        }
+      ],
+      "median_fpga_seconds": 0.003130371999759518,
+      "median_arm_seconds": 0.5481367720003618,
+      "median_quicklife_seconds": 5.668017683000471,
+      "median_quicklife_worker_seconds": 5.64985796
+    },
+    "five_cell_gliders": {
+      "query": {
+        "first": 0,
+        "count": 33554432,
+        "stride": 1,
+        "seed_mask": 33554431,
+        "transient": 0,
+        "period": 4,
+        "dx": 1,
+        "dy": 1,
+        "primitive": false,
+        "min_pop": 5,
+        "max_pop": 5,
+        "fixed": [],
+        "live": [],
+        "dead": []
+      },
+      "fpga": [
+        {
+          "engine": "fpga",
+          "processed": 33554432,
+          "hits": 36,
+          "lanes": 24,
+          "clock_mhz": 99.999999,
+          "active_cycles": 6990512,
+          "batch_seconds": 0.07083347699972364,
+          "candidates_per_second": 473708667.44450384
+        },
+        {
+          "engine": "fpga",
+          "processed": 33554432,
+          "hits": 36,
+          "lanes": 24,
+          "clock_mhz": 99.999999,
+          "active_cycles": 6990512,
+          "batch_seconds": 0.07090818600045168,
+          "candidates_per_second": 473209567.0842047
+        },
+        {
+          "engine": "fpga",
+          "processed": 33554432,
+          "hits": 36,
+          "lanes": 24,
+          "clock_mhz": 99.999999,
+          "active_cycles": 6990512,
+          "batch_seconds": 0.07088641100017412,
+          "candidates_per_second": 473354928.35033756
+        }
+      ],
+      "arm": [
+        {
+          "processed": 33554432,
+          "hits": 36,
+          "workers": 2,
+          "engine": "armv7-neon",
+          "state_trials": 53130,
+          "batch_seconds": 0.04825902499942458,
+          "candidates_per_second": 695298589.2359012
+        },
+        {
+          "processed": 33554432,
+          "hits": 36,
+          "workers": 2,
+          "engine": "armv7-neon",
+          "state_trials": 53130,
+          "batch_seconds": 0.04825230400001601,
+          "candidates_per_second": 695395436.4539539
+        },
+        {
+          "processed": 33554432,
+          "hits": 36,
+          "workers": 2,
+          "engine": "armv7-neon",
+          "state_trials": 53130,
+          "batch_seconds": 0.0492680229999678,
+          "candidates_per_second": 681059030.9260416
+        }
+      ],
+      "quicklife": [
+        {
+          "engine": "Golly QuickLife",
+          "count": 33554432,
+          "population": 5,
+          "workers": 2,
+          "hits": 36,
+          "evolved": 53130,
+          "seconds": 0.2568923190001442,
+          "max_worker_seconds": 0.23185493,
+          "candidates_per_second": 130616719.6068683
+        },
+        {
+          "engine": "Golly QuickLife",
+          "count": 33554432,
+          "population": 5,
+          "workers": 2,
+          "hits": 36,
+          "evolved": 53130,
+          "seconds": 0.25682943599986174,
+          "max_worker_seconds": 0.23153973,
+          "candidates_per_second": 130648700.25263795
+        },
+        {
+          "engine": "Golly QuickLife",
+          "count": 33554432,
+          "population": 5,
+          "workers": 2,
+          "hits": 36,
+          "evolved": 53130,
+          "seconds": 0.25605276100031915,
+          "max_worker_seconds": 0.23115153,
+          "candidates_per_second": 131044991.9341357
+        }
+      ],
+      "median_fpga_seconds": 0.07088641100017412,
+      "median_arm_seconds": 0.04825902499942458,
+      "median_quicklife_seconds": 0.25682943599986174,
+      "median_quicklife_worker_seconds": 0.23153973
+    },
+    "block_precursor": {
+      "query": {
+        "first": 0,
+        "count": 1048576,
+        "stride": 1,
+        "seed_mask": 33554431,
+        "transient": 8,
+        "period": 1,
+        "dx": 0,
+        "dy": 0,
+        "primitive": false,
+        "min_pop": 4,
+        "max_pop": 4,
+        "fixed": [],
+        "live": [
+          [
+            7,
+            7
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            7
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "dead": []
+      },
+      "fpga": [
+        {
+          "engine": "fpga",
+          "processed": 1048576,
+          "hits": 1327,
+          "lanes": 24,
+          "clock_mhz": 99.999999,
+          "active_cycles": 524294,
+          "batch_seconds": 0.006215149999661662,
+          "candidates_per_second": 168712903.1571373
+        },
+        {
+          "engine": "fpga",
+          "processed": 1048576,
+          "hits": 1327,
+          "lanes": 24,
+          "clock_mhz": 99.999999,
+          "active_cycles": 524294,
+          "batch_seconds": 0.006055037000805896,
+          "candidates_per_second": 173174168.85486242
+        },
+        {
+          "engine": "fpga",
+          "processed": 1048576,
+          "hits": 1327,
+          "lanes": 24,
+          "clock_mhz": 99.999999,
+          "active_cycles": 524294,
+          "batch_seconds": 0.006098414999542001,
+          "candidates_per_second": 171942381.76292518
+        }
+      ],
+      "arm": [
+        {
+          "processed": 1048576,
+          "hits": 1327,
+          "workers": 2,
+          "engine": "armv7-neon",
+          "state_trials": 1048576,
+          "batch_seconds": 1.0435412119995817,
+          "candidates_per_second": 1004824.714100913
+        },
+        {
+          "processed": 1048576,
+          "hits": 1327,
+          "workers": 2,
+          "engine": "armv7-neon",
+          "state_trials": 1048576,
+          "batch_seconds": 1.0451313510002365,
+          "candidates_per_second": 1003295.9005549559
+        },
+        {
+          "processed": 1048576,
+          "hits": 1327,
+          "workers": 2,
+          "engine": "armv7-neon",
+          "state_trials": 1048576,
+          "batch_seconds": 1.0453331620001336,
+          "candidates_per_second": 1003102.2052277204
+        }
+      ],
+      "quicklife": [],
+      "median_fpga_seconds": 0.006098414999542001,
+      "median_arm_seconds": 1.0451313510002365
+    }
+  },
+  "long_transient": {
+    "query": {
+      "first": 0,
+      "count": 33554432,
+      "stride": 1,
+      "seed_mask": 33554431,
+      "transient": 256,
+      "period": 2,
+      "dx": 0,
+      "dy": 0,
+      "primitive": true,
+      "min_pop": 3,
+      "max_pop": 3,
+      "fixed": [],
+      "live": [],
+      "dead": []
+    },
+    "fpga": [
+      {
+        "engine": "fpga",
+        "processed": 33554432,
+        "hits": 1599112,
+        "lanes": 24,
+        "clock_mhz": 99.999999,
+        "active_cycles": 363506522,
+        "batch_seconds": 3.6358825170000273,
+        "candidates_per_second": 9228689.827878658
+      },
+      {
+        "engine": "fpga",
+        "processed": 33554432,
+        "hits": 1599112,
+        "lanes": 24,
+        "clock_mhz": 99.999999,
+        "active_cycles": 363506522,
+        "batch_seconds": 3.6358464439999807,
+        "candidates_per_second": 9228781.390196735
+      },
+      {
+        "engine": "fpga",
+        "processed": 33554432,
+        "hits": 1599112,
+        "lanes": 24,
+        "clock_mhz": 99.999999,
+        "active_cycles": 363506522,
+        "batch_seconds": 3.63586782099992,
+        "candidates_per_second": 9228727.129792087
+      }
+    ],
+    "arm": {
+      "processed": 33554432,
+      "hits": 1599112,
+      "workers": 2,
+      "engine": "armv7-neon",
+      "state_trials": 33554432,
+      "batch_seconds": 70.42202578100023,
+      "candidates_per_second": 476476.3811871618,
+      "samples": [
+        {
+          "seed": 7,
+          "population": 3,
+          "origin": [
+            5,
+            5
+          ],
+          "rle": "x = 3, y = 1, rule = B3/S23\n3o!",
+          "initial_rle": "x = 3, y = 1, rule = B3/S23\n3o!"
+        },
+        {
+          "seed": 14,
+          "population": 3,
+          "origin": [
+            6,
+            5
+          ],
+          "rle": "x = 3, y = 1, rule = B3/S23\n3o!",
+          "initial_rle": "x = 3, y = 1, rule = B3/S23\n3o!"
+        },
+        {
+          "seed": 23,
+          "population": 3,
+          "origin": [
+            5,
+            5
+          ],
+          "rle": "x = 3, y = 1, rule = B3/S23\n3o!",
+          "initial_rle": "x = 5, y = 1, rule = B3/S23\n3obo!"
+        }
+      ]
+    },
+    "samples": [
+      {
+        "seed": 7,
+        "population": 3,
+        "origin": [
+          5,
+          5
+        ],
+        "rle": "x = 3, y = 1, rule = B3/S23\n3o!",
+        "initial_rle": "x = 3, y = 1, rule = B3/S23\n3o!"
+      },
+      {
+        "seed": 14,
+        "population": 3,
+        "origin": [
+          6,
+          5
+        ],
+        "rle": "x = 3, y = 1, rule = B3/S23\n3o!",
+        "initial_rle": "x = 3, y = 1, rule = B3/S23\n3o!"
+      },
+      {
+        "seed": 23,
+        "population": 3,
+        "origin": [
+          5,
+          5
+        ],
+        "rle": "x = 3, y = 1, rule = B3/S23\n3o!",
+        "initial_rle": "x = 5, y = 1, rule = B3/S23\n3obo!"
+      }
+    ]
+  },
+  "dense_export": [
+    {
+      "processed": 1048576,
+      "hits": 1048576,
+      "bytes": 4194304,
+      "seconds": 0.3042601389997799
+    },
+    {
+      "processed": 1048576,
+      "hits": 1048576,
+      "bytes": 4194304,
+      "seconds": 0.30025629500050854
+    },
+    {
+      "processed": 1048576,
+      "hits": 1048576,
+      "bytes": 4194304,
+      "seconds": 0.29939945400019496
+    }
+  ]
+}

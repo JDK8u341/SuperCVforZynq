@@ -1,0 +1,4 @@
+# Keep scripts runnable on PYNQ and WSL after a Windows checkout.
+*.sh text eol=lf
+general/vendor/minisat text eol=lf
+*.cmd text eol=crlf

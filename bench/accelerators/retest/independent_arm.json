@@ -1,0 +1,36 @@
+{
+  "measured_utc": "2026-11-28T15:29:49.782195+00:00",
+  "bitstream_sha256": "d2cb7d8740bef37c59040a539bfa89780b7013cf5bb32beada831b25705bb8f6",
+  "queries": {
+    "precursors": {
+      "raw_wall_seconds": [
+        0.24831073,
+        0.24844607900000001,
+        0.24837530000000002,
+        0.24836638300000002,
+        0.248324166,
+        0.248375965,
+        0.24838769700000002
+      ],
+      "median_wall_seconds": 0.24837530000000002,
+      "warmups": 2,
+      "counters": {
+        "engine": "fpga-long",
+        "processed": 33554432,
+        "hits": 1599112,
+        "sum_ids": 26155588885306,
+        "active_cycles": 24649213,
+        "lanes": 24,
+        "clock_mhz": 99.999999,
+        "batch_seconds": 0.2483249610013445,
+        "candidates_per_second": 135123073.67207572
+      },
+      "sample_ids": [
+        7,
+        14,
+        23
+      ]
+    }
+  },
+  "session_open_seconds": 4.766300400000546
+}

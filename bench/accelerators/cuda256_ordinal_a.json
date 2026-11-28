@@ -1,0 +1,48 @@
+{
+  "engine": "cuda-256-ordinal",
+  "binary": "life-all256-cuda.exe",
+  "sha256": "477ceb47eac5eaf536ad100638d82325c4fc05808a5b17b24743b18435888a59",
+  "prefix": [],
+  "measured_utc": "2026-11-28T15:08:49.412613+00:00",
+  "machine": "AMD64",
+  "kernel": "11",
+  "python": "3.12.14",
+  "online_cpus": 16,
+  "warmup_ms": 250,
+  "repeats": 9,
+  "results": [
+    {
+      "count": 33554432,
+      "population": 256,
+      "workers": 1,
+      "warmup_rounds": 2,
+      "eligible": 33554432,
+      "hits": 1599112,
+      "sum_ids": 26155588885306,
+      "wall_seconds": [
+        0.1443888,
+        0.14401730000000001,
+        0.1450037,
+        0.14397980000000002,
+        0.143745,
+        0.1439825,
+        0.1434602,
+        0.14373660000000002,
+        0.1442059
+      ],
+      "max_worker_seconds": [
+        0.1443006,
+        0.1439503,
+        0.1449322,
+        0.1439126,
+        0.1436747,
+        0.1439164,
+        0.1433998,
+        0.1436704,
+        0.1441417
+      ],
+      "median_wall_seconds": 0.1439825,
+      "median_max_worker_seconds": 0.1439164
+    }
+  ]
+}
