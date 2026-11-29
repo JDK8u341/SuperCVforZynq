@@ -1,5 +1,13 @@
 # 有界精确搜索
 
+小矩形内的最小一至四周期可以直接在 PL 上搜索。运行 `python3 -m exact.query examples/statorless_frontier_p3.json --engine pl-frontier` 可得到一个经前向演化验证的无定子三周期。[支持范围和首解性能](../transfer/FRONTIER.md)
+
+`--engine pl-factored` 运行带共享部分和的 200 MHz 搜索程序。它接受与 `pl-layered` 相同的固定格与周期条件，超过单个前沿容量时可拆分未知格。默认非标规则入口会识别已经预编译的压缩程序。[测试与用法](../transfer/LAYERED.md)
+
+`--engine pl-layered` 也接受 `initial`、`on`、`off`。例如 `python3 -m exact.query examples/int_frame_p2.json` 在指定非总和规则下输出符合两个固定格条件的全部 11 个最小二周期初态。[逐层算法与 200 MHz 实板记录](../transfer/LAYERED.md)
+
+`python3 -m exact.query` 也可以调用两个 PL 引擎，支持运行时指定的 Hensel 规则。板端运行 `python3 -m exact.query examples/int_statorless_p2.json` 会在 3×3 内找到指定规则的 8 个无定子二周期初态。使用 `--engine pl-transfer` 并移除查询文件中的 `count_only` 可以列出每个初态。[搜索域、构建和性能](../transfer/README.md)
+
 `life-exact` 在无限死背景的 Conway B3/S23 平面上，完整枚举给定矩形容得下的静物或振荡器。矩形必须容得下**所有相位**。每个结果是一份有坐标、有相位的初态，因此同一物体的平移、旋转、镜像或不同相位可能分别计数。
 
 ## 在 Zynq 的 ARM 核上运行

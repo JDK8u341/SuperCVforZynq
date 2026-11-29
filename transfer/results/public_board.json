@@ -1,0 +1,133 @@
+[
+  {
+    "query": {
+      "rule": "B2en3-an6n8/S2345a",
+      "width": 3,
+      "height": 3,
+      "period": 2,
+      "statorless": true,
+      "count_only": true
+    },
+    "rows": [
+      {
+        "type": "summary",
+        "engine": "pl-rule-signatures",
+        "rule": "B2en3-an6n8/S2345a",
+        "solutions": 8,
+        "exhaustive": true,
+        "stop": "complete",
+        "active_cycles": 28
+      }
+    ]
+  },
+  {
+    "query": {
+      "rule": "B2en3-an6n8/S2345a",
+      "width": 3,
+      "height": 3,
+      "period": 2,
+      "statorless": true,
+      "count_only": true
+    },
+    "rows": [
+      {
+        "type": "summary",
+        "engine": "pl-row-transfer",
+        "rule": "B2en3-an6n8/S2345a",
+        "solutions": 8,
+        "exhaustive": true,
+        "stop": "complete",
+        "active_cycles": 176
+      }
+    ]
+  },
+  {
+    "query": {
+      "rule": "B/S012345678",
+      "width": 2,
+      "height": 32,
+      "period": 1,
+      "count_only": true
+    },
+    "rows": [
+      {
+        "type": "summary",
+        "engine": "pl-row-transfer",
+        "rule": "B/S012345678",
+        "solutions": 18446744073709551615,
+        "exhaustive": true,
+        "stop": "complete",
+        "active_cycles": 803
+      }
+    ]
+  },
+  {
+    "query": {
+      "rule": "B2en3-an6n8/S2345a",
+      "width": 4,
+      "height": 4,
+      "period": 1,
+      "count_only": true
+    },
+    "rows": [
+      {
+        "type": "summary",
+        "engine": "pl-rule-signatures",
+        "rule": "B2en3-an6n8/S2345a",
+        "solutions": 333,
+        "exhaustive": true,
+        "stop": "complete",
+        "active_cycles": 421
+      }
+    ]
+  },
+  {
+    "query": {
+      "rule": "B2en3-an6n8/S2345a",
+      "width": 4,
+      "height": 4,
+      "period": 1,
+      "limit": 2
+    },
+    "rows": [
+      {
+        "type": "match",
+        "width": 4,
+        "height": 4,
+        "tested_period": 1,
+        "rule": "B2en3-an6n8/S2345a",
+        "rows": [
+          0,
+          0,
+          1,
+          3
+        ],
+        "population": 3
+      },
+      {
+        "type": "match",
+        "width": 4,
+        "height": 4,
+        "tested_period": 1,
+        "rule": "B2en3-an6n8/S2345a",
+        "rows": [
+          0,
+          0,
+          2,
+          3
+        ],
+        "population": 3
+      },
+      {
+        "type": "summary",
+        "engine": "pl-row-transfer",
+        "rule": "B2en3-an6n8/S2345a",
+        "solutions": 2,
+        "exhaustive": false,
+        "stop": "limit",
+        "active_cycles": 1058,
+        "total_solutions": 333
+      }
+    ]
+  }
+]

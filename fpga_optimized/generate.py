@@ -141,18 +141,30 @@ def emit_layout(out):
 if __name__ == "__main__":
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument("output",type=Path)
-    ap.add_argument("--lanes",type=int,choices=[4,8,16,32],default=16)
+    ap.add_argument("--lanes",type=int,choices=[4,8,16,32],default=32)
+    ap.add_argument("--legacy",action="store_true",help="build the reflection-only stream")
     args=ap.parse_args()
     args.output.mkdir(parents=True,exist_ok=True)
-    emit_domain(args.output,args.lanes)
+    if args.legacy:
+        emit_domain(args.output,args.lanes)
+        stream_files=["domain.v","residual.v"]
+        core="core.v"
+    else:
+        if __package__:
+            from .sieve import generate
+        else:
+            from sieve import generate
+        generate(args.output,args.lanes)
+        (args.output/"params.vh").write_text(f"`define P4_LANES {args.lanes}\n")
+        stream_files=["stream.v"]
+        core="sieve_core.v"
     emit_lane(args.output)
     emit_layout(args.output)
     here=Path(__file__).resolve().parent
     whole=[(args.output/"params.vh").read_text()]
-    for name in ("domain.v","residual.v","layout.v","evolve.v"):
+    for name in stream_files+["layout.v","evolve.v"]:
         part=(args.output/name).read_text()
-        if name=="residual.v":
-            part=part.replace('$readmemh("p4_res', '$readmemh("'+args.output.resolve().as_posix()+'/p4_res')
+        part=part.replace('$readmemh("p4_', '$readmemh("'+args.output.resolve().as_posix()+'/p4_')
         whole.append(part)
-    whole.extend([(here/"core.v").read_text().replace('`include "params.vh"',''), (here/"p4_search.v").read_text()])
+    whole.extend([(here/core).read_text().replace('`include "params.vh"',''), (here/"p4_search.v").read_text()])
     (args.output/"design.v").write_text("\n".join(whole))

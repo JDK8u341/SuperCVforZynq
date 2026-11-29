@@ -1,0 +1,9 @@
+{
+  "rule": "B2en3-an6n8/S2345a",
+  "width": 3,
+  "height": 5,
+  "period": 2,
+  "on": [[0, 0]],
+  "off": [[2, 3]],
+  "count_only": false
+}

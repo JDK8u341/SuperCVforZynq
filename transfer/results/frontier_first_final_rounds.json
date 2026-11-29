@@ -1,0 +1,184 @@
+{
+  "int8_still": {
+    "spec": {
+      "rule": "B2en3-an6n8/S2345a",
+      "width": 8,
+      "height": 8,
+      "period": 1
+    },
+    "found": true,
+    "median_us": 79.98099954420468,
+    "round_medians_us": [
+      81.54200077115092,
+      78.52100043237442,
+      82.54000022134278,
+      78.87399988248944,
+      79.98099954420468
+    ],
+    "rounds": [
+      "frontier_first_final.json",
+      "frontier_first_final_r2.json",
+      "frontier_first_final_r3.json",
+      "frontier_first_final_r4.json",
+      "frontier_first_final_r5.json"
+    ]
+  },
+  "int8_pins": {
+    "spec": {
+      "rule": "B2en3-an6n8/S2345a",
+      "width": 8,
+      "height": 8,
+      "period": 1,
+      "on": [
+        [
+          2,
+          2
+        ]
+      ],
+      "off": [
+        [
+          6,
+          5
+        ]
+      ]
+    },
+    "found": true,
+    "median_us": 64.94799981737742,
+    "round_medians_us": [
+      67.66700062144082,
+      64.65099977503996,
+      67.96599973313278,
+      64.94799981737742,
+      64.91200019809185
+    ],
+    "rounds": [
+      "frontier_first_final.json",
+      "frontier_first_final_r2.json",
+      "frontier_first_final_r3.json",
+      "frontier_first_final_r4.json",
+      "frontier_first_final_r5.json"
+    ]
+  },
+  "int4_p2": {
+    "spec": {
+      "rule": "B2en3-an6n8/S2345a",
+      "width": 4,
+      "height": 4,
+      "period": 2
+    },
+    "found": true,
+    "median_us": 101.91399996983819,
+    "round_medians_us": [
+      104.77700016053859,
+      101.85100018134108,
+      103.82600066805026,
+      101.70800032938132,
+      101.91399996983819
+    ],
+    "rounds": [
+      "frontier_first_final.json",
+      "frontier_first_final_r2.json",
+      "frontier_first_final_r3.json",
+      "frontier_first_final_r4.json",
+      "frontier_first_final_r5.json"
+    ]
+  },
+  "life3_p2": {
+    "spec": {
+      "rule": "B3/S23",
+      "width": 3,
+      "height": 3,
+      "period": 2
+    },
+    "found": true,
+    "median_us": 96.47500064602355,
+    "round_medians_us": [
+      99.31600015988806,
+      95.64700030750828,
+      96.71200041339034,
+      95.71899954607943,
+      96.47500064602355
+    ],
+    "rounds": [
+      "frontier_first_final.json",
+      "frontier_first_final_r2.json",
+      "frontier_first_final_r3.json",
+      "frontier_first_final_r4.json",
+      "frontier_first_final_r5.json"
+    ]
+  },
+  "life3_p3": {
+    "spec": {
+      "rule": "B3/S23",
+      "width": 3,
+      "height": 3,
+      "period": 3
+    },
+    "found": false,
+    "median_us": 992.0660004354431,
+    "round_medians_us": [
+      993.681000181823,
+      992.2500003085588,
+      992.0040001816233,
+      991.5800001181196,
+      992.0660004354431
+    ],
+    "rounds": [
+      "frontier_first_final.json",
+      "frontier_first_final_r2.json",
+      "frontier_first_final_r3.json",
+      "frontier_first_final_r4.json",
+      "frontier_first_final_r5.json"
+    ]
+  },
+  "p4_nostator": {
+    "spec": {
+      "rule": "B345/S25",
+      "width": 3,
+      "height": 3,
+      "period": 4,
+      "statorless": true
+    },
+    "found": true,
+    "median_us": 7006.121999438619,
+    "round_medians_us": [
+      7009.326999650511,
+      7005.80499960779,
+      7007.59899973491,
+      7005.559000390349,
+      7006.121999438619
+    ],
+    "rounds": [
+      "frontier_first_final.json",
+      "frontier_first_final_r2.json",
+      "frontier_first_final_r3.json",
+      "frontier_first_final_r4.json",
+      "frontier_first_final_r5.json"
+    ]
+  },
+  "int3_nostator": {
+    "spec": {
+      "rule": "B2en3-an6n8/S2345a",
+      "width": 3,
+      "height": 3,
+      "period": 2,
+      "statorless": true
+    },
+    "found": true,
+    "median_us": 62.95299954217626,
+    "round_medians_us": [
+      65.72899928869447,
+      62.75500072661089,
+      62.97100026131375,
+      62.25700053619221,
+      62.95299954217626
+    ],
+    "rounds": [
+      "frontier_first_final.json",
+      "frontier_first_final_r2.json",
+      "frontier_first_final_r3.json",
+      "frontier_first_final_r4.json",
+      "frontier_first_final_r5.json"
+    ]
+  }
+}

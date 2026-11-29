@@ -18,3 +18,4 @@ desktop/bin/
 *.exp
 *.lib
 fpga_optimized/p4-worker
+transfer/programs/

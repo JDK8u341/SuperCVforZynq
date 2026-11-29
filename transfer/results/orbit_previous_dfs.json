@@ -1,0 +1,65 @@
+{
+  "int_still8": {
+    "exhaustive": true,
+    "stop": "complete",
+    "matches": 268,
+    "minimum": 13889101250810609664,
+    "cycles": 37265,
+    "samples_us": [
+      21073.379000881687,
+      20822.193000640254,
+      18773.21600113646
+    ],
+    "median_us": 20822.193000640254
+  },
+  "int_p2_statorless8": {
+    "exhaustive": true,
+    "stop": "complete",
+    "matches": 28,
+    "minimum": 33816576,
+    "cycles": 528611,
+    "samples_us": [
+      7657.223999558482,
+      7345.091000388493,
+      7324.829000936006
+    ],
+    "median_us": 7345.091000388493
+  },
+  "full_u64_min": {
+    "exhaustive": true,
+    "stop": "complete",
+    "matches": 1,
+    "minimum": 18446744073709551615,
+    "cycles": 101,
+    "samples_us": [
+      577.1809992438648,
+      175.37799976707902,
+      164.14799938502256
+    ],
+    "median_us": 175.37799976707902
+  },
+  "forbidden_halo": {
+    "exhaustive": true,
+    "stop": "complete",
+    "matches": 0,
+    "minimum": null,
+    "cycles": 79,
+    "samples_us": [
+      446.3260011107195,
+      91.87000068777706,
+      83.91899973503314
+    ],
+    "median_us": 91.87000068777706
+  },
+  "p3_statorless8": {
+    "exhaustive": false,
+    "stop": "max_cycles",
+    "matches": 0,
+    "minimum": null,
+    "cycles": 1000000,
+    "samples_us": [
+      10543.586999119725
+    ],
+    "median_us": 10543.586999119725
+  }
+}

@@ -1,0 +1,587 @@
+{
+  "int_p2_statorless8": {
+    "first": {
+      "before_stator_filter": 87,
+      "count": 28,
+      "minimum": 33816576,
+      "query_ns": 4923174,
+      "search_reduction_ns": 384045
+    },
+    "samples": [
+      {
+        "before_stator_filter": 87,
+        "count": 28,
+        "minimum": 33816576,
+        "query_ns": 3319959,
+        "search_reduction_ns": 386369
+      },
+      {
+        "before_stator_filter": 87,
+        "count": 28,
+        "minimum": 33816576,
+        "query_ns": 2684348,
+        "search_reduction_ns": 347708
+      },
+      {
+        "before_stator_filter": 87,
+        "count": 28,
+        "minimum": 33816576,
+        "query_ns": 3001107,
+        "search_reduction_ns": 401167
+      },
+      {
+        "before_stator_filter": 87,
+        "count": 28,
+        "minimum": 33816576,
+        "query_ns": 3084932,
+        "search_reduction_ns": 342978
+      },
+      {
+        "before_stator_filter": 87,
+        "count": 28,
+        "minimum": 33816576,
+        "query_ns": 2582187,
+        "search_reduction_ns": 368887
+      },
+      {
+        "before_stator_filter": 87,
+        "count": 28,
+        "minimum": 33816576,
+        "query_ns": 3145466,
+        "search_reduction_ns": 351845
+      },
+      {
+        "before_stator_filter": 87,
+        "count": 28,
+        "minimum": 33816576,
+        "query_ns": 2678205,
+        "search_reduction_ns": 376390
+      },
+      {
+        "before_stator_filter": 87,
+        "count": 28,
+        "minimum": 33816576,
+        "query_ns": 3391833,
+        "search_reduction_ns": 472419
+      },
+      {
+        "before_stator_filter": 87,
+        "count": 28,
+        "minimum": 33816576,
+        "query_ns": 2901821,
+        "search_reduction_ns": 368856
+      },
+      {
+        "before_stator_filter": 87,
+        "count": 28,
+        "minimum": 33816576,
+        "query_ns": 2776529,
+        "search_reduction_ns": 357585
+      },
+      {
+        "before_stator_filter": 87,
+        "count": 28,
+        "minimum": 33816576,
+        "query_ns": 3096550,
+        "search_reduction_ns": 352456
+      },
+      {
+        "before_stator_filter": 87,
+        "count": 28,
+        "minimum": 33816576,
+        "query_ns": 2720253,
+        "search_reduction_ns": 412167
+      },
+      {
+        "before_stator_filter": 87,
+        "count": 28,
+        "minimum": 33816576,
+        "query_ns": 3039177,
+        "search_reduction_ns": 371762
+      },
+      {
+        "before_stator_filter": 87,
+        "count": 28,
+        "minimum": 33816576,
+        "query_ns": 2667175,
+        "search_reduction_ns": 347387
+      },
+      {
+        "before_stator_filter": 87,
+        "count": 28,
+        "minimum": 33816576,
+        "query_ns": 2893727,
+        "search_reduction_ns": 386339
+      }
+    ],
+    "sha256": "5b14ee7129c0db5407e08db8abbe665651c1329c8f635bd906e42b80fd0bd328"
+  },
+  "int_statorless20": {
+    "first": {
+      "before_stator_filter": 208,
+      "count": 56,
+      "minimum": 33816576,
+      "query_ns": 4472956,
+      "search_reduction_ns": 1732175
+    },
+    "samples": [
+      {
+        "before_stator_filter": 208,
+        "count": 56,
+        "minimum": 33816576,
+        "query_ns": 4255852,
+        "search_reduction_ns": 1909564
+      },
+      {
+        "before_stator_filter": 208,
+        "count": 56,
+        "minimum": 33816576,
+        "query_ns": 4720622,
+        "search_reduction_ns": 2178671
+      },
+      {
+        "before_stator_filter": 208,
+        "count": 56,
+        "minimum": 33816576,
+        "query_ns": 6322580,
+        "search_reduction_ns": 2631619
+      },
+      {
+        "before_stator_filter": 208,
+        "count": 56,
+        "minimum": 33816576,
+        "query_ns": 4680613,
+        "search_reduction_ns": 2335317
+      },
+      {
+        "before_stator_filter": 208,
+        "count": 56,
+        "minimum": 33816576,
+        "query_ns": 4461907,
+        "search_reduction_ns": 1826851
+      },
+      {
+        "before_stator_filter": 208,
+        "count": 56,
+        "minimum": 33816576,
+        "query_ns": 4204957,
+        "search_reduction_ns": 1744116
+      },
+      {
+        "before_stator_filter": 208,
+        "count": 56,
+        "minimum": 33816576,
+        "query_ns": 4073322,
+        "search_reduction_ns": 1822232
+      },
+      {
+        "before_stator_filter": 208,
+        "count": 56,
+        "minimum": 33816576,
+        "query_ns": 4153352,
+        "search_reduction_ns": 1700115
+      },
+      {
+        "before_stator_filter": 208,
+        "count": 56,
+        "minimum": 33816576,
+        "query_ns": 4963499,
+        "search_reduction_ns": 2273101
+      },
+      {
+        "before_stator_filter": 208,
+        "count": 56,
+        "minimum": 33816576,
+        "query_ns": 4020433,
+        "search_reduction_ns": 1828052
+      },
+      {
+        "before_stator_filter": 208,
+        "count": 56,
+        "minimum": 33816576,
+        "query_ns": 4079394,
+        "search_reduction_ns": 1679747
+      },
+      {
+        "before_stator_filter": 208,
+        "count": 56,
+        "minimum": 33816576,
+        "query_ns": 4373580,
+        "search_reduction_ns": 1921346
+      },
+      {
+        "before_stator_filter": 208,
+        "count": 56,
+        "minimum": 33816576,
+        "query_ns": 4857347,
+        "search_reduction_ns": 1754507
+      },
+      {
+        "before_stator_filter": 208,
+        "count": 56,
+        "minimum": 33816576,
+        "query_ns": 4214676,
+        "search_reduction_ns": 1697370
+      },
+      {
+        "before_stator_filter": 208,
+        "count": 56,
+        "minimum": 33816576,
+        "query_ns": 4180712,
+        "search_reduction_ns": 1803888
+      }
+    ],
+    "sha256": "d8adb0d502e023301c8ca0cc713706dddbd05be718e973a770a574d8f79c8c62"
+  },
+  "int_still20": {
+    "first": {
+      "before_stator_filter": 1124,
+      "count": 1124,
+      "minimum": 13889101250810609664,
+      "query_ns": 3210881,
+      "search_reduction_ns": 777878
+    },
+    "samples": [
+      {
+        "before_stator_filter": 1124,
+        "count": 1124,
+        "minimum": 13889101250810609664,
+        "query_ns": 3411640,
+        "search_reduction_ns": 800850
+      },
+      {
+        "before_stator_filter": 1124,
+        "count": 1124,
+        "minimum": 13889101250810609664,
+        "query_ns": 3397425,
+        "search_reduction_ns": 782927
+      },
+      {
+        "before_stator_filter": 1124,
+        "count": 1124,
+        "minimum": 13889101250810609664,
+        "query_ns": 3098848,
+        "search_reduction_ns": 822000
+      },
+      {
+        "before_stator_filter": 1124,
+        "count": 1124,
+        "minimum": 13889101250810609664,
+        "query_ns": 3177564,
+        "search_reduction_ns": 802243
+      },
+      {
+        "before_stator_filter": 1124,
+        "count": 1124,
+        "minimum": 13889101250810609664,
+        "query_ns": 3471542,
+        "search_reduction_ns": 1017795
+      },
+      {
+        "before_stator_filter": 1124,
+        "count": 1124,
+        "minimum": 13889101250810609664,
+        "query_ns": 3100723,
+        "search_reduction_ns": 779291
+      },
+      {
+        "before_stator_filter": 1124,
+        "count": 1124,
+        "minimum": 13889101250810609664,
+        "query_ns": 3130256,
+        "search_reduction_ns": 791253
+      },
+      {
+        "before_stator_filter": 1124,
+        "count": 1124,
+        "minimum": 13889101250810609664,
+        "query_ns": 3815071,
+        "search_reduction_ns": 794810
+      },
+      {
+        "before_stator_filter": 1124,
+        "count": 1124,
+        "minimum": 13889101250810609664,
+        "query_ns": 3080985,
+        "search_reduction_ns": 816280
+      },
+      {
+        "before_stator_filter": 1124,
+        "count": 1124,
+        "minimum": 13889101250810609664,
+        "query_ns": 3649855,
+        "search_reduction_ns": 833321
+      },
+      {
+        "before_stator_filter": 1124,
+        "count": 1124,
+        "minimum": 13889101250810609664,
+        "query_ns": 3088859,
+        "search_reduction_ns": 850904
+      },
+      {
+        "before_stator_filter": 1124,
+        "count": 1124,
+        "minimum": 13889101250810609664,
+        "query_ns": 3383919,
+        "search_reduction_ns": 818995
+      },
+      {
+        "before_stator_filter": 1124,
+        "count": 1124,
+        "minimum": 13889101250810609664,
+        "query_ns": 3022827,
+        "search_reduction_ns": 786895
+      },
+      {
+        "before_stator_filter": 1124,
+        "count": 1124,
+        "minimum": 13889101250810609664,
+        "query_ns": 3281238,
+        "search_reduction_ns": 784610
+      },
+      {
+        "before_stator_filter": 1124,
+        "count": 1124,
+        "minimum": 13889101250810609664,
+        "query_ns": 3582278,
+        "search_reduction_ns": 821058
+      }
+    ],
+    "sha256": "68998c2310628c82abdd524440ed9cd8a1c07a18d85cbd8a4d208b8d69002b8e"
+  },
+  "int_still8": {
+    "first": {
+      "before_stator_filter": 268,
+      "count": 268,
+      "minimum": 13889101250810609664,
+      "query_ns": 5830112,
+      "search_reduction_ns": 234487
+    },
+    "samples": [
+      {
+        "before_stator_filter": 268,
+        "count": 268,
+        "minimum": 13889101250810609664,
+        "query_ns": 4572062,
+        "search_reduction_ns": 208939
+      },
+      {
+        "before_stator_filter": 268,
+        "count": 268,
+        "minimum": 13889101250810609664,
+        "query_ns": 2599459,
+        "search_reduction_ns": 210783
+      },
+      {
+        "before_stator_filter": 268,
+        "count": 268,
+        "minimum": 13889101250810609664,
+        "query_ns": 2734500,
+        "search_reduction_ns": 288267
+      },
+      {
+        "before_stator_filter": 268,
+        "count": 268,
+        "minimum": 13889101250810609664,
+        "query_ns": 2668727,
+        "search_reduction_ns": 211984
+      },
+      {
+        "before_stator_filter": 268,
+        "count": 268,
+        "minimum": 13889101250810609664,
+        "query_ns": 2729752,
+        "search_reduction_ns": 191096
+      },
+      {
+        "before_stator_filter": 268,
+        "count": 268,
+        "minimum": 13889101250810609664,
+        "query_ns": 2788612,
+        "search_reduction_ns": 210542
+      },
+      {
+        "before_stator_filter": 268,
+        "count": 268,
+        "minimum": 13889101250810609664,
+        "query_ns": 2468044,
+        "search_reduction_ns": 207757
+      },
+      {
+        "before_stator_filter": 268,
+        "count": 268,
+        "minimum": 13889101250810609664,
+        "query_ns": 2604378,
+        "search_reduction_ns": 189683
+      },
+      {
+        "before_stator_filter": 268,
+        "count": 268,
+        "minimum": 13889101250810609664,
+        "query_ns": 2392243,
+        "search_reduction_ns": 205142
+      },
+      {
+        "before_stator_filter": 268,
+        "count": 268,
+        "minimum": 13889101250810609664,
+        "query_ns": 2763054,
+        "search_reduction_ns": 194953
+      },
+      {
+        "before_stator_filter": 268,
+        "count": 268,
+        "minimum": 13889101250810609664,
+        "query_ns": 2411880,
+        "search_reduction_ns": 187600
+      },
+      {
+        "before_stator_filter": 268,
+        "count": 268,
+        "minimum": 13889101250810609664,
+        "query_ns": 2682172,
+        "search_reduction_ns": 231481
+      },
+      {
+        "before_stator_filter": 268,
+        "count": 268,
+        "minimum": 13889101250810609664,
+        "query_ns": 2623393,
+        "search_reduction_ns": 193150
+      },
+      {
+        "before_stator_filter": 268,
+        "count": 268,
+        "minimum": 13889101250810609664,
+        "query_ns": 2555608,
+        "search_reduction_ns": 188311
+      },
+      {
+        "before_stator_filter": 268,
+        "count": 268,
+        "minimum": 13889101250810609664,
+        "query_ns": 2555057,
+        "search_reduction_ns": 214369
+      }
+    ],
+    "sha256": "afc3a6862959385147bab40e0c6e29c8021f5de5cacba6205e1693afa90c48ca"
+  },
+  "life_blinkers": {
+    "first": {
+      "before_stator_filter": 28,
+      "count": 28,
+      "minimum": 1792,
+      "query_ns": 276144,
+      "search_reduction_ns": 229597
+    },
+    "samples": [
+      {
+        "before_stator_filter": 28,
+        "count": 28,
+        "minimum": 1792,
+        "query_ns": 214259,
+        "search_reduction_ns": 198129
+      },
+      {
+        "before_stator_filter": 28,
+        "count": 28,
+        "minimum": 1792,
+        "query_ns": 173653,
+        "search_reduction_ns": 159216
+      },
+      {
+        "before_stator_filter": 28,
+        "count": 28,
+        "minimum": 1792,
+        "query_ns": 154116,
+        "search_reduction_ns": 140521
+      },
+      {
+        "before_stator_filter": 28,
+        "count": 28,
+        "minimum": 1792,
+        "query_ns": 145291,
+        "search_reduction_ns": 132587
+      },
+      {
+        "before_stator_filter": 28,
+        "count": 28,
+        "minimum": 1792,
+        "query_ns": 141844,
+        "search_reduction_ns": 129561
+      },
+      {
+        "before_stator_filter": 28,
+        "count": 28,
+        "minimum": 1792,
+        "query_ns": 140662,
+        "search_reduction_ns": 129150
+      },
+      {
+        "before_stator_filter": 28,
+        "count": 28,
+        "minimum": 1792,
+        "query_ns": 139560,
+        "search_reduction_ns": 128219
+      },
+      {
+        "before_stator_filter": 28,
+        "count": 28,
+        "minimum": 1792,
+        "query_ns": 143196,
+        "search_reduction_ns": 131885
+      },
+      {
+        "before_stator_filter": 28,
+        "count": 28,
+        "minimum": 1792,
+        "query_ns": 140120,
+        "search_reduction_ns": 127777
+      },
+      {
+        "before_stator_filter": 28,
+        "count": 28,
+        "minimum": 1792,
+        "query_ns": 167481,
+        "search_reduction_ns": 155429
+      },
+      {
+        "before_stator_filter": 28,
+        "count": 28,
+        "minimum": 1792,
+        "query_ns": 144629,
+        "search_reduction_ns": 132677
+      },
+      {
+        "before_stator_filter": 28,
+        "count": 28,
+        "minimum": 1792,
+        "query_ns": 166550,
+        "search_reduction_ns": 155078
+      },
+      {
+        "before_stator_filter": 28,
+        "count": 28,
+        "minimum": 1792,
+        "query_ns": 216382,
+        "search_reduction_ns": 190965
+      },
+      {
+        "before_stator_filter": 28,
+        "count": 28,
+        "minimum": 1792,
+        "query_ns": 198911,
+        "search_reduction_ns": 184814
+      },
+      {
+        "before_stator_filter": 28,
+        "count": 28,
+        "minimum": 1792,
+        "query_ns": 200403,
+        "search_reduction_ns": 187650
+      }
+    ],
+    "sha256": "7f8a85bc41e37a39fdea4759316df14a5fc3c67cc90c562dd7a5fd289f70bfed"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "int_still4": {
+    "templates": 127,
+    "solutions_hash": "defc13aff81bdf2c8d890c9f5f9462258eb6604c628be2e3f2931fdde0514ad1"
+  },
+  "int_p2_4": {
+    "templates": 127,
+    "solutions_hash": "6e96c795f694e95fba5ffc0a7b7d609fbf4eacf28835272d6cc200360eb33743"
+  },
+  "int_no_stator": {
+    "templates": 127,
+    "solutions_hash": "61b37d49babd6b11a9a5a8de77c0a50a6fc2cc7e0e75c57a57ff1919b2eddc01"
+  },
+  "life_still4": {
+    "templates": 127,
+    "solutions_hash": "c5b9833b02c9a7c6085df98ddaa8e986dd19fe8a26b167b23ac0dae503509fcd"
+  },
+  "life_empty3": {
+    "templates": 127,
+    "solutions_hash": "ec3e3f34b1ed7f551522cd727ba4e749acd4b5dac1d6a438a91f9cc2ca67620c"
+  },
+  "p4_no_stator": {
+    "templates": 127,
+    "solutions_hash": "ef67bd29015dc93d6f787587e26fb334a5f912a4f20048dcc4f1ac45ed35bfb6"
+  },
+  "p3_no_stator": {
+    "templates": 127,
+    "solutions_hash": "41b8ecb617578fbfd21e5790c92247b2f313d754016143a4e8d04a03a0c95a80"
+  },
+  "rectangle": {
+    "templates": 127,
+    "solutions_hash": "046f26b37e9f51c8c37f435b791d2aac7e7f24ab45193f44a11fbcc741873d00"
+  },
+  "dense4": {
+    "templates": 127,
+    "solutions_hash": "640e15004e3f8c9f43bb91fd0702650ca1b6ce9a7b3d2eb72b46d88c7ae220fc"
+  }
+}

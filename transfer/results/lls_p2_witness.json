@@ -1,0 +1,10 @@
+{
+  "engine": "LLS 6 + PicoSAT",
+  "rule": "B2en3-an6n8/S2345a",
+  "width": 3,
+  "height": 3,
+  "period": 2,
+  "solutions": 10,
+  "wall_s": 0.24181036300001324,
+  "sha256_sorted_le64": "86ca3d9be707650b43ebab8c6f7e48cc28c5a1ab3cb0ca55523b0be261579e3a"
+}

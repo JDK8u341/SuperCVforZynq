@@ -1,0 +1,425 @@
+{
+  "int_still4": {
+    "batches": {
+      "1": {
+        "median_us": 1.200009137392044,
+        "round_medians_us": [
+          1.200009137392044,
+          1.9998988136649132,
+          1.100008375942707
+        ],
+        "digest": "8a26e682196870e3eb8040cc5a1523e052f4eec8a37b83fa0c07e9575ebb8661"
+      },
+      "8": {
+        "median_us": 2.00001522898674,
+        "round_medians_us": [
+          1.700012944638729,
+          2.00001522898674,
+          2.199900336563587
+        ],
+        "digest": "46cbeddab2ae92f63034d4af865702513429cd5d4976d4516ccfd5e5860c7134"
+      },
+      "32": {
+        "median_us": 2.200016751885414,
+        "round_medians_us": [
+          2.09989957511425,
+          2.200016751885414,
+          3.100023604929447
+        ],
+        "digest": "eeca6eb582221ff672ce92ced8a496e7242277d7a74556b4f90cd8ea07b5baaf"
+      },
+      "128": {
+        "median_us": 4.600035026669502,
+        "round_medians_us": [
+          4.499917849898338,
+          4.699919372797012,
+          4.600035026669502
+        ],
+        "digest": "2f2d0946e0f509ec1e55cdeff7994ef221e0c0620e5ae8e444f2afa7259d9e29"
+      }
+    },
+    "solution_count": 333,
+    "median_build_s": 0.0030982999596744776,
+    "files": [
+      "index_ryzen_buffers.json",
+      "index_ryzen_buffers_r2.json",
+      "index_ryzen_buffers_r3.json"
+    ]
+  },
+  "int_p2_4": {
+    "batches": {
+      "1": {
+        "median_us": 1.200009137392044,
+        "round_medians_us": [
+          1.100008375942707,
+          1.3998942449688911,
+          1.200009137392044
+        ],
+        "digest": "88823d4caac37b339596d34587da7e1d5b1c4f34fee757bf463351435e66fa6f"
+      },
+      "8": {
+        "median_us": 1.400010660290718,
+        "round_medians_us": [
+          1.400010660290718,
+          1.600012183189392,
+          1.400010660290718
+        ],
+        "digest": "a22a87546b88e875ff3b03e1b9acbd3de154a4b4b79af2b004ac199d665728f7"
+      },
+      "32": {
+        "median_us": 2.500019036233425,
+        "round_medians_us": [
+          2.100015990436077,
+          2.500019036233425,
+          3.2999087125062943
+        ],
+        "digest": "f10aa092a3f40f3aa56f080198fdc4d91cfc6c12562a93dba367753a027bb5bb"
+      },
+      "128": {
+        "median_us": 5.200039595365524,
+        "round_medians_us": [
+          5.09992241859436,
+          5.200039595365524,
+          6.400048732757568
+        ],
+        "digest": "183331993ffe294a6c880813fe8800ac647f8b77f5239518e2a8fe6212823c38"
+      }
+    },
+    "solution_count": 38,
+    "median_build_s": 0.004051099997013807,
+    "files": [
+      "index_ryzen_buffers.json",
+      "index_ryzen_buffers_r2.json",
+      "index_ryzen_buffers_r3.json"
+    ]
+  },
+  "int_no_stator": {
+    "batches": {
+      "1": {
+        "median_us": 1.200009137392044,
+        "round_medians_us": [
+          1.100008375942707,
+          1.200009137392044,
+          2.00001522898674
+        ],
+        "digest": "17d4adb9d7301faec5b64c5569ab7c27fbc492c4840a846940010228cb4c0bd6"
+      },
+      "8": {
+        "median_us": 1.400010660290718,
+        "round_medians_us": [
+          1.400010660290718,
+          1.400010660290718,
+          1.500011421740055
+        ],
+        "digest": "f5151fc962ab77373600ace3c0499380327702b102016e5c15fcdb1841d5323a"
+      },
+      "32": {
+        "median_us": 2.300017513334751,
+        "round_medians_us": [
+          2.200016751885414,
+          2.300017513334751,
+          2.300017513334751
+        ],
+        "digest": "63efa738e43f57d4f5097d0b56722544dc73d55e07af642c35d89afa9d518677"
+      },
+      "128": {
+        "median_us": 5.399924702942371,
+        "round_medians_us": [
+          5.100038833916187,
+          6.599933840334415,
+          5.399924702942371
+        ],
+        "digest": "459a31a817aa16717c26988b983ac03dc5d650df4d56cd8cbb5faa14704f3abd"
+      }
+    },
+    "solution_count": 22,
+    "median_build_s": 0.004256599931977689,
+    "files": [
+      "index_ryzen_buffers.json",
+      "index_ryzen_buffers_r2.json",
+      "index_ryzen_buffers_r3.json"
+    ]
+  },
+  "life_still4": {
+    "batches": {
+      "1": {
+        "median_us": 1.1998927220702171,
+        "round_medians_us": [
+          1.100008375942707,
+          1.1998927220702171,
+          1.1998927220702171
+        ],
+        "digest": "fc96ef2de219ed71634fc73f6e9fdf63cba410f0eea408007df9b8d4c8b744c1"
+      },
+      "8": {
+        "median_us": 1.400010660290718,
+        "round_medians_us": [
+          1.3998942449688911,
+          1.400010660290718,
+          1.400010660290718
+        ],
+        "digest": "10d04a0753dc229132283ad87fadc1170ae296b4f39570ef4ed314dc0cc708fe"
+      },
+      "32": {
+        "median_us": 2.100015990436077,
+        "round_medians_us": [
+          2.100015990436077,
+          2.100015990436077,
+          2.200016751885414
+        ],
+        "digest": "23a520fa5f9b70e67d988a6bd68233b71bb200b57c6ba6821f4b028e2e482d52"
+      },
+      "128": {
+        "median_us": 4.900037311017513,
+        "round_medians_us": [
+          4.800036549568176,
+          5.00003807246685,
+          4.900037311017513
+        ],
+        "digest": "3df2a3de1f8c719590ae3ac3e88521157df0f08fd7145bedf32f8944b99afeb1"
+      }
+    },
+    "solution_count": 82,
+    "median_build_s": 0.0028421999886631966,
+    "files": [
+      "index_ryzen_buffers.json",
+      "index_ryzen_buffers_r2.json",
+      "index_ryzen_buffers_r3.json"
+    ]
+  },
+  "life_empty3": {
+    "batches": {
+      "1": {
+        "median_us": 1.100008375942707,
+        "round_medians_us": [
+          1.100008375942707,
+          1.100008375942707,
+          1.200009137392044
+        ],
+        "digest": "ff84ea8c9a739be6da461634d28bbe5a82b1f41d1038319b0613ba043dba1c36"
+      },
+      "8": {
+        "median_us": 1.5998957678675652,
+        "round_medians_us": [
+          1.900014467537403,
+          1.5998957678675652,
+          1.00000761449337
+        ],
+        "digest": "d1a331885d731ce865899482778161ad185af0f2feaab15b21f99ca4609e6049"
+      },
+      "32": {
+        "median_us": 1.200009137392044,
+        "round_medians_us": [
+          1.200009137392044,
+          1.200009137392044,
+          1.100008375942707
+        ],
+        "digest": "ad6a17180b641ee6a8df79ecff52da41ae7c8351bd760d4d5866347cf168b370"
+      },
+      "128": {
+        "median_us": 1.300009898841381,
+        "round_medians_us": [
+          1.300009898841381,
+          1.300009898841381,
+          1.300009898841381
+        ],
+        "digest": "d63a21389a8bf42ea337ce7097e559aa198f576fbc096920a81489f586f0a89c"
+      }
+    },
+    "solution_count": 0,
+    "median_build_s": 3.769993782043457e-05,
+    "files": [
+      "index_ryzen_buffers.json",
+      "index_ryzen_buffers_r2.json",
+      "index_ryzen_buffers_r3.json"
+    ]
+  },
+  "p4_no_stator": {
+    "batches": {
+      "1": {
+        "median_us": 1.100008375942707,
+        "round_medians_us": [
+          1.100008375942707,
+          1.300009898841381,
+          1.100008375942707
+        ],
+        "digest": "5c95afc3628d8df64d7e3926dab890f285f3a36a115b0e8ff7f46d18b311c3c3"
+      },
+      "8": {
+        "median_us": 1.200009137392044,
+        "round_medians_us": [
+          1.200009137392044,
+          1.300009898841381,
+          1.200009137392044
+        ],
+        "digest": "64fa08b1bf6bfcee05e6ea114dd0c8aa495eac1ec885492207f485679da81cc6"
+      },
+      "32": {
+        "median_us": 1.400010660290718,
+        "round_medians_us": [
+          1.400010660290718,
+          1.500011421740055,
+          1.400010660290718
+        ],
+        "digest": "96e3e82283d847e07adb2d6d3a3b5d244292721311035ce513783a8ab33e89fe"
+      },
+      "128": {
+        "median_us": 2.00001522898674,
+        "round_medians_us": [
+          1.900014467537403,
+          2.100015990436077,
+          2.00001522898674
+        ],
+        "digest": "1ce4c7e359bd9a8e9cb9ec4f3fbb2e5c8a4a8a05acd42b5488e64a063a6ba89d"
+      }
+    },
+    "solution_count": 8,
+    "median_build_s": 4.329998046159744e-05,
+    "files": [
+      "index_ryzen_buffers.json",
+      "index_ryzen_buffers_r2.json",
+      "index_ryzen_buffers_r3.json"
+    ]
+  },
+  "p3_no_stator": {
+    "batches": {
+      "1": {
+        "median_us": 1.200009137392044,
+        "round_medians_us": [
+          1.100008375942707,
+          1.900014467537403,
+          1.200009137392044
+        ],
+        "digest": "db951f8e9d147007ec463c8c6ebfe34ed0758145bba83fe940c9f27a215634bf"
+      },
+      "8": {
+        "median_us": 1.200009137392044,
+        "round_medians_us": [
+          1.100008375942707,
+          1.300009898841381,
+          1.200009137392044
+        ],
+        "digest": "584fc9fec6ff26c9d9e1930e33c0220e783d400f737a83334ba9af49611db1b5"
+      },
+      "32": {
+        "median_us": 1.3998942449688911,
+        "round_medians_us": [
+          1.300009898841381,
+          2.200016751885414,
+          1.3998942449688911
+        ],
+        "digest": "b68f0a73727d5041d0d254c8bd2803b386f4442335be91298862e3881aecbe16"
+      },
+      "128": {
+        "median_us": 1.600012183189392,
+        "round_medians_us": [
+          1.500011421740055,
+          1.6998965293169022,
+          1.600012183189392
+        ],
+        "digest": "abcc62e16842ecb4072172699dc3408a380bd079db3cba93b7925dec274aeab8"
+      }
+    },
+    "solution_count": 3,
+    "median_build_s": 4.060007631778717e-05,
+    "files": [
+      "index_ryzen_buffers.json",
+      "index_ryzen_buffers_r2.json",
+      "index_ryzen_buffers_r3.json"
+    ]
+  },
+  "rectangle": {
+    "batches": {
+      "1": {
+        "median_us": 1.100008375942707,
+        "round_medians_us": [
+          1.100008375942707,
+          1.100008375942707,
+          1.100008375942707
+        ],
+        "digest": "a209a6b121daf7d97385743460d7c79f4eceb5dd124b56a69176c35678203739"
+      },
+      "8": {
+        "median_us": 1.200009137392044,
+        "round_medians_us": [
+          1.100008375942707,
+          1.200009137392044,
+          1.200009137392044
+        ],
+        "digest": "0e222eb7ccc6d12bb7a12e16aa4725d0008c7bcd493bfc4aa79051becc09a601"
+      },
+      "32": {
+        "median_us": 1.300009898841381,
+        "round_medians_us": [
+          1.200009137392044,
+          1.300009898841381,
+          1.900014467537403
+        ],
+        "digest": "b416d58f638836f8ec4725f2ca76cbbd30c67db86462198673341b7a0e92e850"
+      },
+      "128": {
+        "median_us": 1.600012183189392,
+        "round_medians_us": [
+          1.500011421740055,
+          1.700012944638729,
+          1.600012183189392
+        ],
+        "digest": "ab235c1830afc91ca08d9284e4222d610aac722049b90596bfc1bd1b8a938b99"
+      }
+    },
+    "solution_count": 4,
+    "median_build_s": 0.00023120001424103975,
+    "files": [
+      "index_ryzen_buffers.json",
+      "index_ryzen_buffers_r2.json",
+      "index_ryzen_buffers_r3.json"
+    ]
+  },
+  "dense4": {
+    "batches": {
+      "1": {
+        "median_us": 1.100008375942707,
+        "round_medians_us": [
+          1.100008375942707,
+          1.300009898841381,
+          1.100008375942707
+        ],
+        "digest": "074c78c745b043e3ce00fe9e1f2b2f5876ca764f75b85cbd5d533207be5c02ca"
+      },
+      "8": {
+        "median_us": 1.200009137392044,
+        "round_medians_us": [
+          1.200009137392044,
+          1.300009898841381,
+          1.200009137392044
+        ],
+        "digest": "30363996d2cab5d837ac5f07efe120e3baba061775cec6d2fe79315c5ffa9d8d"
+      },
+      "32": {
+        "median_us": 1.500011421740055,
+        "round_medians_us": [
+          2.00001522898674,
+          1.500011421740055,
+          1.300009898841381
+        ],
+        "digest": "5558f24702c8d8f193a479d623668734152d215d1d67375d1af6efa697d09e02"
+      },
+      "128": {
+        "median_us": 2.00001522898674,
+        "round_medians_us": [
+          1.9998988136649132,
+          3.00002284348011,
+          2.00001522898674
+        ],
+        "digest": "3fd22ce24312ddc1d2ca876da513741a76551d3102b499282e0e4c00828bedb9"
+      }
+    },
+    "solution_count": 65535,
+    "median_build_s": 0.002969800028949976,
+    "files": [
+      "index_ryzen_buffers.json",
+      "index_ryzen_buffers_r2.json",
+      "index_ryzen_buffers_r3.json"
+    ]
+  }
+}

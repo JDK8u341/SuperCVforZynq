@@ -54,8 +54,8 @@ __device__ void hit(unsigned seed, U64 *out) {
     atomicAdd(out+1, static_cast<U64>(seed));
 }
 
-template<bool sparse>
-__global__ void four_steps(unsigned total, U64 *out) {
+template<bool sparse, bool supplied_ids=false>
+__global__ void four_steps(unsigned total, U64 *out, const unsigned *ids=nullptr) {
     unsigned tid = blockIdx.x * blockDim.x + threadIdx.x;
     int y = threadIdx.x & 15;
     unsigned group = 0xffffu << (threadIdx.x & 16);
@@ -64,6 +64,7 @@ __global__ void four_steps(unsigned total, U64 *out) {
     unsigned rank = base + (y & 1);
     unsigned id = rank < total ? rank : 0;
     if (sparse && y < 2 && rank < total) id = five_cell_id(rank);
+    if (supplied_ids && y < 2 && rank < total) id = ids[rank];
     unsigned s0 = __shfl_sync(group, id, 0, 16);
     unsigned s1 = __shfl_sync(group, id, 1, 16);
     unsigned initial = seed_row(s0, y) | (seed_row(s1, y) << 16);

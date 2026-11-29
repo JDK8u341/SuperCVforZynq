@@ -1,0 +1,9 @@
+{
+  "engine": "PL count + ARM reconstruction and replay",
+  "rule": "B2en3-an6n8/S2345a",
+  "width": 3,
+  "height": 3,
+  "solutions": 45,
+  "wall_s": 4.98122803500155,
+  "sha256_sorted_le64": "5d06fababa3fb984f06c5fbacd4d79e6ba2e591691980fba3a4c11f3832bbe70"
+}

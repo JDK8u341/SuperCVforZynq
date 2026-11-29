@@ -1,0 +1,3695 @@
+{
+  "int_still8": {
+    "backends": {
+      "cuda_capture": {
+        "first_us": 184.9000109359622,
+        "build_us": 159.30004883557558,
+        "query_us": 19.099912606179714,
+        "prepare_and_query_us": 20.999927073717117,
+        "files": [
+          "resident_cuda_capture_r1.json",
+          "resident_cuda_capture_r2.json",
+          "resident_cuda_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 268,
+          "nodes": 3872,
+          "projections": 512,
+          "pairs": 3360,
+          "builder": "desktop-split",
+          "build_cycles": 0,
+          "hardware_pairs": 3360,
+          "compile_s": 0.00010539998766034842,
+          "setup_s": 0
+        },
+        "timed_pins": 23,
+        "open_ms": 0.02719997428357601,
+        "compatible_query_us": 19.000028260052204,
+        "initial_domain_us": 103474.1000039503
+      },
+      "cuda_scan": {
+        "first_us": 55.299955420196056,
+        "build_us": 8.199946023523808,
+        "query_us": 47.200010158121586,
+        "prepare_and_query_us": 81.40003774315119,
+        "files": [
+          "resident_cuda_scan_r1.json",
+          "resident_cuda_scan_r2.json",
+          "resident_cuda_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 1.4735000440850854,
+        "compatible_query_us": 47.200010158121586,
+        "initial_domain_us": 99890.49995783716
+      },
+      "cuda_software": {
+        "first_us": 1083.7999871000648,
+        "build_us": 722.1000269055367,
+        "query_us": 19.300030544400215,
+        "prepare_and_query_us": 20.999927073717117,
+        "files": [
+          "resident_cuda_software_r1.json",
+          "resident_cuda_software_r2.json",
+          "resident_cuda_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 268,
+          "nodes": 4293,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.0005632999818772078,
+          "setup_s": 0
+        },
+        "timed_pins": 23,
+        "open_ms": 0.034100026823580265,
+        "compatible_query_us": 19.400031305849552,
+        "initial_domain_us": 99763.00003472716
+      },
+      "cuda_ternary": {
+        "first_us": 73.29997606575489,
+        "build_us": 7.8999437391757965,
+        "query_us": 65.00002928078175,
+        "prepare_and_query_us": 94.50002107769251,
+        "files": [
+          "resident_cuda_ternary_r1.json",
+          "resident_cuda_ternary_r2.json",
+          "resident_cuda_ternary_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 2.388299908488989,
+        "compatible_query_us": 65.00002928078175,
+        "initial_domain_us": 101422.99998551607
+      },
+      "pl_capture": {
+        "first_us": 686.0450012027286,
+        "build_us": 666.0590006504208,
+        "query_us": 15.612997231073678,
+        "prepare_and_query_us": 68.094002926955,
+        "files": [
+          "resident_pl_capture_r1.json",
+          "resident_pl_capture_r2.json",
+          "resident_pl_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 268,
+          "nodes": 3872,
+          "projections": 512,
+          "pairs": 3360,
+          "builder": "pl-split",
+          "build_cycles": 3896,
+          "hardware_pairs": 3360,
+          "compile_s": 9.045899787452072e-05,
+          "setup_s": 8.222199903684668e-05
+        },
+        "timed_pins": 23,
+        "open_ms": 3892.0660610019695,
+        "compatible_query_us": 15.716999769210815,
+        "initial_domain_us": 17698.840998491505
+      },
+      "pl_scan": {
+        "first_us": 620.8350023371167,
+        "build_us": 165.9179979469627,
+        "query_us": 75.87599975522608,
+        "prepare_and_query_us": 1075.945001502987,
+        "files": [
+          "resident_pl_scan_r1.json",
+          "resident_pl_scan_r2.json",
+          "resident_pl_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 4010.291212998709,
+        "compatible_query_us": 75.87599975522608,
+        "initial_domain_us": 17256.111997994594
+      },
+      "pl_software": {
+        "first_us": 6740.807002643123,
+        "build_us": 6718.463002471253,
+        "query_us": 16.371999663533643,
+        "prepare_and_query_us": 70.1669996487908,
+        "files": [
+          "resident_pl_software_r1.json",
+          "resident_pl_software_r2.json",
+          "resident_pl_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 268,
+          "nodes": 4293,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.005751288997998927,
+          "setup_s": 0.0003415219980524853
+        },
+        "timed_pins": 23,
+        "open_ms": 4012.219886000821,
+        "compatible_query_us": 16.589998267591,
+        "initial_domain_us": 42118.19200281752
+      },
+      "pl_ternary": {
+        "first_us": 290.0500003306661,
+        "build_us": 232.1920001122635,
+        "query_us": 50.85099837742746,
+        "prepare_and_query_us": 1093.8849991362076,
+        "files": [
+          "resident_pl_ternary_r1.json",
+          "resident_pl_ternary_r2.json",
+          "resident_pl_ternary_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 4191.683580000245,
+        "compatible_query_us": 50.85099837742746,
+        "initial_domain_us": 17957.01800074312
+      },
+      "ryzen_capture": {
+        "first_us": 135.69998554885387,
+        "build_us": 133.90008825808764,
+        "query_us": 1.300009898841381,
+        "prepare_and_query_us": 2.300017513334751,
+        "files": [
+          "resident_ryzen_capture_r1.json",
+          "resident_ryzen_capture_r2.json",
+          "resident_ryzen_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 268,
+          "nodes": 3872,
+          "projections": 512,
+          "pairs": 3360,
+          "builder": "desktop-split",
+          "build_cycles": 0,
+          "hardware_pairs": 3360,
+          "compile_s": 0.0001105000264942646,
+          "setup_s": 0
+        },
+        "timed_pins": 23,
+        "open_ms": 0.02629996743053198,
+        "compatible_query_us": 1.300009898841381,
+        "initial_domain_us": 2740.3999119997025
+      },
+      "ryzen_scan": {
+        "first_us": 1849.7999990358949,
+        "build_us": 6.700051017105579,
+        "query_us": 60.600112192332745,
+        "prepare_and_query_us": 86.50007657706738,
+        "files": [
+          "resident_ryzen_scan_r1.json",
+          "resident_ryzen_scan_r2.json",
+          "resident_ryzen_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 1.249799970537424,
+        "compatible_query_us": 60.600112192332745,
+        "initial_domain_us": 3040.3999844565988
+      },
+      "ryzen_software": {
+        "first_us": 233.40003099292517,
+        "build_us": 229.7000028192997,
+        "query_us": 1.300009898841381,
+        "prepare_and_query_us": 2.300017513334751,
+        "files": [
+          "resident_ryzen_software_r1.json",
+          "resident_ryzen_software_r2.json",
+          "resident_ryzen_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 268,
+          "nodes": 4293,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.0002066000597551465,
+          "setup_s": 0
+        },
+        "timed_pins": 23,
+        "open_ms": 0.02180004958063364,
+        "compatible_query_us": 1.300009898841381,
+        "initial_domain_us": 2953.3999040722847
+      },
+      "ryzen_ternary": {
+        "first_us": 208.19995552301407,
+        "build_us": 5.900044925510883,
+        "query_us": 23.89994915574789,
+        "prepare_and_query_us": 52.1000474691391,
+        "files": [
+          "resident_ryzen_ternary_r1.json",
+          "resident_ryzen_ternary_r2.json",
+          "resident_ryzen_ternary_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 1.3270999770611525,
+        "compatible_query_us": 23.89994915574789,
+        "initial_domain_us": 2891.3000132888556
+      }
+    },
+    "count": 268,
+    "minimum": 13889101250810609664,
+    "domain_sha256": "afc3a6862959385147bab40e0c6e29c8021f5de5cacba6205e1693afa90c48ca"
+  },
+  "int_still20": {
+    "backends": {
+      "cuda_capture": {
+        "first_us": 166.39998648315668,
+        "build_us": 131.1999512836337,
+        "query_us": 20.7500415854156,
+        "prepare_and_query_us": 22.750056814402342,
+        "files": [
+          "resident_cuda_capture_r1.json",
+          "resident_cuda_capture_r2.json",
+          "resident_cuda_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 1124,
+          "nodes": 17488,
+          "projections": 2048,
+          "pairs": 15440,
+          "builder": "desktop-split",
+          "build_cycles": 0,
+          "hardware_pairs": 15440,
+          "compile_s": 0.0005356000037863851,
+          "setup_s": 0
+        },
+        "timed_pins": 22,
+        "open_ms": 0.02719997428357601,
+        "compatible_query_us": 20.900042727589607,
+        "initial_domain_us": 249.0000333636999
+      },
+      "cuda_scan": {
+        "first_us": 286.4999696612358,
+        "build_us": 6.600050255656242,
+        "query_us": 37.39999374374747,
+        "prepare_and_query_us": 65.05002966150641,
+        "files": [
+          "resident_cuda_scan_r1.json",
+          "resident_cuda_scan_r2.json",
+          "resident_cuda_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 18,
+        "open_ms": 1.4735000440850854,
+        "compatible_query_us": 37.39999374374747,
+        "initial_domain_us": 328.10005359351635
+      },
+      "cuda_software": {
+        "first_us": 2022.7000350132585,
+        "build_us": 1630.999962799251,
+        "query_us": 20.99998528137803,
+        "prepare_and_query_us": 22.999942302703857,
+        "files": [
+          "resident_cuda_software_r1.json",
+          "resident_cuda_software_r2.json",
+          "resident_cuda_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 1124,
+          "nodes": 24513,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.0020852999296039343,
+          "setup_s": 0
+        },
+        "timed_pins": 22,
+        "open_ms": 0.034100026823580265,
+        "compatible_query_us": 21.199986804276705,
+        "initial_domain_us": 2817.200031131506
+      },
+      "cuda_ternary": {
+        "first_us": 77.69989315420389,
+        "build_us": 10.100076906383038,
+        "query_us": 70.65001409500837,
+        "prepare_and_query_us": 109.4000181183219,
+        "files": [
+          "resident_cuda_ternary_r1.json",
+          "resident_cuda_ternary_r2.json",
+          "resident_cuda_ternary_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 18,
+        "open_ms": 2.388299908488989,
+        "compatible_query_us": 70.65001409500837,
+        "initial_domain_us": 162.50007320195436
+      },
+      "pl_capture": {
+        "first_us": 779.6969985065516,
+        "build_us": 760.2149999001995,
+        "query_us": 16.788000721135177,
+        "prepare_and_query_us": 69.82850027270615,
+        "files": [
+          "resident_pl_capture_r1.json",
+          "resident_pl_capture_r2.json",
+          "resident_pl_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 1124,
+          "nodes": 17488,
+          "projections": 2048,
+          "pairs": 15440,
+          "builder": "pl-split",
+          "build_cycles": 17512,
+          "hardware_pairs": 15440,
+          "compile_s": 0.0001888840015453752,
+          "setup_s": 8.514900036971085e-05
+        },
+        "timed_pins": 22,
+        "open_ms": 3892.0660610019695,
+        "compatible_query_us": 16.848000086611137,
+        "initial_domain_us": 1386.666001053527
+      },
+      "pl_scan": {
+        "first_us": 6529.4159976474475,
+        "build_us": 168.42699915287085,
+        "query_us": 261.0219999041874,
+        "prepare_and_query_us": 1181.093999548466,
+        "files": [
+          "resident_pl_scan_r1.json",
+          "resident_pl_scan_r2.json",
+          "resident_pl_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 18,
+        "open_ms": 4010.291212998709,
+        "compatible_query_us": 261.0219999041874,
+        "initial_domain_us": 6759.922001947416
+      },
+      "pl_software": {
+        "first_us": 33133.93099961104,
+        "build_us": 33110.31500197714,
+        "query_us": 17.532000128994696,
+        "prepare_and_query_us": 72.35950215545017,
+        "files": [
+          "resident_pl_software_r1.json",
+          "resident_pl_software_r2.json",
+          "resident_pl_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 1124,
+          "nodes": 24513,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.03140580299805151,
+          "setup_s": 0.0010202299999946263
+        },
+        "timed_pins": 22,
+        "open_ms": 4012.219886000821,
+        "compatible_query_us": 17.657999705988914,
+        "initial_domain_us": 33799.447999626864
+      },
+      "pl_ternary": {
+        "first_us": 318.41500094742514,
+        "build_us": 234.45999977411702,
+        "query_us": 55.46900138142519,
+        "prepare_and_query_us": 1047.943000230589,
+        "files": [
+          "resident_pl_ternary_r1.json",
+          "resident_pl_ternary_r2.json",
+          "resident_pl_ternary_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 18,
+        "open_ms": 4191.683580000245,
+        "compatible_query_us": 55.46900138142519,
+        "initial_domain_us": 889.6620020095725
+      },
+      "ryzen_capture": {
+        "first_us": 531.6999740898609,
+        "build_us": 527.9000615701079,
+        "query_us": 1.900014467537403,
+        "prepare_and_query_us": 3.00002284348011,
+        "files": [
+          "resident_ryzen_capture_r1.json",
+          "resident_ryzen_capture_r2.json",
+          "resident_ryzen_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 1124,
+          "nodes": 17488,
+          "projections": 2048,
+          "pairs": 15440,
+          "builder": "desktop-split",
+          "build_cycles": 0,
+          "hardware_pairs": 15440,
+          "compile_s": 0.0005039999959990382,
+          "setup_s": 0
+        },
+        "timed_pins": 22,
+        "open_ms": 0.02629996743053198,
+        "compatible_query_us": 2.00001522898674,
+        "initial_domain_us": 549.8999962583184
+      },
+      "ryzen_scan": {
+        "first_us": 30096.10006120056,
+        "build_us": 11.399970389902592,
+        "query_us": 919.4500162266195,
+        "prepare_and_query_us": 956.4000065438449,
+        "files": [
+          "resident_ryzen_scan_r1.json",
+          "resident_ryzen_scan_r2.json",
+          "resident_ryzen_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 18,
+        "open_ms": 1.249799970537424,
+        "compatible_query_us": 919.4500162266195,
+        "initial_domain_us": 29882.39994738251
+      },
+      "ryzen_software": {
+        "first_us": 1186.799956485629,
+        "build_us": 1183.499931357801,
+        "query_us": 1.900014467537403,
+        "prepare_and_query_us": 3.00002284348011,
+        "files": [
+          "resident_ryzen_software_r1.json",
+          "resident_ryzen_software_r2.json",
+          "resident_ryzen_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 1124,
+          "nodes": 24513,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.0011856000637635589,
+          "setup_s": 0
+        },
+        "timed_pins": 22,
+        "open_ms": 0.02180004958063364,
+        "compatible_query_us": 2.049957402050495,
+        "initial_domain_us": 1315.999892540276
+      },
+      "ryzen_ternary": {
+        "first_us": 743.4999570250511,
+        "build_us": 6.499933078885078,
+        "query_us": 109.75002078339458,
+        "prepare_and_query_us": 142.75003923103213,
+        "files": [
+          "resident_ryzen_ternary_r1.json",
+          "resident_ryzen_ternary_r2.json",
+          "resident_ryzen_ternary_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 18,
+        "open_ms": 1.3270999770611525,
+        "compatible_query_us": 109.75002078339458,
+        "initial_domain_us": 788.5000668466091
+      }
+    },
+    "count": 1124,
+    "minimum": 13889101250810609664,
+    "domain_sha256": "68998c2310628c82abdd524440ed9cd8a1c07a18d85cbd8a4d208b8d69002b8e"
+  },
+  "int_p2_statorless8": {
+    "backends": {
+      "cuda_capture": {
+        "first_us": 270.4999642446637,
+        "build_us": 221.8999434262514,
+        "query_us": 20.59992402791977,
+        "prepare_and_query_us": 22.900057956576347,
+        "files": [
+          "resident_cuda_capture_r1.json",
+          "resident_cuda_capture_r2.json",
+          "resident_cuda_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 28,
+          "nodes": 1723,
+          "projections": 576,
+          "pairs": 1147,
+          "builder": "desktop-split",
+          "build_cycles": 0,
+          "hardware_pairs": 1147,
+          "compile_s": 0.00018620002083480358,
+          "setup_s": 0
+        },
+        "timed_pins": 21,
+        "open_ms": 0.02719997428357601,
+        "compatible_query_us": 20.29992174357176,
+        "initial_domain_us": 223.4000712633133
+      },
+      "cuda_scan": {
+        "first_us": 47.30001091957092,
+        "build_us": 6.800051778554916,
+        "query_us": 33.50002225488424,
+        "prepare_and_query_us": 60.89999806135893,
+        "files": [
+          "resident_cuda_scan_r1.json",
+          "resident_cuda_scan_r2.json",
+          "resident_cuda_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 1.4735000440850854,
+        "compatible_query_us": 33.50002225488424,
+        "initial_domain_us": 66.19992200285196
+      },
+      "cuda_software": {
+        "first_us": 925.0000584870577,
+        "build_us": 534.2999938875437,
+        "query_us": 19.000028260052204,
+        "prepare_and_query_us": 20.600040443241596,
+        "files": [
+          "resident_cuda_software_r1.json",
+          "resident_cuda_software_r2.json",
+          "resident_cuda_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 28,
+          "nodes": 1192,
+          "projections": 576,
+          "pairs": 616,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.0004496000474318862,
+          "setup_s": 0
+        },
+        "timed_pins": 21,
+        "open_ms": 0.034100026823580265,
+        "compatible_query_us": 18.80002673715353,
+        "initial_domain_us": 871.9000034034252
+      },
+      "cuda_ternary": {
+        "first_us": 80.30002936720848,
+        "build_us": 8.699949830770493,
+        "query_us": 61.10011599957943,
+        "prepare_and_query_us": 95.60002945363522,
+        "files": [
+          "resident_cuda_ternary_r1.json",
+          "resident_cuda_ternary_r2.json",
+          "resident_cuda_ternary_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 2.388299908488989,
+        "compatible_query_us": 61.10011599957943,
+        "initial_domain_us": 133.69997031986713
+      },
+      "pl_capture": {
+        "first_us": 676.5899997844826,
+        "build_us": 658.5629998880904,
+        "query_us": 15.285997505998239,
+        "prepare_and_query_us": 67.67399827367626,
+        "files": [
+          "resident_pl_capture_r1.json",
+          "resident_pl_capture_r2.json",
+          "resident_pl_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 28,
+          "nodes": 1723,
+          "projections": 576,
+          "pairs": 1147,
+          "builder": "pl-split",
+          "build_cycles": 1747,
+          "hardware_pairs": 1147,
+          "compile_s": 7.763399844407104e-05,
+          "setup_s": 8.368499766220339e-05
+        },
+        "timed_pins": 21,
+        "open_ms": 3892.0660610019695,
+        "compatible_query_us": 15.321002138080075,
+        "initial_domain_us": 1202.6600015815347
+      },
+      "pl_scan": {
+        "first_us": 428.15800043172203,
+        "build_us": 168.16600327729248,
+        "query_us": 75.4650027374737,
+        "prepare_and_query_us": 1069.5999990275595,
+        "files": [
+          "resident_pl_scan_r1.json",
+          "resident_pl_scan_r2.json",
+          "resident_pl_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 4010.291212998709,
+        "compatible_query_us": 75.4650027374737,
+        "initial_domain_us": 585.896003030939
+      },
+      "pl_software": {
+        "first_us": 5450.385000585811,
+        "build_us": 5428.47000178881,
+        "query_us": 16.17599991732277,
+        "prepare_and_query_us": 69.95100193307735,
+        "files": [
+          "resident_pl_software_r1.json",
+          "resident_pl_software_r2.json",
+          "resident_pl_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 28,
+          "nodes": 1192,
+          "projections": 576,
+          "pairs": 616,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.0047280849976232275,
+          "setup_s": 0.0001538640026410576
+        },
+        "timed_pins": 21,
+        "open_ms": 4012.219886000821,
+        "compatible_query_us": 16.229998436756432,
+        "initial_domain_us": 6113.939998613205
+      },
+      "pl_ternary": {
+        "first_us": 291.50799673516303,
+        "build_us": 235.21899856859818,
+        "query_us": 51.32400110596791,
+        "prepare_and_query_us": 1104.4179991586134,
+        "files": [
+          "resident_pl_ternary_r1.json",
+          "resident_pl_ternary_r2.json",
+          "resident_pl_ternary_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 4191.683580000245,
+        "compatible_query_us": 51.32400110596791,
+        "initial_domain_us": 778.4340014040936
+      },
+      "ryzen_capture": {
+        "first_us": 98.39993435889482,
+        "build_us": 96.60003706812859,
+        "query_us": 1.1998927220702171,
+        "prepare_and_query_us": 2.200016751885414,
+        "files": [
+          "resident_ryzen_capture_r1.json",
+          "resident_ryzen_capture_r2.json",
+          "resident_ryzen_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 28,
+          "nodes": 1723,
+          "projections": 576,
+          "pairs": 1147,
+          "builder": "desktop-split",
+          "build_cycles": 0,
+          "hardware_pairs": 1147,
+          "compile_s": 7.870001718401909e-05,
+          "setup_s": 0
+        },
+        "timed_pins": 21,
+        "open_ms": 0.02629996743053198,
+        "compatible_query_us": 1.1998927220702171,
+        "initial_domain_us": 151.69999096542597
+      },
+      "ryzen_scan": {
+        "first_us": 1801.4999805018306,
+        "build_us": 8.699949830770493,
+        "query_us": 112.79992759227753,
+        "prepare_and_query_us": 141.90003275871277,
+        "files": [
+          "resident_ryzen_scan_r1.json",
+          "resident_ryzen_scan_r2.json",
+          "resident_ryzen_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 1.249799970537424,
+        "compatible_query_us": 112.79992759227753,
+        "initial_domain_us": 1816.699979826808
+      },
+      "ryzen_software": {
+        "first_us": 171.80002760142088,
+        "build_us": 170.30001617968082,
+        "query_us": 1.100008375942707,
+        "prepare_and_query_us": 2.199900336563587,
+        "files": [
+          "resident_ryzen_software_r1.json",
+          "resident_ryzen_software_r2.json",
+          "resident_ryzen_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 28,
+          "nodes": 1192,
+          "projections": 576,
+          "pairs": 616,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.0002538000699132681,
+          "setup_s": 0
+        },
+        "timed_pins": 21,
+        "open_ms": 0.02180004958063364,
+        "compatible_query_us": 1.100008375942707,
+        "initial_domain_us": 229.7000028192997
+      },
+      "ryzen_ternary": {
+        "first_us": 138.5000068694353,
+        "build_us": 6.100046448409557,
+        "query_us": 21.300045773386955,
+        "prepare_and_query_us": 49.10002462565899,
+        "files": [
+          "resident_ryzen_ternary_r1.json",
+          "resident_ryzen_ternary_r2.json",
+          "resident_ryzen_ternary_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 1.3270999770611525,
+        "compatible_query_us": 21.300045773386955,
+        "initial_domain_us": 187.00002692639828
+      }
+    },
+    "count": 28,
+    "minimum": 33816576,
+    "domain_sha256": "5b14ee7129c0db5407e08db8abbe665651c1329c8f635bd906e42b80fd0bd328"
+  },
+  "int_statorless20": {
+    "backends": {
+      "cuda_capture": {
+        "first_us": 148.69996812194586,
+        "build_us": 124.9000197276473,
+        "query_us": 17.799902707338333,
+        "prepare_and_query_us": 19.19991336762905,
+        "files": [
+          "resident_cuda_capture_r1.json",
+          "resident_cuda_capture_r2.json",
+          "resident_cuda_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 56,
+          "nodes": 76032,
+          "projections": 2048,
+          "pairs": 73984,
+          "builder": "desktop-split",
+          "build_cycles": 0,
+          "hardware_pairs": 73984,
+          "compile_s": 7.990002632141113e-05,
+          "setup_s": 0
+        },
+        "timed_pins": 21,
+        "open_ms": 0.02719997428357601,
+        "compatible_query_us": 17.600017599761486,
+        "initial_domain_us": 821.5000852942467
+      },
+      "cuda_scan": {
+        "first_us": 438.4999629110098,
+        "build_us": 8.00006091594696,
+        "query_us": 43.500098399817944,
+        "prepare_and_query_us": 73.89998063445091,
+        "files": [
+          "resident_cuda_scan_r1.json",
+          "resident_cuda_scan_r2.json",
+          "resident_cuda_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 1.4735000440850854,
+        "compatible_query_us": 43.500098399817944,
+        "initial_domain_us": 495.0999282300472
+      },
+      "cuda_software": {
+        "first_us": 1699.4999023154378,
+        "build_us": 1404.5999851077795,
+        "query_us": 22.699940018355846,
+        "prepare_and_query_us": 25.099958293139935,
+        "files": [
+          "resident_cuda_software_r1.json",
+          "resident_cuda_software_r2.json",
+          "resident_cuda_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 56,
+          "nodes": 6948,
+          "projections": 2048,
+          "pairs": 4900,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.0008390999864786863,
+          "setup_s": 0
+        },
+        "timed_pins": 21,
+        "open_ms": 0.034100026823580265,
+        "compatible_query_us": 22.59993925690651,
+        "initial_domain_us": 1833.1999890506268
+      },
+      "cuda_ternary": {
+        "first_us": 62.000006437301636,
+        "build_us": 7.900060154497623,
+        "query_us": 72.69997149705887,
+        "prepare_and_query_us": 109.90002192556858,
+        "files": [
+          "resident_cuda_ternary_r1.json",
+          "resident_cuda_ternary_r2.json",
+          "resident_cuda_ternary_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 2.388299908488989,
+        "compatible_query_us": 72.69997149705887,
+        "initial_domain_us": 226.59997921437025
+      },
+      "pl_capture": {
+        "first_us": 1197.8750007983763,
+        "build_us": 1177.8950029111002,
+        "query_us": 15.29099972685799,
+        "prepare_and_query_us": 68.34899977548048,
+        "files": [
+          "resident_pl_capture_r1.json",
+          "resident_pl_capture_r2.json",
+          "resident_pl_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 56,
+          "nodes": 76032,
+          "projections": 2048,
+          "pairs": 73984,
+          "builder": "pl-split",
+          "build_cycles": 76056,
+          "hardware_pairs": 73984,
+          "compile_s": 0.0006007070005580317,
+          "setup_s": 8.681400140631013e-05
+        },
+        "timed_pins": 21,
+        "open_ms": 3892.0660610019695,
+        "compatible_query_us": 15.362998965429142,
+        "initial_domain_us": 1707.9160024877638
+      },
+      "pl_scan": {
+        "first_us": 6527.424000523752,
+        "build_us": 167.86900232546031,
+        "query_us": 260.78800146933645,
+        "prepare_and_query_us": 1179.5540012826677,
+        "files": [
+          "resident_pl_scan_r1.json",
+          "resident_pl_scan_r2.json",
+          "resident_pl_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 4010.291212998709,
+        "compatible_query_us": 260.78800146933645,
+        "initial_domain_us": 6714.808001561323
+      },
+      "pl_software": {
+        "first_us": 22461.651999037713,
+        "build_us": 22439.410000515636,
+        "query_us": 16.32899875403382,
+        "prepare_and_query_us": 70.98900096025318,
+        "files": [
+          "resident_pl_software_r1.json",
+          "resident_pl_software_r2.json",
+          "resident_pl_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 56,
+          "nodes": 6948,
+          "projections": 2048,
+          "pairs": 4900,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.0216882760032604,
+          "setup_s": 0.0001873599976534024
+        },
+        "timed_pins": 21,
+        "open_ms": 4012.219886000821,
+        "compatible_query_us": 16.385998605983332,
+        "initial_domain_us": 23021.43000270007
+      },
+      "pl_ternary": {
+        "first_us": 306.5290002268739,
+        "build_us": 234.54600159311667,
+        "query_us": 53.628002206096426,
+        "prepare_and_query_us": 1043.2350027258508,
+        "files": [
+          "resident_pl_ternary_r1.json",
+          "resident_pl_ternary_r2.json",
+          "resident_pl_ternary_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 4191.683580000245,
+        "compatible_query_us": 53.628002206096426,
+        "initial_domain_us": 801.4080012799241
+      },
+      "ryzen_capture": {
+        "first_us": 4098.300007171929,
+        "build_us": 4088.2000466808677,
+        "query_us": 1.300009898841381,
+        "prepare_and_query_us": 2.500019036233425,
+        "files": [
+          "resident_ryzen_capture_r1.json",
+          "resident_ryzen_capture_r2.json",
+          "resident_ryzen_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 56,
+          "nodes": 76032,
+          "projections": 2048,
+          "pairs": 73984,
+          "builder": "desktop-split",
+          "build_cycles": 0,
+          "hardware_pairs": 73984,
+          "compile_s": 0.004256200045347214,
+          "setup_s": 0
+        },
+        "timed_pins": 21,
+        "open_ms": 0.02629996743053198,
+        "compatible_query_us": 1.300009898841381,
+        "initial_domain_us": 4706.899984739721
+      },
+      "ryzen_scan": {
+        "first_us": 57365.90002197772,
+        "build_us": 10.09996049106121,
+        "query_us": 1743.9000075682998,
+        "prepare_and_query_us": 1771.9001043587923,
+        "files": [
+          "resident_ryzen_scan_r1.json",
+          "resident_ryzen_scan_r2.json",
+          "resident_ryzen_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 1.249799970537424,
+        "compatible_query_us": 1743.9000075682998,
+        "initial_domain_us": 57500.80000143498
+      },
+      "ryzen_software": {
+        "first_us": 709.1999286785722,
+        "build_us": 707.5000321492553,
+        "query_us": 1.100008375942707,
+        "prepare_and_query_us": 2.200016751885414,
+        "files": [
+          "resident_ryzen_software_r1.json",
+          "resident_ryzen_software_r2.json",
+          "resident_ryzen_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 56,
+          "nodes": 6948,
+          "projections": 2048,
+          "pairs": 4900,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.0006912000244483352,
+          "setup_s": 0
+        },
+        "timed_pins": 21,
+        "open_ms": 0.02180004958063364,
+        "compatible_query_us": 1.100008375942707,
+        "initial_domain_us": 1198.9000486209989
+      },
+      "ryzen_ternary": {
+        "first_us": 659.7000174224377,
+        "build_us": 6.599933840334415,
+        "query_us": 64.99991286545992,
+        "prepare_and_query_us": 97.80004620552063,
+        "files": [
+          "resident_ryzen_ternary_r1.json",
+          "resident_ryzen_ternary_r2.json",
+          "resident_ryzen_ternary_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 1.3270999770611525,
+        "compatible_query_us": 64.99991286545992,
+        "initial_domain_us": 746.2999783456326
+      }
+    },
+    "count": 56,
+    "minimum": 33816576,
+    "domain_sha256": "d8adb0d502e023301c8ca0cc713706dddbd05be718e973a770a574d8f79c8c62",
+    "distinct_sequence": {
+      "cuda_capture": {
+        "files": [
+          "orbit_sequence_cuda_capture_r1.json",
+          "orbit_sequence_cuda_capture_r2.json",
+          "orbit_sequence_cuda_capture_r3.json"
+        ],
+        "nonempty": 69,
+        "templates": 128,
+        "prefix_us": {
+          "1": 257.0000942796469,
+          "2": 285.8000807464123,
+          "4": 332.5000870972872,
+          "8": 419.60005182772875,
+          "16": 664.3000524491072,
+          "32": 1222.2999939695,
+          "64": 2086.8999417871237,
+          "128": 3949.899924919009
+        }
+      },
+      "cuda_scan": {
+        "files": [
+          "orbit_sequence_cuda_scan_r1.json",
+          "orbit_sequence_cuda_scan_r2.json",
+          "orbit_sequence_cuda_scan_r3.json"
+        ],
+        "nonempty": 69,
+        "templates": 128,
+        "prefix_us": {
+          "1": 52.00004670768976,
+          "2": 114.49994053691626,
+          "4": 219.50004156678915,
+          "8": 636.1999548971653,
+          "16": 1306.600053794682,
+          "32": 2790.799946524203,
+          "64": 5319.299991242588,
+          "128": 11054.100003093481
+        }
+      },
+      "cuda_software": {
+        "files": [
+          "orbit_sequence_cuda_software_r1.json",
+          "orbit_sequence_cuda_software_r2.json",
+          "orbit_sequence_cuda_software_r3.json"
+        ],
+        "nonempty": 69,
+        "templates": 128,
+        "prefix_us": {
+          "1": 1822.0000201836228,
+          "2": 1908.5999811068177,
+          "4": 1996.9999557361007,
+          "8": 2113.2000256329775,
+          "16": 2295.9000198170543,
+          "32": 2776.7999563366175,
+          "64": 3645.900054834783,
+          "128": 5235.800053924322
+        }
+      },
+      "cuda_ternary": {
+        "files": [
+          "orbit_sequence_cuda_ternary_r1.json",
+          "orbit_sequence_cuda_ternary_r2.json",
+          "orbit_sequence_cuda_ternary_r3.json"
+        ],
+        "nonempty": 69,
+        "templates": 128,
+        "prefix_us": {
+          "1": 118.99997480213642,
+          "2": 195.10008860379457,
+          "4": 339.50002398341894,
+          "8": 633.200048469007,
+          "16": 1473.700045607984,
+          "32": 2890.900010243058,
+          "64": 6040.0000074878335,
+          "128": 11725.49999319017
+        }
+      },
+      "pl_capture": {
+        "files": [
+          "orbit_sequence_pl_capture_r1.json",
+          "orbit_sequence_pl_capture_r2.json",
+          "orbit_sequence_pl_capture_r3.json"
+        ],
+        "nonempty": 69,
+        "templates": 128,
+        "prefix_us": {
+          "1": 1251.0599990491755,
+          "2": 1279.4459980796091,
+          "4": 1319.253999099601,
+          "8": 1386.0679973731749,
+          "16": 1508.6549974512309,
+          "32": 1740.78299824032,
+          "64": 2202.239997131983,
+          "128": 3111.3769982766826
+        }
+      },
+      "pl_scan": {
+        "files": [
+          "orbit_sequence_pl_scan_r1.json",
+          "orbit_sequence_pl_scan_r2.json",
+          "orbit_sequence_pl_scan_r3.json"
+        ],
+        "nonempty": 69,
+        "templates": 128,
+        "prefix_us": {
+          "1": 559.744999918621,
+          "2": 1280.2640012523625,
+          "4": 2355.4859981231857,
+          "8": 7734.115999483038,
+          "16": 16042.694998759544,
+          "32": 34987.5610008894,
+          "64": 63213.81000088877,
+          "128": 134084.23900182243
+        }
+      },
+      "pl_software": {
+        "files": [
+          "orbit_sequence_pl_software_r1.json",
+          "orbit_sequence_pl_software_r2.json",
+          "orbit_sequence_pl_software_r3.json"
+        ],
+        "nonempty": 69,
+        "templates": 128,
+        "prefix_us": {
+          "1": 22504.458000184968,
+          "2": 22531.538998009637,
+          "4": 22570.03599879681,
+          "8": 22634.421999100596,
+          "16": 22752.966000552988,
+          "32": 22976.395997829968,
+          "64": 23417.014999722596,
+          "128": 24300.815999595216
+        }
+      },
+      "pl_ternary": {
+        "files": [
+          "orbit_sequence_pl_ternary_r1.json",
+          "orbit_sequence_pl_ternary_r2.json",
+          "orbit_sequence_pl_ternary_r3.json"
+        ],
+        "nonempty": 69,
+        "templates": 128,
+        "prefix_us": {
+          "1": 448.2830008782912,
+          "2": 857.8169981774408,
+          "4": 1680.0550001789816,
+          "8": 3268.833002948668,
+          "16": 6514.174001495121,
+          "32": 12829.699000576511,
+          "64": 25708.56100282981,
+          "128": 50939.37999845366
+        }
+      },
+      "ryzen_capture": {
+        "files": [
+          "orbit_sequence_ryzen_capture_r1.json",
+          "orbit_sequence_ryzen_capture_r2.json",
+          "orbit_sequence_ryzen_capture_r3.json"
+        ],
+        "nonempty": 69,
+        "templates": 128,
+        "prefix_us": {
+          "1": 4077.899968251586,
+          "2": 4083.30000936985,
+          "4": 4092.699964530766,
+          "8": 4109.299974516034,
+          "16": 4142.399993725121,
+          "32": 4205.900011584163,
+          "64": 4360.100021585822,
+          "128": 4618.7000116333365
+        }
+      },
+      "ryzen_scan": {
+        "files": [
+          "orbit_sequence_ryzen_scan_r1.json",
+          "orbit_sequence_ryzen_scan_r2.json",
+          "orbit_sequence_ryzen_scan_r3.json"
+        ],
+        "nonempty": 69,
+        "templates": 128,
+        "prefix_us": {
+          "1": 1840.4999282211065,
+          "2": 5757.999955676496,
+          "4": 9439.09992929548,
+          "8": 47585.700056515634,
+          "16": 100912.90005948395,
+          "32": 229427.40004509687,
+          "64": 403027.9000289738,
+          "128": 881115.5000003055
+        }
+      },
+      "ryzen_software": {
+        "files": [
+          "orbit_sequence_ryzen_software_r1.json",
+          "orbit_sequence_ryzen_software_r2.json",
+          "orbit_sequence_ryzen_software_r3.json"
+        ],
+        "nonempty": 69,
+        "templates": 128,
+        "prefix_us": {
+          "1": 723.0999181047082,
+          "2": 727.5999523699284,
+          "4": 736.4999037235975,
+          "8": 752.4999091401696,
+          "16": 785.3999268263578,
+          "32": 852.6999736204743,
+          "64": 982.2999127209187,
+          "128": 1236.199983395636
+        }
+      },
+      "ryzen_ternary": {
+        "files": [
+          "orbit_sequence_ryzen_ternary_r1.json",
+          "orbit_sequence_ryzen_ternary_r2.json",
+          "orbit_sequence_ryzen_ternary_r3.json"
+        ],
+        "nonempty": 69,
+        "templates": 128,
+        "prefix_us": {
+          "1": 78.10001261532307,
+          "2": 206.399941816926,
+          "4": 385.0000211969018,
+          "8": 1104.4999118894339,
+          "16": 2070.199931040406,
+          "32": 5078.600021079183,
+          "64": 9322.499972768128,
+          "128": 19892.700016498566
+        }
+      }
+    }
+  },
+  "life_blinkers": {
+    "backends": {
+      "cuda_capture": {
+        "first_us": 160.10005492717028,
+        "build_us": 138.10000382363796,
+        "query_us": 17.50001683831215,
+        "prepare_and_query_us": 19.050028640776873,
+        "files": [
+          "resident_cuda_capture_r1.json",
+          "resident_cuda_capture_r2.json",
+          "resident_cuda_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 28,
+          "nodes": 66048,
+          "projections": 512,
+          "pairs": 65536,
+          "builder": "desktop-split",
+          "build_cycles": 0,
+          "hardware_pairs": 65536,
+          "compile_s": 6.669992581009865e-05,
+          "setup_s": 0
+        },
+        "timed_pins": 22,
+        "open_ms": 0.02719997428357601,
+        "compatible_query_us": 17.400016076862812,
+        "initial_domain_us": 1320.2999252825975
+      },
+      "cuda_scan": {
+        "first_us": 51.8999295309186,
+        "build_us": 5.399924702942371,
+        "query_us": 30.199997127056122,
+        "prepare_and_query_us": 41.90002800896764,
+        "files": [
+          "resident_cuda_scan_r1.json",
+          "resident_cuda_scan_r2.json",
+          "resident_cuda_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 20,
+        "open_ms": 1.4735000440850854,
+        "compatible_query_us": 30.199997127056122,
+        "initial_domain_us": 987.0000649243593
+      },
+      "cuda_software": {
+        "first_us": 1480.5999817326665,
+        "build_us": 1143.5000924393535,
+        "query_us": 17.849961295723915,
+        "prepare_and_query_us": 19.249971956014633,
+        "files": [
+          "resident_cuda_software_r1.json",
+          "resident_cuda_software_r2.json",
+          "resident_cuda_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 28,
+          "nodes": 20218,
+          "projections": 512,
+          "pairs": 19706,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.0009486000053584576,
+          "setup_s": 0
+        },
+        "timed_pins": 22,
+        "open_ms": 0.034100026823580265,
+        "compatible_query_us": 17.749960534274578,
+        "initial_domain_us": 2385.100000537932
+      },
+      "cuda_ternary": {
+        "first_us": 77.59989239275455,
+        "build_us": 8.79995059221983,
+        "query_us": 56.25002086162567,
+        "prepare_and_query_us": 70.19995246082544,
+        "files": [
+          "resident_cuda_ternary_r1.json",
+          "resident_cuda_ternary_r2.json",
+          "resident_cuda_ternary_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 20,
+        "open_ms": 2.388299908488989,
+        "compatible_query_us": 56.25002086162567,
+        "initial_domain_us": 2723.400015383959
+      },
+      "pl_capture": {
+        "first_us": 1095.4000026686117,
+        "build_us": 1077.2290006570984,
+        "query_us": 15.493500541197136,
+        "prepare_and_query_us": 66.9900000502821,
+        "files": [
+          "resident_pl_capture_r1.json",
+          "resident_pl_capture_r2.json",
+          "resident_pl_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 28,
+          "nodes": 66048,
+          "projections": 512,
+          "pairs": 65536,
+          "builder": "pl-split",
+          "build_cycles": 66072,
+          "hardware_pairs": 65536,
+          "compile_s": 0.0005272849994071294,
+          "setup_s": 8.418000288656913e-05
+        },
+        "timed_pins": 22,
+        "open_ms": 3892.0660610019695,
+        "compatible_query_us": 15.577998055960052,
+        "initial_domain_us": 4065.747998538427
+      },
+      "pl_scan": {
+        "first_us": 612.3200000729412,
+        "build_us": 157.41899915155955,
+        "query_us": 74.02449955407064,
+        "prepare_and_query_us": 515.4890004632762,
+        "files": [
+          "resident_pl_scan_r1.json",
+          "resident_pl_scan_r2.json",
+          "resident_pl_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 20,
+        "open_ms": 4010.291212998709,
+        "compatible_query_us": 74.02449955407064,
+        "initial_domain_us": 3407.353000511648
+      },
+      "pl_software": {
+        "first_us": 21615.311998175457,
+        "build_us": 21593.132998532383,
+        "query_us": 16.2900014402112,
+        "prepare_and_query_us": 69.82050035730936,
+        "files": [
+          "resident_pl_software_r1.json",
+          "resident_pl_software_r2.json",
+          "resident_pl_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 28,
+          "nodes": 20218,
+          "projections": 512,
+          "pairs": 19706,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.020874534999165917,
+          "setup_s": 0.00015382899800897576
+        },
+        "timed_pins": 22,
+        "open_ms": 4012.219886000821,
+        "compatible_query_us": 16.360500012524426,
+        "initial_domain_us": 38971.04199859314
+      },
+      "pl_ternary": {
+        "first_us": 307.821999740554,
+        "build_us": 220.95599706517532,
+        "query_us": 50.73500142316334,
+        "prepare_and_query_us": 537.4489992391318,
+        "files": [
+          "resident_pl_ternary_r1.json",
+          "resident_pl_ternary_r2.json",
+          "resident_pl_ternary_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 20,
+        "open_ms": 4191.683580000245,
+        "compatible_query_us": 50.73500142316334,
+        "initial_domain_us": 3991.4849985507317
+      },
+      "ryzen_capture": {
+        "first_us": 1543.0999919772148,
+        "build_us": 1540.6999737024307,
+        "query_us": 1.200009137392044,
+        "prepare_and_query_us": 2.200016751885414,
+        "files": [
+          "resident_ryzen_capture_r1.json",
+          "resident_ryzen_capture_r2.json",
+          "resident_ryzen_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 28,
+          "nodes": 66048,
+          "projections": 512,
+          "pairs": 65536,
+          "builder": "desktop-split",
+          "build_cycles": 0,
+          "hardware_pairs": 65536,
+          "compile_s": 0.0014823999954387546,
+          "setup_s": 0
+        },
+        "timed_pins": 22,
+        "open_ms": 0.02629996743053198,
+        "compatible_query_us": 1.200009137392044,
+        "initial_domain_us": 2350.500086322427
+      },
+      "ryzen_scan": {
+        "first_us": 1485.5999033898115,
+        "build_us": 7.00005330145359,
+        "query_us": 55.600074119865894,
+        "prepare_and_query_us": 68.49993951618671,
+        "files": [
+          "resident_ryzen_scan_r1.json",
+          "resident_ryzen_scan_r2.json",
+          "resident_ryzen_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 20,
+        "open_ms": 1.249799970537424,
+        "compatible_query_us": 55.600074119865894,
+        "initial_domain_us": 2377.5999434292316
+      },
+      "ryzen_software": {
+        "first_us": 676.1000258848071,
+        "build_us": 674.5000137016177,
+        "query_us": 1.100008375942707,
+        "prepare_and_query_us": 2.100015990436077,
+        "files": [
+          "resident_ryzen_software_r1.json",
+          "resident_ryzen_software_r2.json",
+          "resident_ryzen_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 28,
+          "nodes": 20218,
+          "projections": 512,
+          "pairs": 19706,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.000677799922414124,
+          "setup_s": 0
+        },
+        "timed_pins": 22,
+        "open_ms": 0.02180004958063364,
+        "compatible_query_us": 1.100008375942707,
+        "initial_domain_us": 1536.100055091083
+      },
+      "ryzen_ternary": {
+        "first_us": 644.4000173360109,
+        "build_us": 6.500049494206905,
+        "query_us": 37.649995647370815,
+        "prepare_and_query_us": 50.89998012408614,
+        "files": [
+          "resident_ryzen_ternary_r1.json",
+          "resident_ryzen_ternary_r2.json",
+          "resident_ryzen_ternary_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 20,
+        "open_ms": 1.3270999770611525,
+        "compatible_query_us": 37.649995647370815,
+        "initial_domain_us": 3066.5999511256814
+      }
+    },
+    "count": 28,
+    "minimum": 1792,
+    "domain_sha256": "7f8a85bc41e37a39fdea4759316df14a5fc3c67cc90c562dd7a5fd289f70bfed"
+  },
+  "known_orthogonal_c6": {
+    "backends": {
+      "cuda_capture": {
+        "first_us": 135.60010120272636,
+        "build_us": 113.80005162209272,
+        "query_us": 17.80001912266016,
+        "prepare_and_query_us": 19.399914890527725,
+        "files": [
+          "resident_cuda_capture_r1.json",
+          "resident_cuda_capture_r2.json",
+          "resident_cuda_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 20,
+          "nodes": 32768,
+          "projections": 0,
+          "pairs": 32768,
+          "builder": "desktop-direct",
+          "build_cycles": 0,
+          "hardware_pairs": 32768,
+          "compile_s": 6.749993190169334e-05,
+          "setup_s": 0
+        },
+        "timed_pins": 21,
+        "open_ms": 0.02719997428357601,
+        "compatible_query_us": 17.700018361210823,
+        "initial_domain_us": 1153.3000506460667
+      },
+      "cuda_scan": {
+        "first_us": 64.00002166628838,
+        "build_us": 6.499933078885078,
+        "query_us": 36.400044336915016,
+        "prepare_and_query_us": 63.20001557469368,
+        "files": [
+          "resident_cuda_scan_r1.json",
+          "resident_cuda_scan_r2.json",
+          "resident_cuda_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 1.4735000440850854,
+        "compatible_query_us": 36.400044336915016,
+        "initial_domain_us": 1052.0999785512686
+      },
+      "cuda_software": {
+        "first_us": 5939.600057899952,
+        "build_us": 5466.599948704243,
+        "query_us": 18.399907276034355,
+        "prepare_and_query_us": 19.900035113096237,
+        "files": [
+          "resident_cuda_software_r1.json",
+          "resident_cuda_software_r2.json",
+          "resident_cuda_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 18,
+          "nodes": 30784,
+          "projections": 576,
+          "pairs": 30208,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.0055327999871224165,
+          "setup_s": 0
+        },
+        "timed_pins": 21,
+        "open_ms": 0.034100026823580265,
+        "compatible_query_us": 18.099904991686344,
+        "initial_domain_us": 6697.500008158386
+      },
+      "pl_capture": {
+        "first_us": 869.739000336267,
+        "build_us": 851.0440020472743,
+        "query_us": 15.666002582293004,
+        "prepare_and_query_us": 69.1029999870807,
+        "files": [
+          "resident_pl_capture_r1.json",
+          "resident_pl_capture_r2.json",
+          "resident_pl_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 20,
+          "nodes": 32768,
+          "projections": 0,
+          "pairs": 32768,
+          "builder": "pl-direct",
+          "build_cycles": 32780,
+          "hardware_pairs": 32768,
+          "compile_s": 0.00027467499967315234,
+          "setup_s": 8.256599903688766e-05
+        },
+        "timed_pins": 21,
+        "open_ms": 3892.0660610019695,
+        "compatible_query_us": 15.719997463747859,
+        "initial_domain_us": 3527.3749999760184
+      },
+      "pl_scan": {
+        "first_us": 426.56299774535,
+        "build_us": 167.32299991417676,
+        "query_us": 75.10300201829523,
+        "prepare_and_query_us": 1063.3029996824916,
+        "files": [
+          "resident_pl_scan_r1.json",
+          "resident_pl_scan_r2.json",
+          "resident_pl_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 4010.291212998709,
+        "compatible_query_us": 75.10300201829523,
+        "initial_domain_us": 3264.717997808475
+      },
+      "pl_software": {
+        "first_us": 160518.503998901,
+        "build_us": 160494.32400177466,
+        "query_us": 16.319998394465074,
+        "prepare_and_query_us": 71.37400098145008,
+        "files": [
+          "resident_pl_software_r1.json",
+          "resident_pl_software_r2.json",
+          "resident_pl_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 18,
+          "nodes": 30784,
+          "projections": 576,
+          "pairs": 30208,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.1596739560009155,
+          "setup_s": 0.00017003800167003646
+        },
+        "timed_pins": 21,
+        "open_ms": 4012.219886000821,
+        "compatible_query_us": 16.385998605983332,
+        "initial_domain_us": 179047.9029987182
+      },
+      "ryzen_capture": {
+        "first_us": 4569.899989292026,
+        "build_us": 4565.799958072603,
+        "query_us": 1.200009137392044,
+        "prepare_and_query_us": 2.400018274784088,
+        "files": [
+          "resident_ryzen_capture_r1.json",
+          "resident_ryzen_capture_r2.json",
+          "resident_ryzen_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 20,
+          "nodes": 32768,
+          "projections": 0,
+          "pairs": 32768,
+          "builder": "desktop-direct",
+          "build_cycles": 0,
+          "hardware_pairs": 32768,
+          "compile_s": 0.0052553999703377485,
+          "setup_s": 0
+        },
+        "timed_pins": 21,
+        "open_ms": 0.02629996743053198,
+        "compatible_query_us": 1.200009137392044,
+        "initial_domain_us": 5345.999961718917
+      },
+      "ryzen_scan": {
+        "first_us": 4538.500099442899,
+        "build_us": 9.699957445263863,
+        "query_us": 288.79998717457056,
+        "prepare_and_query_us": 316.49996526539326,
+        "files": [
+          "resident_ryzen_scan_r1.json",
+          "resident_ryzen_scan_r2.json",
+          "resident_ryzen_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 1.249799970537424,
+        "compatible_query_us": 288.79998717457056,
+        "initial_domain_us": 5418.900051154196
+      },
+      "ryzen_software": {
+        "first_us": 4918.700084090233,
+        "build_us": 4915.400058962405,
+        "query_us": 1.200009137392044,
+        "prepare_and_query_us": 2.499902620911598,
+        "files": [
+          "resident_ryzen_software_r1.json",
+          "resident_ryzen_software_r2.json",
+          "resident_ryzen_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 18,
+          "nodes": 30784,
+          "projections": 576,
+          "pairs": 30208,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.0048949000192806125,
+          "setup_s": 0
+        },
+        "timed_pins": 21,
+        "open_ms": 0.02180004958063364,
+        "compatible_query_us": 1.200009137392044,
+        "initial_domain_us": 5769.000039435923
+      }
+    },
+    "count": 20,
+    "minimum": 1441792,
+    "domain_sha256": "a62d19be26f6154303cb8b52c6e55367001274ee82ccdded44ceccd44f1f24c9",
+    "distinct_sequence": {
+      "cuda_capture": {
+        "files": [
+          "orbit_sequence_cuda_capture_r1.json",
+          "orbit_sequence_cuda_capture_r2.json",
+          "orbit_sequence_cuda_capture_r3.json"
+        ],
+        "nonempty": 62,
+        "templates": 128,
+        "prefix_us": {
+          "1": 204.80004604905844,
+          "2": 227.49998606741428,
+          "4": 279.3000312522054,
+          "8": 364.79998379945755,
+          "16": 575.499958358705,
+          "32": 958.5000807419419,
+          "64": 1775.4000145941973,
+          "128": 3689.7999234497547
+        }
+      },
+      "cuda_scan": {
+        "files": [
+          "orbit_sequence_cuda_scan_r1.json",
+          "orbit_sequence_cuda_scan_r2.json",
+          "orbit_sequence_cuda_scan_r3.json"
+        ],
+        "nonempty": 62,
+        "templates": 128,
+        "prefix_us": {
+          "1": 55.40007259696722,
+          "2": 114.30005542933941,
+          "4": 220.7000507041812,
+          "8": 448.40003829449415,
+          "16": 856.0999995097518,
+          "32": 1711.7999959737062,
+          "64": 3218.600060790777,
+          "128": 6839.099922217429
+        }
+      },
+      "cuda_software": {
+        "files": [
+          "orbit_sequence_cuda_software_r1.json",
+          "orbit_sequence_cuda_software_r2.json",
+          "orbit_sequence_cuda_software_r3.json"
+        ],
+        "nonempty": 62,
+        "templates": 128,
+        "prefix_us": {
+          "1": 6069.900002330542,
+          "2": 6128.599983640015,
+          "4": 6195.600028149784,
+          "8": 6302.700028754771,
+          "16": 6504.600052721798,
+          "32": 6860.199966467917,
+          "64": 7916.09997395426,
+          "128": 9712.900035083294
+        }
+      },
+      "pl_capture": {
+        "files": [
+          "orbit_sequence_pl_capture_r1.json",
+          "orbit_sequence_pl_capture_r2.json",
+          "orbit_sequence_pl_capture_r3.json"
+        ],
+        "nonempty": 62,
+        "templates": 128,
+        "prefix_us": {
+          "1": 877.8579976933543,
+          "2": 903.8449970830698,
+          "4": 941.311998758465,
+          "8": 1007.0459975395352,
+          "16": 1124.5059977227356,
+          "32": 1351.359998807311,
+          "64": 1810.8460026269313,
+          "128": 2699.982000194723
+        }
+      },
+      "pl_scan": {
+        "files": [
+          "orbit_sequence_pl_scan_r1.json",
+          "orbit_sequence_pl_scan_r2.json",
+          "orbit_sequence_pl_scan_r3.json"
+        ],
+        "nonempty": 62,
+        "templates": 128,
+        "prefix_us": {
+          "1": 355.8790012903046,
+          "2": 684.8839984741062,
+          "4": 1311.3650020386558,
+          "8": 2624.904998810962,
+          "16": 5201.448999287095,
+          "32": 10349.534997658338,
+          "64": 20651.147002354264,
+          "128": 41512.27000329527
+        }
+      },
+      "pl_software": {
+        "files": [
+          "orbit_sequence_pl_software_r1.json",
+          "orbit_sequence_pl_software_r2.json",
+          "orbit_sequence_pl_software_r3.json"
+        ],
+        "nonempty": 62,
+        "templates": 128,
+        "prefix_us": {
+          "1": 160868.10900014825,
+          "2": 160894.23900120892,
+          "4": 160931.22900201706,
+          "8": 160996.19200031157,
+          "16": 161110.6500022288,
+          "32": 161335.84700219217,
+          "64": 161778.08300199104,
+          "128": 162668.28600055305
+        }
+      },
+      "ryzen_capture": {
+        "files": [
+          "orbit_sequence_ryzen_capture_r1.json",
+          "orbit_sequence_ryzen_capture_r2.json",
+          "orbit_sequence_ryzen_capture_r3.json"
+        ],
+        "nonempty": 62,
+        "templates": 128,
+        "prefix_us": {
+          "1": 4617.700004018843,
+          "2": 4624.299937859178,
+          "4": 4634.699900634587,
+          "8": 4653.399926610291,
+          "16": 4689.299967139959,
+          "32": 4749.799962155521,
+          "64": 4900.4999455064535,
+          "128": 5182.199995033443
+        }
+      },
+      "ryzen_scan": {
+        "files": [
+          "orbit_sequence_ryzen_scan_r1.json",
+          "orbit_sequence_ryzen_scan_r2.json",
+          "orbit_sequence_ryzen_scan_r3.json"
+        ],
+        "nonempty": 62,
+        "templates": 128,
+        "prefix_us": {
+          "1": 154.70001380890608,
+          "2": 1269.1000010818243,
+          "4": 2045.1999735087156,
+          "8": 3498.0999771505594,
+          "16": 7817.199919372797,
+          "32": 22856.49999976158,
+          "64": 40397.10003416985,
+          "128": 79118.1999957189
+        }
+      },
+      "ryzen_software": {
+        "files": [
+          "orbit_sequence_ryzen_software_r1.json",
+          "orbit_sequence_ryzen_software_r2.json",
+          "orbit_sequence_ryzen_software_r3.json"
+        ],
+        "nonempty": 62,
+        "templates": 128,
+        "prefix_us": {
+          "1": 4918.200080282986,
+          "2": 4923.40000346303,
+          "4": 4932.700074277818,
+          "8": 4949.799971655011,
+          "16": 5006.699939258397,
+          "32": 5063.600023277104,
+          "64": 5192.299955524504,
+          "128": 5449.799937196076
+        }
+      }
+    }
+  },
+  "life_p4_glider8": {
+    "backends": {
+      "cuda_capture": {
+        "first_us": 187.00002692639828,
+        "build_us": 160.10005492717028,
+        "query_us": 19.2999723367393,
+        "prepare_and_query_us": 20.949984900653362,
+        "files": [
+          "resident_cuda_capture_r1.json",
+          "resident_cuda_capture_r2.json",
+          "resident_cuda_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 16,
+          "nodes": 65536,
+          "projections": 0,
+          "pairs": 65536,
+          "builder": "desktop-direct",
+          "build_cycles": 0,
+          "hardware_pairs": 65536,
+          "compile_s": 8.130003698170185e-05,
+          "setup_s": 0
+        },
+        "timed_pins": 22,
+        "open_ms": 0.02719997428357601,
+        "compatible_query_us": 19.75003397092223,
+        "initial_domain_us": 1136.5000391378999
+      },
+      "cuda_scan": {
+        "first_us": 76.19999814778566,
+        "build_us": 6.700051017105579,
+        "query_us": 33.84996671229601,
+        "prepare_and_query_us": 66.15003803744912,
+        "files": [
+          "resident_cuda_scan_r1.json",
+          "resident_cuda_scan_r2.json",
+          "resident_cuda_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 20,
+        "open_ms": 1.4735000440850854,
+        "compatible_query_us": 33.84996671229601,
+        "initial_domain_us": 100.99995415657759
+      },
+      "cuda_software": {
+        "first_us": 5786.900059320033,
+        "build_us": 5421.500070951879,
+        "query_us": 24.40001117065549,
+        "prepare_and_query_us": 26.450026780366898,
+        "files": [
+          "resident_cuda_software_r1.json",
+          "resident_cuda_software_r2.json",
+          "resident_cuda_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 16,
+          "nodes": 39936,
+          "projections": 512,
+          "pairs": 39424,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.005016200011596084,
+          "setup_s": 0
+        },
+        "timed_pins": 22,
+        "open_ms": 0.034100026823580265,
+        "compatible_query_us": 24.449953343719244,
+        "initial_domain_us": 6917.400052770972
+      },
+      "pl_capture": {
+        "first_us": 1101.0490015905816,
+        "build_us": 1081.5640016517136,
+        "query_us": 15.523501133429818,
+        "prepare_and_query_us": 68.69749995530583,
+        "files": [
+          "resident_pl_capture_r1.json",
+          "resident_pl_capture_r2.json",
+          "resident_pl_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 16,
+          "nodes": 65536,
+          "projections": 0,
+          "pairs": 65536,
+          "builder": "pl-direct",
+          "build_cycles": 65548,
+          "hardware_pairs": 65536,
+          "compile_s": 0.0005059549985162448,
+          "setup_s": 8.068500028457493e-05
+        },
+        "timed_pins": 22,
+        "open_ms": 3892.0660610019695,
+        "compatible_query_us": 15.573001292068511,
+        "initial_domain_us": 1387.0039983885363
+      },
+      "pl_scan": {
+        "first_us": 621.515999227995,
+        "build_us": 165.68700084462762,
+        "query_us": 75.67350075987633,
+        "prepare_and_query_us": 1083.9804999704938,
+        "files": [
+          "resident_pl_scan_r1.json",
+          "resident_pl_scan_r2.json",
+          "resident_pl_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 20,
+        "open_ms": 4010.291212998709,
+        "compatible_query_us": 75.67350075987633,
+        "initial_domain_us": 1116.8319979333319
+      },
+      "pl_software": {
+        "first_us": 143008.519000432,
+        "build_us": 142984.31199858896,
+        "query_us": 16.222500562435016,
+        "prepare_and_query_us": 71.86400034697726,
+        "files": [
+          "resident_pl_software_r1.json",
+          "resident_pl_software_r2.json",
+          "resident_pl_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 16,
+          "nodes": 39936,
+          "projections": 512,
+          "pairs": 39424,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.14247143600005074,
+          "setup_s": 0.00015120000534807332
+        },
+        "timed_pins": 22,
+        "open_ms": 4012.219886000821,
+        "compatible_query_us": 16.236001101788133,
+        "initial_domain_us": 158828.87300176662
+      },
+      "ryzen_capture": {
+        "first_us": 6695.899995975196,
+        "build_us": 6692.699971608818,
+        "query_us": 1.200009137392044,
+        "prepare_and_query_us": 2.500019036233425,
+        "files": [
+          "resident_ryzen_capture_r1.json",
+          "resident_ryzen_capture_r2.json",
+          "resident_ryzen_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 16,
+          "nodes": 65536,
+          "projections": 0,
+          "pairs": 65536,
+          "builder": "desktop-direct",
+          "build_cycles": 0,
+          "hardware_pairs": 65536,
+          "compile_s": 0.006523299962282181,
+          "setup_s": 0
+        },
+        "timed_pins": 22,
+        "open_ms": 0.02629996743053198,
+        "compatible_query_us": 1.200009137392044,
+        "initial_domain_us": 7091.899984516203
+      },
+      "ryzen_scan": {
+        "first_us": 6660.099956206977,
+        "build_us": 11.899974197149277,
+        "query_us": 207.45000801980495,
+        "prepare_and_query_us": 240.20002456381917,
+        "files": [
+          "resident_ryzen_scan_r1.json",
+          "resident_ryzen_scan_r2.json",
+          "resident_ryzen_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 20,
+        "open_ms": 1.249799970537424,
+        "compatible_query_us": 207.45000801980495,
+        "initial_domain_us": 6579.0999215096235
+      },
+      "ryzen_software": {
+        "first_us": 4340.499988757074,
+        "build_us": 4337.199963629246,
+        "query_us": 1.200009137392044,
+        "prepare_and_query_us": 2.300017513334751,
+        "files": [
+          "resident_ryzen_software_r1.json",
+          "resident_ryzen_software_r2.json",
+          "resident_ryzen_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 16,
+          "nodes": 39936,
+          "projections": 512,
+          "pairs": 39424,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.004258999950252473,
+          "setup_s": 0
+        },
+        "timed_pins": 22,
+        "open_ms": 0.02180004958063364,
+        "compatible_query_us": 1.200009137392044,
+        "initial_domain_us": 5041.199969127774
+      }
+    },
+    "count": 16,
+    "minimum": 67897856,
+    "domain_sha256": "720f1276b8696c6b887eeee5ae925b3be3ddf0a5fb98e7d6c0b120153be41601"
+  },
+  "p3_statorless8": {
+    "backends": {
+      "cuda_capture": {
+        "first_us": 116.80007446557283,
+        "build_us": 91.80000051856041,
+        "query_us": 18.799910321831703,
+        "prepare_and_query_us": 20.50003968179226,
+        "files": [
+          "resident_cuda_capture_r1.json",
+          "resident_cuda_capture_r2.json",
+          "resident_cuda_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 6,
+          "nodes": 4096,
+          "projections": 0,
+          "pairs": 4096,
+          "builder": "desktop-direct",
+          "build_cycles": 0,
+          "hardware_pairs": 4096,
+          "compile_s": 3.9599952287971973e-05,
+          "setup_s": 0
+        },
+        "timed_pins": 23,
+        "open_ms": 0.02719997428357601,
+        "compatible_query_us": 18.80002673715353,
+        "initial_domain_us": 997.1000254154205
+      },
+      "cuda_scan": {
+        "first_us": 34.60003063082695,
+        "build_us": 5.799927748739719,
+        "query_us": 30.60000017285347,
+        "prepare_and_query_us": 65.90003613382578,
+        "files": [
+          "resident_cuda_scan_r1.json",
+          "resident_cuda_scan_r2.json",
+          "resident_cuda_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 21,
+        "open_ms": 1.4735000440850854,
+        "compatible_query_us": 30.60000017285347,
+        "initial_domain_us": 1019.699964672327
+      },
+      "cuda_software": {
+        "first_us": 674.2000114172697,
+        "build_us": 436.2999461591244,
+        "query_us": 21.300045773386955,
+        "prepare_and_query_us": 23.300061002373695,
+        "files": [
+          "resident_cuda_software_r1.json",
+          "resident_cuda_software_r2.json",
+          "resident_cuda_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 4,
+          "nodes": 272,
+          "projections": 128,
+          "pairs": 144,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.00017589994240552187,
+          "setup_s": 0
+        },
+        "timed_pins": 23,
+        "open_ms": 0.034100026823580265,
+        "compatible_query_us": 21.300045773386955,
+        "initial_domain_us": 1702.9999289661646
+      },
+      "pl_capture": {
+        "first_us": 681.3830004830379,
+        "build_us": 662.7650000154972,
+        "query_us": 15.17100099590607,
+        "prepare_and_query_us": 68.08900070609525,
+        "files": [
+          "resident_pl_capture_r1.json",
+          "resident_pl_capture_r2.json",
+          "resident_pl_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 6,
+          "nodes": 4096,
+          "projections": 0,
+          "pairs": 4096,
+          "builder": "pl-direct",
+          "build_cycles": 4108,
+          "hardware_pairs": 4096,
+          "compile_s": 7.386899960692972e-05,
+          "setup_s": 8.26680006866809e-05
+        },
+        "timed_pins": 23,
+        "open_ms": 3892.0660610019695,
+        "compatible_query_us": 15.239998901961371,
+        "initial_domain_us": 3182.207998179365
+      },
+      "pl_scan": {
+        "first_us": 252.95500017818995,
+        "build_us": 166.6409989411477,
+        "query_us": 64.56399933085777,
+        "prepare_and_query_us": 1085.2390005311463,
+        "files": [
+          "resident_pl_scan_r1.json",
+          "resident_pl_scan_r2.json",
+          "resident_pl_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 21,
+        "open_ms": 4010.291212998709,
+        "compatible_query_us": 64.56399933085777,
+        "initial_domain_us": 2999.5100012456533
+      },
+      "pl_software": {
+        "first_us": 3022.704000613885,
+        "build_us": 3000.827997311717,
+        "query_us": 16.05400029802695,
+        "prepare_and_query_us": 70.97799971234053,
+        "files": [
+          "resident_pl_software_r1.json",
+          "resident_pl_software_r2.json",
+          "resident_pl_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 4,
+          "nodes": 272,
+          "projections": 128,
+          "pairs": 144,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.002287565999722574,
+          "setup_s": 0.00013582800238509662
+        },
+        "timed_pins": 23,
+        "open_ms": 4012.219886000821,
+        "compatible_query_us": 16.079997294582427,
+        "initial_domain_us": 20773.92900173436
+      },
+      "ryzen_capture": {
+        "first_us": 251.30005087703466,
+        "build_us": 249.8000394552946,
+        "query_us": 1.100008375942707,
+        "prepare_and_query_us": 2.100015990436077,
+        "files": [
+          "resident_ryzen_capture_r1.json",
+          "resident_ryzen_capture_r2.json",
+          "resident_ryzen_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 6,
+          "nodes": 4096,
+          "projections": 0,
+          "pairs": 4096,
+          "builder": "desktop-direct",
+          "build_cycles": 0,
+          "hardware_pairs": 4096,
+          "compile_s": 0.00023520004469901323,
+          "setup_s": 0
+        },
+        "timed_pins": 23,
+        "open_ms": 0.02629996743053198,
+        "compatible_query_us": 1.100008375942707,
+        "initial_domain_us": 1034.0000735595822
+      },
+      "ryzen_scan": {
+        "first_us": 245.40000595152378,
+        "build_us": 6.900052540004253,
+        "query_us": 20.000035874545574,
+        "prepare_and_query_us": 53.80006041377783,
+        "files": [
+          "resident_ryzen_scan_r1.json",
+          "resident_ryzen_scan_r2.json",
+          "resident_ryzen_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 21,
+        "open_ms": 1.249799970537424,
+        "compatible_query_us": 20.000035874545574,
+        "initial_domain_us": 1073.9000281319022
+      },
+      "ryzen_software": {
+        "first_us": 92.6000066101551,
+        "build_us": 91.09999518841505,
+        "query_us": 1.100008375942707,
+        "prepare_and_query_us": 2.100015990436077,
+        "files": [
+          "resident_ryzen_software_r1.json",
+          "resident_ryzen_software_r2.json",
+          "resident_ryzen_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 4,
+          "nodes": 272,
+          "projections": 128,
+          "pairs": 144,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 7.299997378140688e-05,
+          "setup_s": 0
+        },
+        "timed_pins": 23,
+        "open_ms": 0.02180004958063364,
+        "compatible_query_us": 1.100008375942707,
+        "initial_domain_us": 949.8000144958496
+      }
+    },
+    "count": 6,
+    "minimum": 34695806976,
+    "domain_sha256": "8430f3d6154bb37b2eaabe4f69495acac09e7fc8275fbd2b8c46aa9a9867d4d4"
+  },
+  "p4_statorless8": {
+    "backends": {
+      "cuda_capture": {
+        "first_us": 189.39992878586054,
+        "build_us": 158.8999293744564,
+        "query_us": 23.400061763823032,
+        "prepare_and_query_us": 25.50007775425911,
+        "files": [
+          "resident_cuda_capture_r1.json",
+          "resident_cuda_capture_r2.json",
+          "resident_cuda_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 16,
+          "nodes": 4096,
+          "projections": 0,
+          "pairs": 4096,
+          "builder": "desktop-direct",
+          "build_cycles": 0,
+          "hardware_pairs": 4096,
+          "compile_s": 4.3100095354020596e-05,
+          "setup_s": 0
+        },
+        "timed_pins": 23,
+        "open_ms": 0.02719997428357601,
+        "compatible_query_us": 23.400061763823032,
+        "initial_domain_us": 1530.3000109270215
+      },
+      "cuda_scan": {
+        "first_us": 52.900053560733795,
+        "build_us": 6.00004568696022,
+        "query_us": 32.70001616328955,
+        "prepare_and_query_us": 67.3000467941165,
+        "files": [
+          "resident_cuda_scan_r1.json",
+          "resident_cuda_scan_r2.json",
+          "resident_cuda_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 21,
+        "open_ms": 1.4735000440850854,
+        "compatible_query_us": 32.70001616328955,
+        "initial_domain_us": 978.299998678267
+      },
+      "cuda_software": {
+        "first_us": 1321.3000493124127,
+        "build_us": 1030.3000453859568,
+        "query_us": 20.700041204690933,
+        "prepare_and_query_us": 22.59993925690651,
+        "files": [
+          "resident_cuda_software_r1.json",
+          "resident_cuda_software_r2.json",
+          "resident_cuda_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 16,
+          "nodes": 4224,
+          "projections": 128,
+          "pairs": 4096,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.0006803999422118068,
+          "setup_s": 0
+        },
+        "timed_pins": 23,
+        "open_ms": 0.034100026823580265,
+        "compatible_query_us": 20.700041204690933,
+        "initial_domain_us": 2464.9000260978937
+      },
+      "pl_capture": {
+        "first_us": 661.4310004806612,
+        "build_us": 643.2629998016637,
+        "query_us": 15.441000869031996,
+        "prepare_and_query_us": 67.93500142521225,
+        "files": [
+          "resident_pl_capture_r1.json",
+          "resident_pl_capture_r2.json",
+          "resident_pl_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 16,
+          "nodes": 4096,
+          "projections": 0,
+          "pairs": 4096,
+          "builder": "pl-direct",
+          "build_cycles": 4108,
+          "hardware_pairs": 4096,
+          "compile_s": 7.470900163752958e-05,
+          "setup_s": 8.297499880427495e-05
+        },
+        "timed_pins": 23,
+        "open_ms": 3892.0660610019695,
+        "compatible_query_us": 15.503999748034403,
+        "initial_domain_us": 3602.9399998369627
+      },
+      "pl_scan": {
+        "first_us": 252.85300216637552,
+        "build_us": 166.64999930071644,
+        "query_us": 63.76499732141383,
+        "prepare_and_query_us": 1086.4569994737394,
+        "files": [
+          "resident_pl_scan_r1.json",
+          "resident_pl_scan_r2.json",
+          "resident_pl_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 21,
+        "open_ms": 4010.291212998709,
+        "compatible_query_us": 63.76499732141383,
+        "initial_domain_us": 3306.705999420956
+      },
+      "pl_software": {
+        "first_us": 16253.149002295686,
+        "build_us": 16231.5130000934,
+        "query_us": 16.248999600065872,
+        "prepare_and_query_us": 70.35000089672394,
+        "files": [
+          "resident_pl_software_r1.json",
+          "resident_pl_software_r2.json",
+          "resident_pl_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 16,
+          "nodes": 4224,
+          "projections": 128,
+          "pairs": 4096,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.015457419998710975,
+          "setup_s": 0.00014824499885435216
+        },
+        "timed_pins": 23,
+        "open_ms": 4012.219886000821,
+        "compatible_query_us": 16.35000080568716,
+        "initial_domain_us": 34166.40199793619
+      },
+      "ryzen_capture": {
+        "first_us": 422.89996054023504,
+        "build_us": 421.099946834147,
+        "query_us": 1.100008375942707,
+        "prepare_and_query_us": 2.200016751885414,
+        "files": [
+          "resident_ryzen_capture_r1.json",
+          "resident_ryzen_capture_r2.json",
+          "resident_ryzen_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 16,
+          "nodes": 4096,
+          "projections": 0,
+          "pairs": 4096,
+          "builder": "desktop-direct",
+          "build_cycles": 0,
+          "hardware_pairs": 4096,
+          "compile_s": 0.0003958001034334302,
+          "setup_s": 0
+        },
+        "timed_pins": 23,
+        "open_ms": 0.02629996743053198,
+        "compatible_query_us": 1.100008375942707,
+        "initial_domain_us": 1190.9999884665012
+      },
+      "ryzen_scan": {
+        "first_us": 398.1000045314431,
+        "build_us": 6.200047209858894,
+        "query_us": 32.60001540184021,
+        "prepare_and_query_us": 64.00002166628838,
+        "files": [
+          "resident_ryzen_scan_r1.json",
+          "resident_ryzen_scan_r2.json",
+          "resident_ryzen_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 21,
+        "open_ms": 1.249799970537424,
+        "compatible_query_us": 32.60001540184021,
+        "initial_domain_us": 1229.100045748055
+      },
+      "ryzen_software": {
+        "first_us": 513.2999503985047,
+        "build_us": 511.39993593096733,
+        "query_us": 1.100008375942707,
+        "prepare_and_query_us": 2.100015990436077,
+        "files": [
+          "resident_ryzen_software_r1.json",
+          "resident_ryzen_software_r2.json",
+          "resident_ryzen_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 16,
+          "nodes": 4224,
+          "projections": 128,
+          "pairs": 4096,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.000499499961733818,
+          "setup_s": 0
+        },
+        "timed_pins": 23,
+        "open_ms": 0.02180004958063364,
+        "compatible_query_us": 1.100008375942707,
+        "initial_domain_us": 1306.1999343335629
+      }
+    },
+    "count": 16,
+    "minimum": 8791523328,
+    "domain_sha256": "11e9e75219e608f62feb65b45a4419ff41fbc4d2ab29b8ca2b451d7f4f065ba2"
+  },
+  "opposite_shift": {
+    "backends": {
+      "cuda_capture": {
+        "first_us": 204.20004148036242,
+        "build_us": 156.1000244691968,
+        "query_us": 25.50007775425911,
+        "prepare_and_query_us": 27.80009526759386,
+        "files": [
+          "resident_cuda_capture_r1.json",
+          "resident_cuda_capture_r2.json",
+          "resident_cuda_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 0,
+          "nodes": 1,
+          "projections": 0,
+          "pairs": 1,
+          "builder": "desktop-direct",
+          "build_cycles": 0,
+          "hardware_pairs": 1,
+          "compile_s": 6.749993190169334e-05,
+          "setup_s": 0
+        },
+        "timed_pins": 5,
+        "open_ms": 0.02719997428357601,
+        "compatible_query_us": 25.50007775425911,
+        "initial_domain_us": 1199.0000493824482
+      },
+      "cuda_scan": {
+        "first_us": 57.19996988773346,
+        "build_us": 5.200039595365524,
+        "query_us": 34.400029107928276,
+        "prepare_and_query_us": 73.09997454285622,
+        "files": [
+          "resident_cuda_scan_r1.json",
+          "resident_cuda_scan_r2.json",
+          "resident_cuda_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 1,
+        "open_ms": 1.4735000440850854,
+        "compatible_query_us": 34.400029107928276,
+        "initial_domain_us": 203.09991668909788
+      },
+      "cuda_software": {
+        "first_us": 717.9999956861138,
+        "build_us": 404.5000532642007,
+        "query_us": 20.300038158893585,
+        "prepare_and_query_us": 23.20006024092436,
+        "files": [
+          "resident_cuda_software_r1.json",
+          "resident_cuda_software_r2.json",
+          "resident_cuda_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 0,
+          "nodes": 1,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 8.349993731826544e-05,
+          "setup_s": 0
+        },
+        "timed_pins": 5,
+        "open_ms": 0.034100026823580265,
+        "compatible_query_us": 24.29995220154524,
+        "initial_domain_us": 1776.4000222086906
+      },
+      "pl_capture": {
+        "first_us": 611.3099989306647,
+        "build_us": 593.8610011071432,
+        "query_us": 14.418001228477806,
+        "prepare_and_query_us": 57.59499981650151,
+        "files": [
+          "resident_pl_capture_r1.json",
+          "resident_pl_capture_r2.json",
+          "resident_pl_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 0,
+          "nodes": 1,
+          "projections": 0,
+          "pairs": 1,
+          "builder": "pl-direct",
+          "build_cycles": 13,
+          "hardware_pairs": 1,
+          "compile_s": 4.778099901159294e-05,
+          "setup_s": 8.34219972603023e-05
+        },
+        "timed_pins": 5,
+        "open_ms": 3892.0660610019695,
+        "compatible_query_us": 14.706001820741221,
+        "initial_domain_us": 1081.174999853829
+      },
+      "pl_scan": {
+        "first_us": 218.55399972992018,
+        "build_us": 160.08099919417873,
+        "query_us": 59.92799924570136,
+        "prepare_and_query_us": 1170.9579994203523,
+        "files": [
+          "resident_pl_scan_r1.json",
+          "resident_pl_scan_r2.json",
+          "resident_pl_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 1,
+        "open_ms": 4010.291212998709,
+        "compatible_query_us": 59.92799924570136,
+        "initial_domain_us": 884.5349984767381
+      },
+      "pl_software": {
+        "first_us": 923.6160003638361,
+        "build_us": 904.9830005096737,
+        "query_us": 15.32700116513297,
+        "prepare_and_query_us": 60.28800271451473,
+        "files": [
+          "resident_pl_software_r1.json",
+          "resident_pl_software_r2.json",
+          "resident_pl_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 0,
+          "nodes": 1,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.00022690900004818104,
+          "setup_s": 0.00012173700451967306
+        },
+        "timed_pins": 5,
+        "open_ms": 4012.219886000821,
+        "compatible_query_us": 15.674999303882942,
+        "initial_domain_us": 16487.061999214347
+      },
+      "ryzen_capture": {
+        "first_us": 20.000035874545574,
+        "build_us": 18.80002673715353,
+        "query_us": 1.00000761449337,
+        "prepare_and_query_us": 1.800013706088066,
+        "files": [
+          "resident_ryzen_capture_r1.json",
+          "resident_ryzen_capture_r2.json",
+          "resident_ryzen_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 0,
+          "nodes": 1,
+          "projections": 0,
+          "pairs": 1,
+          "builder": "desktop-direct",
+          "build_cycles": 0,
+          "hardware_pairs": 1,
+          "compile_s": 3.300025127828121e-06,
+          "setup_s": 0
+        },
+        "timed_pins": 5,
+        "open_ms": 0.02629996743053198,
+        "compatible_query_us": 1.00000761449337,
+        "initial_domain_us": 685.3999802842736
+      },
+      "ryzen_scan": {
+        "first_us": 6.699934601783752,
+        "build_us": 4.399917088449001,
+        "query_us": 2.499902620911598,
+        "prepare_and_query_us": 31.99989441782236,
+        "files": [
+          "resident_ryzen_scan_r1.json",
+          "resident_ryzen_scan_r2.json",
+          "resident_ryzen_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 1,
+        "open_ms": 1.249799970537424,
+        "compatible_query_us": 2.499902620911598,
+        "initial_domain_us": 26.700086891651154
+      },
+      "ryzen_software": {
+        "first_us": 26.499968953430653,
+        "build_us": 25.19995905458927,
+        "query_us": 1.100008375942707,
+        "prepare_and_query_us": 2.00001522898674,
+        "files": [
+          "resident_ryzen_software_r1.json",
+          "resident_ryzen_software_r2.json",
+          "resident_ryzen_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 0,
+          "nodes": 1,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 5.399924702942371e-06,
+          "setup_s": 0
+        },
+        "timed_pins": 5,
+        "open_ms": 0.02180004958063364,
+        "compatible_query_us": 1.0998919606208801,
+        "initial_domain_us": 753.6000339314342
+      }
+    },
+    "count": 0,
+    "minimum": null,
+    "domain_sha256": "bd8a6719b7b842a6b4fdbba883fcf956f9de8c35a3208500ca62ad008b8ec756"
+  },
+  "full_u64_min": {
+    "backends": {
+      "cuda_capture": {
+        "first_us": 123.19989036768675,
+        "build_us": 89.99998681247234,
+        "query_us": 24.05000850558281,
+        "prepare_and_query_us": 26.850029826164246,
+        "files": [
+          "resident_cuda_capture_r1.json",
+          "resident_cuda_capture_r2.json",
+          "resident_cuda_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 1,
+          "nodes": 1,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software-fallback",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 3.450002986937761e-05,
+          "setup_s": 0
+        },
+        "timed_pins": 4,
+        "open_ms": 0.02719997428357601,
+        "compatible_query_us": 26.699970476329327,
+        "initial_domain_us": 924.9000577256083
+      },
+      "cuda_scan": {
+        "first_us": 36.60004585981369,
+        "build_us": 5.399924702942371,
+        "query_us": 31.700008548796177,
+        "prepare_and_query_us": 77.00000423938036,
+        "files": [
+          "resident_cuda_scan_r1.json",
+          "resident_cuda_scan_r2.json",
+          "resident_cuda_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 2,
+        "open_ms": 1.4735000440850854,
+        "compatible_query_us": 31.700008548796177,
+        "initial_domain_us": 996.8000231310725
+      },
+      "cuda_software": {
+        "first_us": 470.5999745056033,
+        "build_us": 285.40007770061493,
+        "query_us": 21.149986423552036,
+        "prepare_and_query_us": 23.250002413988113,
+        "files": [
+          "resident_cuda_software_r1.json",
+          "resident_cuda_software_r2.json",
+          "resident_cuda_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 1,
+          "nodes": 1,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.00014919997192919254,
+          "setup_s": 0
+        },
+        "timed_pins": 4,
+        "open_ms": 0.034100026823580265,
+        "compatible_query_us": 19.849976524710655,
+        "initial_domain_us": 1332.7000197023153
+      },
+      "cuda_ternary": {
+        "first_us": 98.40005077421665,
+        "build_us": 12.699980288743973,
+        "query_us": 84.5500617288053,
+        "prepare_and_query_us": 159.549992531538,
+        "files": [
+          "resident_cuda_ternary_r1.json",
+          "resident_cuda_ternary_r2.json",
+          "resident_cuda_ternary_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 2,
+        "open_ms": 2.388299908488989,
+        "compatible_query_us": 84.5500617288053,
+        "initial_domain_us": 3024.8999828472733
+      },
+      "pl_capture": {
+        "first_us": 877.1350003371481,
+        "build_us": 858.6719995946623,
+        "query_us": 15.622499631717801,
+        "prepare_and_query_us": 65.31749932037201,
+        "files": [
+          "resident_pl_capture_r1.json",
+          "resident_pl_capture_r2.json",
+          "resident_pl_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 1,
+          "nodes": 1,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software-fallback",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.00021870699856663123,
+          "setup_s": 0.00011661000098683871
+        },
+        "timed_pins": 4,
+        "open_ms": 3892.0660610019695,
+        "compatible_query_us": 15.939000149955973,
+        "initial_domain_us": 23485.39000013261
+      },
+      "pl_scan": {
+        "first_us": 219.47500135865994,
+        "build_us": 160.3679993422702,
+        "query_us": 60.808499256381765,
+        "prepare_and_query_us": 1630.5840017594164,
+        "files": [
+          "resident_pl_scan_r1.json",
+          "resident_pl_scan_r2.json",
+          "resident_pl_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 2,
+        "open_ms": 4010.291212998709,
+        "compatible_query_us": 60.808499256381765,
+        "initial_domain_us": 3378.3670005504973
+      },
+      "pl_software": {
+        "first_us": 904.2300007422455,
+        "build_us": 884.0549999149516,
+        "query_us": 16.187001165235415,
+        "prepare_and_query_us": 67.44050006091129,
+        "files": [
+          "resident_pl_software_r1.json",
+          "resident_pl_software_r2.json",
+          "resident_pl_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 1,
+          "nodes": 1,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.00022870000248076394,
+          "setup_s": 0.00012271199739188887
+        },
+        "timed_pins": 4,
+        "open_ms": 4012.219886000821,
+        "compatible_query_us": 16.542000594199635,
+        "initial_domain_us": 18822.530000761617
+      },
+      "pl_ternary": {
+        "first_us": 279.3790008581709,
+        "build_us": 231.86500038718805,
+        "query_us": 49.642500016489066,
+        "prepare_and_query_us": 1735.6954995193519,
+        "files": [
+          "resident_pl_ternary_r1.json",
+          "resident_pl_ternary_r2.json",
+          "resident_pl_ternary_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 2,
+        "open_ms": 4191.683580000245,
+        "compatible_query_us": 49.642500016489066,
+        "initial_domain_us": 4097.240998817142
+      },
+      "ryzen_capture": {
+        "first_us": 20.900042727589607,
+        "build_us": 19.50003206729889,
+        "query_us": 1.100008375942707,
+        "prepare_and_query_us": 2.0999577827751637,
+        "files": [
+          "resident_ryzen_capture_r1.json",
+          "resident_ryzen_capture_r2.json",
+          "resident_ryzen_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 1,
+          "nodes": 1,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software-fallback",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 4.899920895695686e-06,
+          "setup_s": 0
+        },
+        "timed_pins": 4,
+        "open_ms": 0.02629996743053198,
+        "compatible_query_us": 1.100008375942707,
+        "initial_domain_us": 831.4000442624092
+      },
+      "ryzen_scan": {
+        "first_us": 6.300047971308231,
+        "build_us": 4.199915565550327,
+        "query_us": 2.400018274784088,
+        "prepare_and_query_us": 49.29996794089675,
+        "files": [
+          "resident_ryzen_scan_r1.json",
+          "resident_ryzen_scan_r2.json",
+          "resident_ryzen_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 2,
+        "open_ms": 1.249799970537424,
+        "compatible_query_us": 2.400018274784088,
+        "initial_domain_us": 824.499991722405
+      },
+      "ryzen_software": {
+        "first_us": 20.699924789369106,
+        "build_us": 19.399914890527725,
+        "query_us": 1.100008375942707,
+        "prepare_and_query_us": 2.0500156097114086,
+        "files": [
+          "resident_ryzen_software_r1.json",
+          "resident_ryzen_software_r2.json",
+          "resident_ryzen_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 1,
+          "nodes": 1,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 5.100038833916187e-06,
+          "setup_s": 0
+        },
+        "timed_pins": 4,
+        "open_ms": 0.02180004958063364,
+        "compatible_query_us": 1.100008375942707,
+        "initial_domain_us": 834.900070913136
+      },
+      "ryzen_ternary": {
+        "first_us": 6.8999361246824265,
+        "build_us": 4.699919372797012,
+        "query_us": 2.500019036233425,
+        "prepare_and_query_us": 47.34995309263468,
+        "files": [
+          "resident_ryzen_ternary_r1.json",
+          "resident_ryzen_ternary_r2.json",
+          "resident_ryzen_ternary_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 2,
+        "open_ms": 1.3270999770611525,
+        "compatible_query_us": 2.500019036233425,
+        "initial_domain_us": 2162.699936889112
+      }
+    },
+    "count": 1,
+    "minimum": 18446744073709551615,
+    "domain_sha256": "dc29d18f115b391e4c42545de63d4f7f884284351c12f097bc94f4a73cf434b4"
+  },
+  "all_1024_per_half": {
+    "backends": {
+      "cuda_capture": {
+        "first_us": 129.799940623343,
+        "build_us": 100.69995187222958,
+        "query_us": 21.80004958063364,
+        "prepare_and_query_us": 23.59994687139988,
+        "files": [
+          "resident_cuda_capture_r1.json",
+          "resident_cuda_capture_r2.json",
+          "resident_cuda_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 1,
+          "nodes": 1,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software-fallback",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 4.529999569058418e-05,
+          "setup_s": 0
+        },
+        "timed_pins": 21,
+        "open_ms": 0.02719997428357601,
+        "compatible_query_us": 21.59993164241314,
+        "initial_domain_us": 241.0999732092023
+      },
+      "cuda_scan": {
+        "first_us": 253.0000638216734,
+        "build_us": 7.3999399319291115,
+        "query_us": 37.39993553608656,
+        "prepare_and_query_us": 52.600051276385784,
+        "files": [
+          "resident_cuda_scan_r1.json",
+          "resident_cuda_scan_r2.json",
+          "resident_cuda_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 1.4735000440850854,
+        "compatible_query_us": 37.39993553608656,
+        "initial_domain_us": 252.7999458834529
+      },
+      "cuda_software": {
+        "first_us": 627.1000020205975,
+        "build_us": 355.9000324457884,
+        "query_us": 18.400023691356182,
+        "prepare_and_query_us": 20.399922505021095,
+        "files": [
+          "resident_cuda_software_r1.json",
+          "resident_cuda_software_r2.json",
+          "resident_cuda_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 1,
+          "nodes": 1,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.00014739995822310448,
+          "setup_s": 0
+        },
+        "timed_pins": 21,
+        "open_ms": 0.034100026823580265,
+        "compatible_query_us": 18.000020645558834,
+        "initial_domain_us": 647.3000394180417
+      },
+      "cuda_ternary": {
+        "first_us": 204.29992582648993,
+        "build_us": 15.80000389367342,
+        "query_us": 97.00004011392593,
+        "prepare_and_query_us": 119.89998165518045,
+        "files": [
+          "resident_cuda_ternary_r1.json",
+          "resident_cuda_ternary_r2.json",
+          "resident_cuda_ternary_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 2.388299908488989,
+        "compatible_query_us": 97.00004011392593,
+        "initial_domain_us": 525.6000440567732
+      },
+      "pl_capture": {
+        "first_us": 931.1880021414254,
+        "build_us": 910.7100013352465,
+        "query_us": 16.029000107664615,
+        "prepare_and_query_us": 67.82399941585027,
+        "files": [
+          "resident_pl_capture_r1.json",
+          "resident_pl_capture_r2.json",
+          "resident_pl_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 1,
+          "nodes": 1,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software-fallback",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.0002689360007934738,
+          "setup_s": 0.00011765099770855159
+        },
+        "timed_pins": 21,
+        "open_ms": 3892.0660610019695,
+        "compatible_query_us": 16.064997907960787,
+        "initial_domain_us": 1700.0169973471202
+      },
+      "pl_scan": {
+        "first_us": 6514.101998618571,
+        "build_us": 155.1910027046688,
+        "query_us": 258.1509979791008,
+        "prepare_and_query_us": 666.7699999525212,
+        "files": [
+          "resident_pl_scan_r1.json",
+          "resident_pl_scan_r2.json",
+          "resident_pl_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 4010.291212998709,
+        "compatible_query_us": 258.1509979791008,
+        "initial_domain_us": 6689.271998766344
+      },
+      "pl_software": {
+        "first_us": 1004.1489986178931,
+        "build_us": 983.7130019150209,
+        "query_us": 16.83599839452654,
+        "prepare_and_query_us": 71.68600131990388,
+        "files": [
+          "resident_pl_software_r1.json",
+          "resident_pl_software_r2.json",
+          "resident_pl_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 1,
+          "nodes": 1,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.0002790380021906458,
+          "setup_s": 0.00017873999968287535
+        },
+        "timed_pins": 21,
+        "open_ms": 4012.219886000821,
+        "compatible_query_us": 16.900001355679706,
+        "initial_domain_us": 1583.2829994906206
+      },
+      "pl_ternary": {
+        "first_us": 2124.5030002319254,
+        "build_us": 224.41500186687335,
+        "query_us": 111.21699935756624,
+        "prepare_and_query_us": 608.5940003686119,
+        "files": [
+          "resident_pl_ternary_r1.json",
+          "resident_pl_ternary_r2.json",
+          "resident_pl_ternary_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 4191.683580000245,
+        "compatible_query_us": 111.21699935756624,
+        "initial_domain_us": 2629.3750015611295
+      },
+      "ryzen_capture": {
+        "first_us": 25.799963623285294,
+        "build_us": 23.89994915574789,
+        "query_us": 1.100008375942707,
+        "prepare_and_query_us": 2.00001522898674,
+        "files": [
+          "resident_ryzen_capture_r1.json",
+          "resident_ryzen_capture_r2.json",
+          "resident_ryzen_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 1,
+          "nodes": 1,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software-fallback",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 9.199953638017178e-06,
+          "setup_s": 0
+        },
+        "timed_pins": 21,
+        "open_ms": 0.02629996743053198,
+        "compatible_query_us": 1.0998919606208801,
+        "initial_domain_us": 64.20002318918705
+      },
+      "ryzen_scan": {
+        "first_us": 20262.699923478067,
+        "build_us": 9.699957445263863,
+        "query_us": 613.2000125944614,
+        "prepare_and_query_us": 625.0999867916107,
+        "files": [
+          "resident_ryzen_scan_r1.json",
+          "resident_ryzen_scan_r2.json",
+          "resident_ryzen_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 1.249799970537424,
+        "compatible_query_us": 613.2000125944614,
+        "initial_domain_us": 21738.19998279214
+      },
+      "ryzen_software": {
+        "first_us": 25.999965146183968,
+        "build_us": 24.699955247342587,
+        "query_us": 1.100008375942707,
+        "prepare_and_query_us": 2.00001522898674,
+        "files": [
+          "resident_ryzen_software_r1.json",
+          "resident_ryzen_software_r2.json",
+          "resident_ryzen_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 1,
+          "nodes": 1,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 8.500064723193645e-06,
+          "setup_s": 0
+        },
+        "timed_pins": 21,
+        "open_ms": 0.02180004958063364,
+        "compatible_query_us": 1.100008375942707,
+        "initial_domain_us": 68.59994027763605
+      },
+      "ryzen_ternary": {
+        "first_us": 20286.899991333485,
+        "build_us": 10.79996582120657,
+        "query_us": 657.5000006705523,
+        "prepare_and_query_us": 672.2999969497323,
+        "files": [
+          "resident_ryzen_ternary_r1.json",
+          "resident_ryzen_ternary_r2.json",
+          "resident_ryzen_ternary_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 19,
+        "open_ms": 1.3270999770611525,
+        "compatible_query_us": 657.5000006705523,
+        "initial_domain_us": 20254.700095392764
+      }
+    },
+    "count": 1048575,
+    "minimum": 1,
+    "domain_sha256": "b6ec23d1f0f3771ebd6ef40245395527b0ff44fd2aa32a6b57f9eefcfc742684"
+  },
+  "identity64": {
+    "backends": {
+      "cuda_capture": {
+        "first_us": 180.09997438639402,
+        "build_us": 148.7999688833952,
+        "query_us": 22.300053387880325,
+        "prepare_and_query_us": 24.600070901215076,
+        "files": [
+          "resident_cuda_capture_r1.json",
+          "resident_cuda_capture_r2.json",
+          "resident_cuda_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 1,
+          "nodes": 1,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software-fallback",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.00012149999383836985,
+          "setup_s": 0
+        },
+        "timed_pins": 22,
+        "open_ms": 0.02719997428357601,
+        "compatible_query_us": 22.300053387880325,
+        "initial_domain_us": 221.90005984157324
+      },
+      "cuda_software": {
+        "first_us": 691.7000282555819,
+        "build_us": 353.70001569390297,
+        "query_us": 17.899961676448584,
+        "prepare_and_query_us": 19.650033209472895,
+        "files": [
+          "resident_cuda_software_r1.json",
+          "resident_cuda_software_r2.json",
+          "resident_cuda_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 1,
+          "nodes": 1,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.000125400023534894,
+          "setup_s": 0
+        },
+        "timed_pins": 22,
+        "open_ms": 0.034100026823580265,
+        "compatible_query_us": 17.899961676448584,
+        "initial_domain_us": 1023.1999913230538
+      },
+      "pl_capture": {
+        "first_us": 1144.698999269167,
+        "build_us": 1124.4939996686298,
+        "query_us": 16.01450094312895,
+        "prepare_and_query_us": 69.09600051585585,
+        "files": [
+          "resident_pl_capture_r1.json",
+          "resident_pl_capture_r2.json",
+          "resident_pl_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 1,
+          "nodes": 1,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software-fallback",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.00043131100028404035,
+          "setup_s": 0.00011325400191708468
+        },
+        "timed_pins": 22,
+        "open_ms": 3892.0660610019695,
+        "compatible_query_us": 16.01450094312895,
+        "initial_domain_us": 1652.9799977433868
+      },
+      "pl_software": {
+        "first_us": 1157.9889978747815,
+        "build_us": 1136.5179998392705,
+        "query_us": 16.832998881000094,
+        "prepare_and_query_us": 71.12099956430029,
+        "files": [
+          "resident_pl_software_r1.json",
+          "resident_pl_software_r2.json",
+          "resident_pl_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 1,
+          "nodes": 1,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.00044402299681678414,
+          "setup_s": 0.00012650400094571523
+        },
+        "timed_pins": 22,
+        "open_ms": 4012.219886000821,
+        "compatible_query_us": 16.832998881000094,
+        "initial_domain_us": 1963.915001397254
+      },
+      "ryzen_capture": {
+        "first_us": 35.0000336766243,
+        "build_us": 33.60002301633358,
+        "query_us": 1.100008375942707,
+        "prepare_and_query_us": 2.200016751885414,
+        "files": [
+          "resident_ryzen_capture_r1.json",
+          "resident_ryzen_capture_r2.json",
+          "resident_ryzen_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 1,
+          "nodes": 1,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software-fallback",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 1.6000005416572094e-05,
+          "setup_s": 0
+        },
+        "timed_pins": 22,
+        "open_ms": 0.02629996743053198,
+        "compatible_query_us": 1.100008375942707,
+        "initial_domain_us": 46.600005589425564
+      },
+      "ryzen_software": {
+        "first_us": 31.400006264448166,
+        "build_us": 29.89999484270811,
+        "query_us": 1.100008375942707,
+        "prepare_and_query_us": 2.100015990436077,
+        "files": [
+          "resident_ryzen_software_r1.json",
+          "resident_ryzen_software_r2.json",
+          "resident_ryzen_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 1,
+          "nodes": 1,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 1.580000389367342e-05,
+          "setup_s": 0
+        },
+        "timed_pins": 22,
+        "open_ms": 0.02180004958063364,
+        "compatible_query_us": 1.100008375942707,
+        "initial_domain_us": 47.30001091957092
+      }
+    },
+    "count": 18446744073709551615,
+    "minimum": 1,
+    "domain_sha256": "a0f6bef2da3bb9c4775f617b0ebf105fb536809816f684bd6462598857e9154d"
+  },
+  "survival_except8": {
+    "backends": {
+      "cuda_capture": {
+        "first_us": 1402.699970640242,
+        "build_us": 1275.5000498145819,
+        "query_us": 25.550019927322865,
+        "prepare_and_query_us": 27.250032871961594,
+        "files": [
+          "resident_cuda_capture_r1.json",
+          "resident_cuda_capture_r2.json",
+          "resident_cuda_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 10146,
+          "nodes": 25987,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software-fallback",
+          "build_cycles": 0,
+          "hardware_pairs": 1048576,
+          "compile_s": 0.0013571999734267592,
+          "setup_s": 0
+        },
+        "timed_pins": 20,
+        "open_ms": 0.02719997428357601,
+        "compatible_query_us": 25.550019927322865,
+        "initial_domain_us": 3082.7000737190247
+      },
+      "cuda_scan": {
+        "first_us": 237.20005992799997,
+        "build_us": 6.600050255656242,
+        "query_us": 39.549951907247305,
+        "prepare_and_query_us": 47.00000863522291,
+        "files": [
+          "resident_cuda_scan_r1.json",
+          "resident_cuda_scan_r2.json",
+          "resident_cuda_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 20,
+        "open_ms": 1.4735000440850854,
+        "compatible_query_us": 39.549951907247305,
+        "initial_domain_us": 1373.999984934926
+      },
+      "cuda_software": {
+        "first_us": 1663.6999789625406,
+        "build_us": 1269.7000056505203,
+        "query_us": 25.200017262250185,
+        "prepare_and_query_us": 26.800029445439577,
+        "files": [
+          "resident_cuda_software_r1.json",
+          "resident_cuda_software_r2.json",
+          "resident_cuda_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 10146,
+          "nodes": 25987,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.0008467000443488359,
+          "setup_s": 0
+        },
+        "timed_pins": 20,
+        "open_ms": 0.034100026823580265,
+        "compatible_query_us": 25.200017262250185,
+        "initial_domain_us": 2717.4000861123204
+      },
+      "cuda_ternary": {
+        "first_us": 190.20005129277706,
+        "build_us": 8.599949069321156,
+        "query_us": 72.54997035488486,
+        "prepare_and_query_us": 84.30005982518196,
+        "files": [
+          "resident_cuda_ternary_r1.json",
+          "resident_cuda_ternary_r2.json",
+          "resident_cuda_ternary_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 20,
+        "open_ms": 2.388299908488989,
+        "compatible_query_us": 72.54997035488486,
+        "initial_domain_us": 3672.69990965724
+      },
+      "pl_capture": {
+        "first_us": 39587.502000358654,
+        "build_us": 39551.81700075627,
+        "query_us": 25.066499802051112,
+        "prepare_and_query_us": 77.20499888819177,
+        "files": [
+          "resident_pl_capture_r1.json",
+          "resident_pl_capture_r2.json",
+          "resident_pl_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 10146,
+          "nodes": 25987,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software-fallback",
+          "build_cycles": 1051161,
+          "hardware_pairs": 1048576,
+          "compile_s": 0.03069621900067432,
+          "setup_s": 0.008202578999771504
+        },
+        "timed_pins": 20,
+        "open_ms": 3892.0660610019695,
+        "compatible_query_us": 25.066499802051112,
+        "initial_domain_us": 58574.799997586524
+      },
+      "pl_scan": {
+        "first_us": 6507.90900181164,
+        "build_us": 150.2070008427836,
+        "query_us": 209.88799951737747,
+        "prepare_and_query_us": 481.1675007658778,
+        "files": [
+          "resident_pl_scan_r1.json",
+          "resident_pl_scan_r2.json",
+          "resident_pl_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 20,
+        "open_ms": 4010.291212998709,
+        "compatible_query_us": 209.88799951737747,
+        "initial_domain_us": 9596.113999577938
+      },
+      "pl_software": {
+        "first_us": 32194.651997997425,
+        "build_us": 32156.752997252624,
+        "query_us": 25.92200144135859,
+        "prepare_and_query_us": 79.10699969215784,
+        "files": [
+          "resident_pl_software_r1.json",
+          "resident_pl_software_r2.json",
+          "resident_pl_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 10146,
+          "nodes": 25987,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.023219863000122132,
+          "setup_s": 0.008214176003093598
+        },
+        "timed_pins": 20,
+        "open_ms": 4012.219886000821,
+        "compatible_query_us": 25.92200144135859,
+        "initial_domain_us": 51123.7640021136
+      },
+      "pl_ternary": {
+        "first_us": 2122.615998814581,
+        "build_us": 222.34900097828358,
+        "query_us": 95.65000073052943,
+        "prepare_and_query_us": 421.02350016648415,
+        "files": [
+          "resident_pl_ternary_r1.json",
+          "resident_pl_ternary_r2.json",
+          "resident_pl_ternary_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 20,
+        "open_ms": 4191.683580000245,
+        "compatible_query_us": 95.65000073052943,
+        "initial_domain_us": 6104.32799658156
+      },
+      "ryzen_capture": {
+        "first_us": 20441.300002858043,
+        "build_us": 20422.899979166687,
+        "query_us": 8.200004231184721,
+        "prepare_and_query_us": 9.450013749301434,
+        "files": [
+          "resident_ryzen_capture_r1.json",
+          "resident_ryzen_capture_r2.json",
+          "resident_ryzen_capture_r3.json"
+        ],
+        "stats": {
+          "cubes": 10146,
+          "nodes": 25987,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software-fallback",
+          "build_cycles": 0,
+          "hardware_pairs": 1048576,
+          "compile_s": 0.02059829991776496,
+          "setup_s": 0
+        },
+        "timed_pins": 20,
+        "open_ms": 0.02629996743053198,
+        "compatible_query_us": 8.200004231184721,
+        "initial_domain_us": 21955.70000912994
+      },
+      "ryzen_scan": {
+        "first_us": 20059.800008311868,
+        "build_us": 10.79996582120657,
+        "query_us": 506.44995644688606,
+        "prepare_and_query_us": 523.9000311121345,
+        "files": [
+          "resident_ryzen_scan_r1.json",
+          "resident_ryzen_scan_r2.json",
+          "resident_ryzen_scan_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 20,
+        "open_ms": 1.249799970537424,
+        "compatible_query_us": 506.44995644688606,
+        "initial_domain_us": 21639.20004386455
+      },
+      "ryzen_software": {
+        "first_us": 772.200059145689,
+        "build_us": 756.9000590592623,
+        "query_us": 7.400056347250938,
+        "prepare_and_query_us": 8.600007276982069,
+        "files": [
+          "resident_ryzen_software_r1.json",
+          "resident_ryzen_software_r2.json",
+          "resident_ryzen_software_r3.json"
+        ],
+        "stats": {
+          "cubes": 10146,
+          "nodes": 25987,
+          "projections": 0,
+          "pairs": 0,
+          "builder": "software",
+          "build_cycles": 0,
+          "hardware_pairs": 0,
+          "compile_s": 0.0007248000474646688,
+          "setup_s": 0
+        },
+        "timed_pins": 20,
+        "open_ms": 0.02180004958063364,
+        "compatible_query_us": 7.400056347250938,
+        "initial_domain_us": 1646.1999621242285
+      },
+      "ryzen_ternary": {
+        "first_us": 20233.8999370113,
+        "build_us": 9.400071576237679,
+        "query_us": 527.0500550977886,
+        "prepare_and_query_us": 535.7000045478344,
+        "files": [
+          "resident_ryzen_ternary_r1.json",
+          "resident_ryzen_ternary_r2.json",
+          "resident_ryzen_ternary_r3.json"
+        ],
+        "stats": null,
+        "timed_pins": 20,
+        "open_ms": 1.3270999770611525,
+        "compatible_query_us": 527.0500550977886,
+        "initial_domain_us": 23119.500023312867
+      }
+    },
+    "count": 1038119,
+    "minimum": 1,
+    "domain_sha256": "e22ae86d117d691973731a6b44dcf695be4b4bdef33257d439c46d23b6d25dc9"
+  }
+}

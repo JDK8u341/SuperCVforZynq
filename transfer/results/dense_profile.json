@@ -1,0 +1,37 @@
+{
+  "rule": "B2en3-an6n8/S2345a",
+  "width": 8,
+  "height": 8,
+  "period": 1,
+  "weighted_edges": 545706,
+  "aligned_edge_words": 278672,
+  "aligned_reflection_words": 56224,
+  "steps": [
+    {
+      "depth": 1,
+      "nonzero_classes": 80,
+      "active_weighted_edges": 80
+    },
+    {
+      "depth": 2,
+      "nonzero_classes": 2422,
+      "active_weighted_edges": 2422
+    },
+    {
+      "depth": 3,
+      "nonzero_classes": 12627,
+      "active_weighted_edges": 44314
+    },
+    {
+      "depth": 4,
+      "nonzero_classes": 23657,
+      "active_weighted_edges": 317383
+    },
+    {
+      "depth": 5,
+      "nonzero_classes": 25913,
+      "active_weighted_edges": 523974
+    }
+  ],
+  "stream_bytes_per_query": 11596672
+}

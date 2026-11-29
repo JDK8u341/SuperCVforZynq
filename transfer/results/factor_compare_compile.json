@@ -1,0 +1,34 @@
+{
+  "int8": {
+    "old_words": 376976,
+    "words": 246960,
+    "edges": 232528,
+    "join_words": 14432,
+    "compile_and_read_s": 4.999301100033335,
+    "sha256": "2ef391e4c9462510223116e416cfe035bbfcb16ed4b6d339a0b7a465fa1f8c98"
+  },
+  "life8": {
+    "old_words": 27936,
+    "words": 14704,
+    "edges": 7344,
+    "join_words": 7360,
+    "compile_and_read_s": 1.2021850999444723,
+    "sha256": "c0b211830e665920b481ab0c2bd23bd343a945f4b1e3d0aa5644f86c925c9bf8"
+  },
+  "int7": {
+    "old_words": 361424,
+    "words": 338864,
+    "edges": 288864,
+    "join_words": 50000,
+    "compile_and_read_s": 1.3395983999362215,
+    "sha256": "4e2817c289f99db17ebcc6ed5a5a7cfbf2073b3fc11caabe6a3d54963318f262"
+  },
+  "int8_pinned": {
+    "old_words": 272096,
+    "words": 205760,
+    "edges": 183632,
+    "join_words": 22128,
+    "compile_and_read_s": 8.682175699970685,
+    "sha256": "d3392590a181986dbd94e71332853f3a1e5344b6ce5bb110c4059c14b9372fee"
+  }
+}

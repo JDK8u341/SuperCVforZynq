@@ -7,7 +7,7 @@ import statistics
 import time
 
 from life_search import MOD, Query, witness
-from fpga_optimized.search import session
+from fpga_optimized.search import DEFAULT, session
 
 
 def flip_id(seed,height,dx,dy):
@@ -20,11 +20,12 @@ def main():
     ap.add_argument("prior",type=Path,help="independent FPGA/LLS benchmark board.json")
     ap.add_argument("out",type=Path)
     ap.add_argument("--reload",action="store_true",help="force installation of a newly built bitfile")
+    ap.add_argument("--bitfile",type=Path,default=DEFAULT,help="test a staged overlay before installation")
     args=ap.parse_args()
     source=json.loads(args.prior.read_text())["queries"]
     record={"measured_utc":datetime.now(timezone.utc).isoformat(),"checks":[],"queries":[]}
     start=time.perf_counter_ns()
-    with session(force_download=args.reload) as engine:
+    with session(args.bitfile,force_download=args.reload) as engine:
         record["entry_seconds"]=(time.perf_counter_ns()-start)*1e-9
         record["forced_download"]=args.reload
         for h in (4,5):

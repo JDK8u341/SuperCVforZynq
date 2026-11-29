@@ -1,0 +1,10 @@
+{
+  "engine": "rlifesrc 0.6.1 + labeled placements",
+  "rule": "B2en3-an6n8/S2345a",
+  "width": 3,
+  "height": 3,
+  "period": 1,
+  "solutions": 45,
+  "wall_s": 0.02131912099997635,
+  "sha256_sorted_le64": "5d06fababa3fb984f06c5fbacd4d79e6ba2e591691980fba3a4c11f3832bbe70"
+}

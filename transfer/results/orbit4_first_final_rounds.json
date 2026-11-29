@@ -1,0 +1,124 @@
+{
+  "int4_p2": {
+    "spec": {
+      "rule": "B2en3-an6n8/S2345a",
+      "width": 4,
+      "height": 4,
+      "period": 2
+    },
+    "found": true,
+    "median_us": 60.91599971114192,
+    "round_medians_us": [
+      60.91599971114192,
+      61.06000000727363,
+      58.573000387696084,
+      59.45799966866616,
+      61.28200038801879
+    ],
+    "rounds": [
+      "orbit4_first_final.json",
+      "orbit4_first_final_r2.json",
+      "orbit4_first_final_r3.json",
+      "orbit4_first_final_r4.json",
+      "orbit4_first_final_r5.json"
+    ]
+  },
+  "life3_p2": {
+    "spec": {
+      "rule": "B3/S23",
+      "width": 3,
+      "height": 3,
+      "period": 2
+    },
+    "found": true,
+    "median_us": 59.04400040890323,
+    "round_medians_us": [
+      59.04400040890323,
+      60.23500009177951,
+      56.740000218269415,
+      58.428999182069674,
+      59.764000070572365
+    ],
+    "rounds": [
+      "orbit4_first_final.json",
+      "orbit4_first_final_r2.json",
+      "orbit4_first_final_r3.json",
+      "orbit4_first_final_r4.json",
+      "orbit4_first_final_r5.json"
+    ]
+  },
+  "life3_p3": {
+    "spec": {
+      "rule": "B3/S23",
+      "width": 3,
+      "height": 3,
+      "period": 3
+    },
+    "found": false,
+    "median_us": 35.04000051179901,
+    "round_medians_us": [
+      34.7440000041388,
+      35.463000131130684,
+      35.04000051179901,
+      35.01700030028587,
+      35.29500008880859
+    ],
+    "rounds": [
+      "orbit4_first_final.json",
+      "orbit4_first_final_r2.json",
+      "orbit4_first_final_r3.json",
+      "orbit4_first_final_r4.json",
+      "orbit4_first_final_r5.json"
+    ]
+  },
+  "p4_nostator": {
+    "spec": {
+      "rule": "B345/S25",
+      "width": 3,
+      "height": 3,
+      "period": 4,
+      "statorless": true
+    },
+    "found": true,
+    "median_us": 63.22299941530218,
+    "round_medians_us": [
+      61.286000345717184,
+      64.0440002825926,
+      60.291999943729024,
+      63.22299941530218,
+      64.09599973267177
+    ],
+    "rounds": [
+      "orbit4_first_final.json",
+      "orbit4_first_final_r2.json",
+      "orbit4_first_final_r3.json",
+      "orbit4_first_final_r4.json",
+      "orbit4_first_final_r5.json"
+    ]
+  },
+  "int3_nostator": {
+    "spec": {
+      "rule": "B2en3-an6n8/S2345a",
+      "width": 3,
+      "height": 3,
+      "period": 2,
+      "statorless": true
+    },
+    "found": true,
+    "median_us": 58.64500053576194,
+    "round_medians_us": [
+      56.97399956261506,
+      59.637999584083445,
+      56.416000006720424,
+      58.64500053576194,
+      59.34999990131473
+    ],
+    "rounds": [
+      "orbit4_first_final.json",
+      "orbit4_first_final_r2.json",
+      "orbit4_first_final_r3.json",
+      "orbit4_first_final_r4.json",
+      "orbit4_first_final_r5.json"
+    ]
+  }
+}

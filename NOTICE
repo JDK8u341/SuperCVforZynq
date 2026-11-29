@@ -5,6 +5,10 @@ The source files authored for this project are licensed under the Apache
 License, Version 2.0. See LICENSE.
 
 Optional benchmark and build dependencies include Golly, lifelib, lifealg,
-Logic Life Search, PicoSAT, MiniSat, AMD Vivado and PYNQ, NVIDIA CUDA, and
+Logic Life Search, rlifesrc, PicoSAT, MiniSat, AMD Vivado and PYNQ, NVIDIA CUDA, and
 LLVM OpenMP. Obtain these separately and follow their respective terms.
 Vivado timing and utilization reports retain their tool attribution.
+
+The v0.2.0 runtime archive includes the MiniSat distribution notice in
+general/vendor/COPYRIGHT and the LLVM OpenMP runtime license in
+desktop/bin/LLVM-OpenMP-LICENSE.txt.

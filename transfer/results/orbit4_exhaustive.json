@@ -1,0 +1,404 @@
+[
+  {
+    "query": {
+      "rule": "B2en3-an6n8/S2345a",
+      "width": 3,
+      "height": 3,
+      "period": 1,
+      "statorless": false
+    },
+    "count": 45,
+    "cycles": 1537
+  },
+  {
+    "query": {
+      "on": [
+        [
+          0,
+          0
+        ]
+      ],
+      "off": [
+        [
+          2,
+          2
+        ]
+      ],
+      "rule": "B2en3-an6n8/S2345a",
+      "width": 3,
+      "height": 3,
+      "period": 1,
+      "statorless": false
+    },
+    "count": 8,
+    "cycles": 257
+  },
+  {
+    "query": {
+      "rule": "B2en3-an6n8/S2345a",
+      "width": 3,
+      "height": 3,
+      "period": 2,
+      "statorless": false
+    },
+    "count": 10,
+    "cycles": 1257
+  },
+  {
+    "query": {
+      "on": [
+        [
+          0,
+          0
+        ]
+      ],
+      "off": [
+        [
+          2,
+          2
+        ]
+      ],
+      "rule": "B2en3-an6n8/S2345a",
+      "width": 3,
+      "height": 3,
+      "period": 2,
+      "statorless": false
+    },
+    "count": 1,
+    "cycles": 312
+  },
+  {
+    "query": {
+      "rule": "B2en3-an6n8/S2345a",
+      "width": 3,
+      "height": 3,
+      "period": 2,
+      "statorless": true
+    },
+    "count": 8,
+    "cycles": 1257
+  },
+  {
+    "query": {
+      "on": [
+        [
+          0,
+          0
+        ]
+      ],
+      "off": [
+        [
+          2,
+          2
+        ]
+      ],
+      "rule": "B2en3-an6n8/S2345a",
+      "width": 3,
+      "height": 3,
+      "period": 2,
+      "statorless": true
+    },
+    "count": 1,
+    "cycles": 312
+  },
+  {
+    "query": {
+      "rule": "B2en3-an6n8/S2345a",
+      "width": 3,
+      "height": 3,
+      "period": 3,
+      "statorless": true
+    },
+    "count": 0,
+    "cycles": 1398
+  },
+  {
+    "query": {
+      "on": [
+        [
+          0,
+          0
+        ]
+      ],
+      "off": [
+        [
+          2,
+          2
+        ]
+      ],
+      "rule": "B2en3-an6n8/S2345a",
+      "width": 3,
+      "height": 3,
+      "period": 3,
+      "statorless": true
+    },
+    "count": 0,
+    "cycles": 348
+  },
+  {
+    "query": {
+      "rule": "B2en3-an6n8/S2345a",
+      "width": 3,
+      "height": 3,
+      "period": 4,
+      "statorless": true
+    },
+    "count": 0,
+    "cycles": 1517
+  },
+  {
+    "query": {
+      "on": [
+        [
+          0,
+          0
+        ]
+      ],
+      "off": [
+        [
+          2,
+          2
+        ]
+      ],
+      "rule": "B2en3-an6n8/S2345a",
+      "width": 3,
+      "height": 3,
+      "period": 4,
+      "statorless": true
+    },
+    "count": 0,
+    "cycles": 380
+  },
+  {
+    "query": {
+      "rule": "B3/S23",
+      "width": 3,
+      "height": 3,
+      "period": 2,
+      "statorless": true
+    },
+    "count": 0,
+    "cycles": 1797
+  },
+  {
+    "query": {
+      "on": [
+        [
+          0,
+          0
+        ]
+      ],
+      "off": [
+        [
+          2,
+          2
+        ]
+      ],
+      "rule": "B3/S23",
+      "width": 3,
+      "height": 3,
+      "period": 2,
+      "statorless": true
+    },
+    "count": 0,
+    "cycles": 317
+  },
+  {
+    "query": {
+      "rule": "B/S012345678",
+      "width": 2,
+      "height": 3,
+      "period": 1,
+      "statorless": false
+    },
+    "count": 63,
+    "cycles": 641
+  },
+  {
+    "query": {
+      "on": [
+        [
+          0,
+          0
+        ]
+      ],
+      "off": [
+        [
+          1,
+          2
+        ]
+      ],
+      "rule": "B/S012345678",
+      "width": 2,
+      "height": 3,
+      "period": 1,
+      "statorless": false
+    },
+    "count": 16,
+    "cycles": 33
+  },
+  {
+    "query": {
+      "rule": "B345/S25",
+      "width": 3,
+      "height": 3,
+      "period": 4,
+      "statorless": true
+    },
+    "count": 8,
+    "cycles": 2054
+  },
+  {
+    "query": {
+      "on": [
+        [
+          0,
+          0
+        ]
+      ],
+      "off": [
+        [
+          2,
+          2
+        ]
+      ],
+      "rule": "B345/S25",
+      "width": 3,
+      "height": 3,
+      "period": 4,
+      "statorless": true
+    },
+    "count": 2,
+    "cycles": 371
+  },
+  {
+    "query": {
+      "rule": "B345/S25",
+      "width": 3,
+      "height": 3,
+      "period": 4,
+      "statorless": false
+    },
+    "count": 8,
+    "cycles": 1542
+  },
+  {
+    "query": {
+      "on": [
+        [
+          0,
+          0
+        ]
+      ],
+      "off": [
+        [
+          2,
+          2
+        ]
+      ],
+      "rule": "B345/S25",
+      "width": 3,
+      "height": 3,
+      "period": 4,
+      "statorless": false
+    },
+    "count": 2,
+    "cycles": 371
+  },
+  {
+    "query": {
+      "rule": "B2e3e4c/S0",
+      "width": 3,
+      "height": 3,
+      "period": 3,
+      "statorless": true
+    },
+    "count": 3,
+    "cycles": 1967
+  },
+  {
+    "query": {
+      "on": [
+        [
+          0,
+          0
+        ]
+      ],
+      "off": [
+        [
+          2,
+          2
+        ]
+      ],
+      "rule": "B2e3e4c/S0",
+      "width": 3,
+      "height": 3,
+      "period": 3,
+      "statorless": true
+    },
+    "count": 0,
+    "cycles": 362
+  },
+  {
+    "query": {
+      "rule": "B1/S",
+      "width": 3,
+      "height": 2,
+      "period": 3,
+      "statorless": false
+    },
+    "count": 0,
+    "cycles": 641
+  },
+  {
+    "query": {
+      "on": [
+        [
+          0,
+          0
+        ]
+      ],
+      "off": [
+        [
+          2,
+          1
+        ]
+      ],
+      "rule": "B1/S",
+      "width": 3,
+      "height": 2,
+      "period": 3,
+      "statorless": false
+    },
+    "count": 0,
+    "cycles": 33
+  },
+  {
+    "query": {
+      "rule": "B/S",
+      "width": 1,
+      "height": 1,
+      "period": 1,
+      "statorless": false
+    },
+    "count": 0,
+    "cycles": 517
+  },
+  {
+    "query": {
+      "off": [
+        [
+          0,
+          0
+        ]
+      ],
+      "rule": "B/S",
+      "width": 1,
+      "height": 1,
+      "period": 1,
+      "statorless": false
+    },
+    "count": 0,
+    "cycles": 3
+  }
+]

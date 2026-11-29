@@ -1,0 +1,12 @@
+{
+  "rule": "B2en3-an6n8/S2345a",
+  "width": 4,
+  "height": 4,
+  "period": 2,
+  "statorless": true,
+  "templates": [
+    {},
+    {"on": [[0,0]], "off": [[3,3]]},
+    {"initial": ["?..?", "....", "....", "?..?"]}
+  ]
+}

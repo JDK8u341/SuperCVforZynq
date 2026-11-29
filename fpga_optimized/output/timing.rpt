@@ -1,9 +1,9 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
-| Date         : Sat Nov 28 22:36:46 2026
-| Host         : [local build details omitted]
-| Command      : [local build details omitted]
+| Date         : Sun Nov 29 13:10:10 2026
+| Host         : FP running 64-bit major release  (build 9200)
+| Command      : report_timing_summary -file D:/life_hw_1128/p4_sieve_n29a/output/timing.rpt
 | Design       : system_wrapper
 | Device       : 7z020-clg484
 | Speed File   : -2  PRODUCTION 1.12 2019-11-22
@@ -138,7 +138,7 @@ Table of Contents
 
     WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
     -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
-      0.344        0.000                      0                45282        0.060        0.000                      0                45282        3.870        0.000                       0                 30028  
+      1.145        0.000                      0                47343        0.051        0.000                      0                47343        3.870        0.000                       0                 31334  
 
 
 All user specified timing constraints are met.
@@ -161,7 +161,7 @@ clk_fpga_0  {0.000 5.000}      10.000          100.000
 
 Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
 -----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
-clk_fpga_0          0.344        0.000                      0                45282        0.060        0.000                      0                45282        3.870        0.000                       0                 30028  
+clk_fpga_0          1.145        0.000                      0                47343        0.051        0.000                      0                47343        3.870        0.000                       0                 31334  
 
 
 ------------------------------------------------------------------------------------------------
@@ -192,28 +192,28 @@ Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing 
 From Clock:  clk_fpga_0
   To Clock:  clk_fpga_0
 
-Setup :            0  Failing Endpoints,  Worst Slack        0.344ns,  Total Violation        0.000ns
-Hold  :            0  Failing Endpoints,  Worst Slack        0.060ns,  Total Violation        0.000ns
+Setup :            0  Failing Endpoints,  Worst Slack        1.145ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.051ns,  Total Violation        0.000ns
 PW    :            0  Failing Endpoints,  Worst Slack        3.870ns,  Total Violation        0.000ns
 ---------------------------------------------------------------------------------------------------
 
 
 Max Delay Paths
 --------------------------------------------------------------------------------------
-Slack (MET) :             0.344ns  (required time - arrival time)
-  Source:                 system_i/p4_search_0/inst/core/addr_d_reg[11]/C
+Slack (MET) :             1.145ns  (required time - arrival time)
+  Source:                 system_i/rst_fclk0/U0/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N/C
                             (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
-  Destination:            system_i/p4_search_0/inst/core/lanes[15].evolve/p0_18_reg/D
-                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            system_i/p4_search_0/inst/core/stream/sparse25_reg/ENARDEN
+                            (rising edge-triggered cell RAMB18E1 clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
   Path Group:             clk_fpga_0
   Path Type:              Setup (Max at Slow Process Corner)
   Requirement:            10.000ns  (clk_fpga_0 rise@10.000ns - clk_fpga_0 rise@0.000ns)
-  Data Path Delay:        9.478ns  (logic 0.538ns (5.677%)  route 8.940ns (94.323%))
-  Logic Levels:           1  (LUT6=1)
-  Clock Path Skew:        -0.054ns (DCD - SCD + CPR)
-    Destination Clock Delay (DCD):    2.401ns = ( 12.401 - 10.000 ) 
-    Source Clock Delay      (SCD):    2.564ns
-    Clock Pessimism Removal (CPR):    0.109ns
+  Data Path Delay:        8.108ns  (logic 0.379ns (4.675%)  route 7.729ns (95.325%))
+  Logic Levels:           0  
+  Clock Path Skew:        -0.207ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.374ns = ( 12.374 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.677ns
+    Clock Pessimism Removal (CPR):    0.097ns
   Clock Uncertainty:      0.154ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
     Total System Jitter     (TSJ):    0.071ns
     Total Input Jitter      (TIJ):    0.300ns
@@ -227,14 +227,12 @@ Slack (MET) :             0.344ns  (required time - arrival time)
     PS7_X0Y0             PS7                          0.000     0.000 r  system_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
                          net (fo=1, routed)           0.994     0.994    system_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.085     1.079 r  system_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
-                         net (fo=30028, routed)       1.485     2.564    system_i/p4_search_0/inst/core/s_axi_aclk
-    SLICE_X12Y48         FDRE                                         r  system_i/p4_search_0/inst/core/addr_d_reg[11]/C
+                         net (fo=31334, routed)       1.598     2.677    system_i/rst_fclk0/U0/slowest_sync_clk
+    SLICE_X28Y139        FDRE                                         r  system_i/rst_fclk0/U0/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N/C
   -------------------------------------------------------------------    -------------------
-    SLICE_X12Y48         FDRE (Prop_fdre_C_Q)         0.433     2.997 r  system_i/p4_search_0/inst/core/addr_d_reg[11]/Q
-                         net (fo=224, routed)         8.940    11.937    system_i/p4_search_0/inst/core/masks/Q[11]
-    SLICE_X107Y27        LUT6 (Prop_lut6_I2_O)        0.105    12.042 r  system_i/p4_search_0/inst/core/masks/p0_18_i_1__25/O
-                         net (fo=1, routed)           0.000    12.042    system_i/p4_search_0/inst/core/lanes[15].evolve/p0_180
-    SLICE_X107Y27        FDRE                                         r  system_i/p4_search_0/inst/core/lanes[15].evolve/p0_18_reg/D
+    SLICE_X28Y139        FDRE (Prop_fdre_C_Q)         0.379     3.056 r  system_i/rst_fclk0/U0/ACTIVE_LOW_PR_OUT_DFF[0].FDRE_PER_N/Q
+                         net (fo=79, routed)          7.729    10.785    system_i/p4_search_0/inst/core/stream/pwropt_1
+    RAMB18_X5Y8          RAMB18E1                                     r  system_i/p4_search_0/inst/core/stream/sparse25_reg/ENARDEN
   -------------------------------------------------------------------    -------------------
 
                          (clock clk_fpga_0 rise edge)
@@ -242,16 +240,17 @@ Slack (MET) :             0.344ns  (required time - arrival time)
     PS7_X0Y0             PS7                          0.000    10.000 r  system_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
                          net (fo=1, routed)           0.905    10.906    system_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.077    10.983 r  system_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
-                         net (fo=30028, routed)       1.419    12.401    system_i/p4_search_0/inst/core/lanes[15].evolve/s_axi_aclk
-    SLICE_X107Y27        FDRE                                         r  system_i/p4_search_0/inst/core/lanes[15].evolve/p0_18_reg/C
-                         clock pessimism              0.109    12.510    <hidden>
-                         clock uncertainty           -0.154    12.356    <hidden>
-    SLICE_X107Y27        FDRE (Setup_fdre_C_D)        0.030    12.386    system_i/p4_search_0/inst/core/lanes[15].evolve/p0_18_reg
+                         net (fo=31334, routed)       1.391    12.374    system_i/p4_search_0/inst/core/stream/s_axi_aclk
+    RAMB18_X5Y8          RAMB18E1                                     r  system_i/p4_search_0/inst/core/stream/sparse25_reg/CLKARDCLK
+                         clock pessimism              0.097    12.470    <hidden>
+                         clock uncertainty           -0.154    12.316    <hidden>
+    RAMB18_X5Y8          RAMB18E1 (Setup_ramb18e1_CLKARDCLK_ENARDEN)
+                                                     -0.387    11.929    system_i/p4_search_0/inst/core/stream/sparse25_reg
   -------------------------------------------------------------------
-                         required time                         12.386    <hidden>
-                         arrival time                         -12.042    <hidden>
+                         required time                         11.929    <hidden>
+                         arrival time                         -10.785    <hidden>
   -------------------------------------------------------------------
-                         slack                                  0.344    <hidden>
+                         slack                                  1.145    <hidden>
 
 
 
@@ -259,20 +258,20 @@ Slack (MET) :             0.344ns  (required time - arrival time)
 
 Min Delay Paths
 --------------------------------------------------------------------------------------
-Slack (MET) :             0.060ns  (arrival time - required time)
-  Source:                 system_i/p4_search_0/inst/core/lanes[21].evolve/c2_29_reg/C
+Slack (MET) :             0.051ns  (arrival time - required time)
+  Source:                 system_i/p4_search_0/inst/core/lanes[20].evolve/tag_reg[0][7]/C
                             (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
-  Destination:            system_i/p4_search_0/inst/core/lanes[21].evolve/q3_46_reg/D
-                            (rising edge-triggered cell FDRE clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            system_i/p4_search_0/inst/core/lanes[20].evolve/tag_reg[6][7]_srl6/D
+                            (rising edge-triggered cell SRL16E clocked by clk_fpga_0  {rise@0.000ns fall@5.000ns period=10.000ns})
   Path Group:             clk_fpga_0
   Path Type:              Hold (Min at Fast Process Corner)
   Requirement:            0.000ns  (clk_fpga_0 rise@0.000ns - clk_fpga_0 rise@0.000ns)
-  Data Path Delay:        0.423ns  (logic 0.190ns (44.897%)  route 0.233ns (55.103%))
-  Logic Levels:           1  (LUT3=1)
-  Clock Path Skew:        0.256ns (DCD - SCD - CPR)
-    Destination Clock Delay (DCD):    1.186ns
-    Source Clock Delay      (SCD):    0.895ns
-    Clock Pessimism Removal (CPR):    0.035ns
+  Data Path Delay:        0.250ns  (logic 0.141ns (56.320%)  route 0.109ns (43.680%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.016ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.243ns
+    Source Clock Delay      (SCD):    0.943ns
+    Clock Pessimism Removal (CPR):    0.284ns
 
     Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
   -------------------------------------------------------------------    -------------------
@@ -281,14 +280,12 @@ Slack (MET) :             0.060ns  (arrival time - required time)
     PS7_X0Y0             PS7                          0.000     0.000 r  system_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
                          net (fo=1, routed)           0.310     0.310    system_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.026     0.336 r  system_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
-                         net (fo=30028, routed)       0.559     0.895    system_i/p4_search_0/inst/core/lanes[21].evolve/s_axi_aclk
-    SLICE_X49Y10         FDRE                                         r  system_i/p4_search_0/inst/core/lanes[21].evolve/c2_29_reg/C
+                         net (fo=31334, routed)       0.607     0.943    system_i/p4_search_0/inst/core/lanes[20].evolve/s_axi_aclk
+    SLICE_X95Y54         FDRE                                         r  system_i/p4_search_0/inst/core/lanes[20].evolve/tag_reg[0][7]/C
   -------------------------------------------------------------------    -------------------
-    SLICE_X49Y10         FDRE (Prop_fdre_C_Q)         0.141     1.036 r  system_i/p4_search_0/inst/core/lanes[21].evolve/c2_29_reg/Q
-                         net (fo=7, routed)           0.233     1.269    system_i/p4_search_0/inst/core/lanes[21].evolve/c2_29
-    SLICE_X51Y14         LUT3 (Prop_lut3_I2_O)        0.049     1.318 r  system_i/p4_search_0/inst/core/lanes[21].evolve/q3_46_i_1__16/O
-                         net (fo=1, routed)           0.000     1.318    system_i/p4_search_0/inst/core/lanes[21].evolve/q3_460
-    SLICE_X51Y14         FDRE                                         r  system_i/p4_search_0/inst/core/lanes[21].evolve/q3_46_reg/D
+    SLICE_X95Y54         FDRE (Prop_fdre_C_Q)         0.141     1.084 r  system_i/p4_search_0/inst/core/lanes[20].evolve/tag_reg[0][7]/Q
+                         net (fo=2, routed)           0.109     1.193    system_i/p4_search_0/inst/core/lanes[20].evolve/tag_reg[0]_37[7]
+    SLICE_X96Y54         SRL16E                                       r  system_i/p4_search_0/inst/core/lanes[20].evolve/tag_reg[6][7]_srl6/D
   -------------------------------------------------------------------    -------------------
 
                          (clock clk_fpga_0 rise edge)
@@ -296,15 +293,16 @@ Slack (MET) :             0.060ns  (arrival time - required time)
     PS7_X0Y0             PS7                          0.000     0.000 r  system_i/processing_system7_0/inst/PS7_i/FCLKCLK[0]
                          net (fo=1, routed)           0.337     0.337    system_i/processing_system7_0/inst/FCLK_CLK_unbuffered[0]
     BUFGCTRL_X0Y16       BUFG (Prop_bufg_I_O)         0.029     0.366 r  system_i/processing_system7_0/inst/buffer_fclk_clk_0.FCLK_CLK_0_BUFG/O
-                         net (fo=30028, routed)       0.820     1.186    system_i/p4_search_0/inst/core/lanes[21].evolve/s_axi_aclk
-    SLICE_X51Y14         FDRE                                         r  system_i/p4_search_0/inst/core/lanes[21].evolve/q3_46_reg/C
-                         clock pessimism             -0.035     1.151    <hidden>
-    SLICE_X51Y14         FDRE (Hold_fdre_C_D)         0.107     1.258    system_i/p4_search_0/inst/core/lanes[21].evolve/q3_46_reg
+                         net (fo=31334, routed)       0.877     1.243    system_i/p4_search_0/inst/core/lanes[20].evolve/s_axi_aclk
+    SLICE_X96Y54         SRL16E                                       r  system_i/p4_search_0/inst/core/lanes[20].evolve/tag_reg[6][7]_srl6/CLK
+                         clock pessimism             -0.284     0.959    <hidden>
+    SLICE_X96Y54         SRL16E (Hold_srl16e_CLK_D)
+                                                      0.183     1.142    system_i/p4_search_0/inst/core/lanes[20].evolve/tag_reg[6][7]_srl6
   -------------------------------------------------------------------
-                         required time                         -1.258    <hidden>
-                         arrival time                           1.318    <hidden>
+                         required time                         -1.142    <hidden>
+                         arrival time                           1.193    <hidden>
   -------------------------------------------------------------------
-                         slack                                  0.060    <hidden>
+                         slack                                  0.051    <hidden>
 
 
 
@@ -318,9 +316,9 @@ Period(ns):         10.000
 Sources:            { system_i/processing_system7_0/inst/PS7_i/FCLKCLK[0] }
 
 Check Type        Corner  Lib Pin             Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location      Pin
-Min Period        n/a     RAMB18E1/CLKARDCLK  n/a            2.170         10.000      7.830      RAMB18_X3Y10  system_i/p4_search_0/inst/core/masks/q0_reg/CLKARDCLK
-Low Pulse Width   Slow    RAMD64E/CLK         n/a            1.130         5.000       3.870      SLICE_X58Y33  system_i/p4_search_0/inst/core/lanes[0].ids_reg_0_63_0_2/RAMA/CLK
-High Pulse Width  Slow    RAMD64E/CLK         n/a            1.130         5.000       3.870      SLICE_X58Y33  system_i/p4_search_0/inst/core/lanes[0].ids_reg_0_63_0_2/RAMA/CLK
+Min Period        n/a     RAMB36E1/CLKARDCLK  n/a            2.170         10.000      7.830      RAMB36_X2Y13  system_i/p4_search_0/inst/core/stream/dense4_reg/CLKARDCLK
+Low Pulse Width   Slow    RAMD64E/CLK         n/a            1.130         5.000       3.870      SLICE_X50Y49  system_i/p4_search_0/inst/core/lanes[0].witness_reg_0_63_0_2/RAMA/CLK
+High Pulse Width  Slow    RAMD64E/CLK         n/a            1.130         5.000       3.870      SLICE_X50Y49  system_i/p4_search_0/inst/core/lanes[0].witness_reg_0_63_0_2/RAMA/CLK
 
 
 

@@ -1,10 +1,14 @@
 # Zynq-7020 生命游戏结构搜索
 
-在 PYNQ 的 Jupyter 中从仓库根目录打开 [LifeSearch.ipynb](LifeSearch.ipynb)。搜索采用无限死背景上的 Conway B3/S23。
+先按规则、所需输出和模板到达方式选择搜索器，见[搜索选型向导](SEARCH_GUIDE.md)。当前 156.25 MHz 的 PYNQ 板上索引可用 `python3 -m transfer.orbit_cubes examples/int_statorless_split.json --builder capture` 运行，支持非 B0 各向同性规则、无定子 P2–P6 和单位位移飞船。[板上索引用法](transfer/ORBIT_RESIDENT.md)
 
-首个阶段性稳定快照见[项目总结](PROJECT_SUMMARY.md)。按任务选择 PYNQ、Ryzen 或 CUDA 可参考[搜索选型建议](SEARCH_GUIDE.md)。桌面统一入口为 `python -m desktop.search`，[查询示例和构建方法](desktop/README.md)。
+四代对角飞船的 PL 搜索核现已加入保守预筛。在 32 通道、100 MHz 的 Zynq-7020 上，三个完整查询比原位流快 2.16–4.48 倍。相同剪枝下，5×4 密集域与 5×5 五活格查询由 PL 更快完成，5×5 全密集域由 RTX 4060 Laptop 更快完成。[实板与 CUDA 对照](fpga_optimized/RESULTS.md)
 
-从公开仓库获取源码后，先为目标平台编译。PYNQ 的 BIT/HWH 由 Vivado 本地生成，桌面引擎由 LLVM 或 CUDA Toolkit 编译。构建入口和输出目录见[项目总结](PROJECT_SUMMARY.md)。
+在 PYNQ 的 Jupyter 中从仓库根目录打开 [LifeSearch.ipynb](LifeSearch.ipynb)。该 Notebook 使用无限死背景上的 Conway B3/S23。另有可在运行时更换 Hensel 规则的 PL 搜索器，可按特征统计或列出静物、最小周期二振荡器及无定子二周期结构。[非总和规则示例与实测](transfer/README.md)
+
+当前阶段性稳定版为 [v0.2.0](https://github.com/JDK8u341/SuperCVforZynq/releases/tag/v0.2.0)，支持范围和三端实测见[阶段总结](PROJECT_SUMMARY.md)。桌面统一入口为 `python -m desktop.search`，[查询示例和构建方法](desktop/README.md)。
+
+Release 的 runtime 归档提供实测位流、板端运行库和 Windows x64 的索引后端。单独检出源码时，先为目标平台编译。PYNQ 的 BIT/HWH 由 Vivado 本地生成，桌面引擎由 LLVM 或 CUDA Toolkit 编译。构建入口和输出目录见[项目总结](PROJECT_SUMMARY.md)。
 
 | 想找的结构 | 入口 | 能指定的特征 |
 | --- | --- | --- |

@@ -78,6 +78,7 @@ struct GraphState {
     cudaGraphExec_t exec = nullptr;
     cudaGraph_t graph = nullptr;
     U64 *pinned = nullptr;
+    unsigned *seeds = nullptr;
 };
 EXPORT void p4_gpu_graph_close(GraphState *g) {
     if(!g) return;
@@ -85,13 +86,18 @@ EXPORT void p4_gpu_graph_close(GraphState *g) {
     if(g->graph) cudaGraphDestroy(g->graph);
     if(g->stream) cudaStreamDestroy(g->stream);
     if(g->pinned) cudaFreeHost(g->pinned);
+    if(g->seeds) cudaFree(g->seeds);
     delete g;
 }
 
-EXPORT int p4_gpu_graph_prepare(U64 *d,unsigned n,unsigned pop,int quotient,GraphState **out) {
-    if(!((n==(1u<<20) && pop==0)||(n==(1u<<25) && pop==5))) return cudaErrorInvalidValue;
+static int prepare_graph(U64 *d,unsigned n,unsigned pop,int quotient,GraphState **out,
+                         const unsigned *seeds,unsigned survivors) {
+    if(!((n==(1u<<20) && pop==0)||(n==(1u<<25) && (pop==5 || (seeds && pop==0)))))
+        return cudaErrorInvalidValue;
     GraphState *g=new GraphState;
     cudaError_t rc=cudaStreamCreateWithFlags(&g->stream,cudaStreamNonBlocking);
+    if(rc==cudaSuccess && seeds) rc=cudaMalloc(&g->seeds,survivors*sizeof(unsigned));
+    if(rc==cudaSuccess && seeds) rc=cudaMemcpy(g->seeds,seeds,survivors*sizeof(unsigned),cudaMemcpyHostToDevice);
     if(rc==cudaSuccess) rc=cudaMallocHost(&g->pinned,2*sizeof(U64));
     if(rc==cudaSuccess) rc=cudaStreamBeginCapture(g->stream,cudaStreamCaptureModeGlobal);
     if(rc==cudaSuccess) {
@@ -99,7 +105,8 @@ EXPORT int p4_gpu_graph_prepare(U64 *d,unsigned n,unsigned pop,int quotient,Grap
         if(rc==cudaSuccess) {
             unsigned total=pop?25*24*23*22*21/(5*4*3*2):n;
             unsigned blocks=((total+1)/2+15)/16;
-            if(quotient && pop) quotient_four<true><<<sparse_grid,256,0,g->stream>>>(d);
+            if(seeds) four_steps<false,true><<<(survivors+31)/32,256,0,g->stream>>>(survivors,d,g->seeds);
+            else if(quotient && pop) quotient_four<true><<<sparse_grid,256,0,g->stream>>>(d);
             else if(quotient) quotient_four<false><<<dim3(128,76),256,0,g->stream>>>(d);
             else if(pop) four_steps<true><<<blocks,256,0,g->stream>>>(total,d);
             else four_steps<false><<<blocks,256,0,g->stream>>>(total,d);
@@ -115,6 +122,14 @@ EXPORT int p4_gpu_graph_prepare(U64 *d,unsigned n,unsigned pop,int quotient,Grap
     if(rc!=cudaSuccess) {p4_gpu_graph_close(g);return rc;}
     *out=g;
     return cudaSuccess;
+}
+EXPORT int p4_gpu_graph_prepare(U64 *d,unsigned n,unsigned pop,int quotient,GraphState **out) {
+    return prepare_graph(d,n,pop,quotient,out,nullptr,0);
+}
+EXPORT int p4_gpu_sieve_graph_prepare(U64 *d,unsigned n,unsigned pop,const unsigned *seeds,
+                                      unsigned survivors,GraphState **out) {
+    if(!seeds || !survivors || survivors>n) return cudaErrorInvalidValue;
+    return prepare_graph(d,n,pop,0,out,seeds,survivors);
 }
 
 EXPORT int p4_gpu_graph_run(GraphState *g,U64 *host,double *native) {

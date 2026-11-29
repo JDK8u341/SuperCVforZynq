@@ -1,0 +1,25 @@
+{
+  "rule": "B2en3-an6n8/S2345a",
+  "width": 8,
+  "height": 8,
+  "spec": {
+    "on": [
+      [
+        2,
+        2
+      ]
+    ],
+    "off": [
+      [
+        6,
+        5
+      ]
+    ]
+  },
+  "count": 35918673600,
+  "reference_s": 3.181674399995245,
+  "files": [
+    "8ddaaa5aff209b3739b93cc8bc6264f2c407d3284e6647837446e9be4d21e5de-w8-p1-s0-h8.factor",
+    "61314f3b8fc6c67213e6ea7b7e4cc29114ce6a7a24c550a670d001a348b2cef0-w8-p1-s0-h8.factor"
+  ]
+}

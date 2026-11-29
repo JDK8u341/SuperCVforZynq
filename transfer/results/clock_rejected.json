@@ -1,0 +1,29 @@
+{
+  "trial": "inferred dual-port RAM and pipelined DSP, 125 MHz",
+  "setup_ns": 1.216,
+  "hold_ns": 0.066,
+  "rejected_case": {
+    "layer1": [
+      1,
+      2
+    ],
+    "layer2": [
+      2,
+      4
+    ],
+    "join": [
+      1,
+      1
+    ],
+    "expected": 16,
+    "observed_board": [
+      0,
+      0,
+      0
+    ],
+    "observed_post_synthesis": 0
+  },
+  "repaired_implementation": "explicit common-clock XPM true dual-port RAM",
+  "repaired_post_synthesis": 16,
+  "regression": "transfer/ram_regression.sv"
+}

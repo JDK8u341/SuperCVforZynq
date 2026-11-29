@@ -15,11 +15,14 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("dll",type=Path)
     p.add_argument("output",type=Path)
+    p.add_argument("--include-sieve",action="store_true",help="also measure the current PL candidate stream")
     args=p.parse_args()
     gpu=subprocess.check_output(["nvidia-smi","--query-gpu=name,driver_version,memory.total",
                                  "--format=csv,noheader"],text=True).strip()
     modes={"ordinal":[], "symmetry":["--symmetry"], "ordinal_graph":["--graph"],
            "symmetry_graph":["--symmetry","--graph"]}
+    if args.include_sieve:
+        modes["sieve_graph"]=["--sieve","--graph"]
     order=list(modes)+list(reversed(modes))
     report=dict(start_utc=datetime.now(timezone.utc).isoformat(),device=gpu,platform=platform.platform(),
                 dll_sha256=hashlib.sha256(args.dll.read_bytes()).hexdigest(),order=order,runs={},summary={})

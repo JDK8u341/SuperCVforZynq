@@ -1,0 +1,74 @@
+{
+  "0ea2e608e78e4422f689396592fa487781af38bfd214172a8e277c628b77c862-w8-p1-s0.row": {
+    "rule": "B3/S23",
+    "width": 8,
+    "period": 1,
+    "statorless": false,
+    "size": 579540,
+    "compile_write_s": 0.6819786999840289
+  },
+  "0ea2e608e78e4422f689396592fa487781af38bfd214172a8e277c628b77c862-w5-p2-s0.row": {
+    "rule": "B3/S23",
+    "width": 5,
+    "period": 2,
+    "statorless": false,
+    "size": 14804,
+    "compile_write_s": 0.07711469999048859
+  },
+  "0ea2e608e78e4422f689396592fa487781af38bfd214172a8e277c628b77c862-w5-p1-s0.row": {
+    "rule": "B3/S23",
+    "width": 5,
+    "period": 1,
+    "statorless": false,
+    "size": 8020,
+    "compile_write_s": 0.010566099896095693
+  },
+  "0ea2e608e78e4422f689396592fa487781af38bfd214172a8e277c628b77c862-w8-p2-s1.row": {
+    "rule": "B3/S23",
+    "width": 8,
+    "period": 2,
+    "statorless": true,
+    "size": 468,
+    "compile_write_s": 0.07962690002750605
+  },
+  "22d5a8e4c502f59fd7c554e35f821e4dbb7a446a78359efec413babe5053f6f3-w4-p1-s0.row": {
+    "rule": "B2en3-an6n8/S2345a",
+    "width": 4,
+    "period": 1,
+    "statorless": false,
+    "size": 3796,
+    "compile_write_s": 0.0061169000109657645
+  },
+  "22d5a8e4c502f59fd7c554e35f821e4dbb7a446a78359efec413babe5053f6f3-w8-p1-s0.row": {
+    "rule": "B2en3-an6n8/S2345a",
+    "width": 8,
+    "period": 1,
+    "statorless": false,
+    "size": 2679252,
+    "compile_write_s": 2.2011395998997614
+  },
+  "22d5a8e4c502f59fd7c554e35f821e4dbb7a446a78359efec413babe5053f6f3-w3-p2-s0.row": {
+    "rule": "B2en3-an6n8/S2345a",
+    "width": 3,
+    "period": 2,
+    "statorless": false,
+    "size": 1492,
+    "compile_write_s": 0.006760900025255978
+  },
+  "22d5a8e4c502f59fd7c554e35f821e4dbb7a446a78359efec413babe5053f6f3-w3-p1-s0.row": {
+    "rule": "B2en3-an6n8/S2345a",
+    "width": 3,
+    "period": 1,
+    "statorless": false,
+    "size": 1108,
+    "compile_write_s": 0.005468000075779855
+  },
+  "22d5a8e4c502f59fd7c554e35f821e4dbb7a446a78359efec413babe5053f6f3-w4-p2-s1.row": {
+    "rule": "B2en3-an6n8/S2345a",
+    "width": 4,
+    "period": 2,
+    "statorless": true,
+    "size": 468,
+    "compile_write_s": 0.005887300008907914
+  }
+}

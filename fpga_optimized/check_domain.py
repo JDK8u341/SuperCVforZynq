@@ -2,6 +2,44 @@
 from itertools import combinations
 from math import comb
 from fpga_optimized.generate import orbit
+from fpga_optimized.sieve import PITCH, advance_bounds, domains, subsets
+
+
+def check_sieve():
+    # All 3^9 partially specified neighborhoods, with every binary completion.
+    from itertools import product
+    from life_search import evolve
+    positions = [1 << ((y+5)*PITCH + x+5) for y in range(3) for x in range(3)]
+    center = positions[4]
+    for ternary in product(range(3), repeat=9):
+        on = sum(p for p,v in zip(positions,ternary) if v==1)
+        unknown = sum(p for p,v in zip(positions,ternary) if v==2)
+        low, high = advance_bounds(on,on|unknown)
+        outcomes = set()
+        sub = unknown
+        while True:
+            seed = on | sub
+            count = (seed & ~center).bit_count()
+            outcomes.add(count==3 or (count==2 and bool(seed & center)))
+            if sub==0: break
+            sub=(sub-1)&unknown
+        assert bool(low & center)==all(outcomes) and bool(high & center)==any(outcomes)
+
+    for h in (4,5):
+        holes, prefixes = domains(h,5,sparse=True)
+        tails = subsets(holes)
+        candidates = [a|b for a in prefixes for b in tails if 1<=(a|b).bit_count()<=5]
+        keep = set(candidates)
+        assert len(keep)==len(candidates)
+        # Independent full-plane replay, also for the candidates removed by the sieve.
+        for k in range(1,6):
+            for positions_in_seed in combinations(range(5*h),k):
+                seed = {(i%5,i//5) for i in positions_in_seed}
+                state = seed
+                for _ in range(4): state=evolve(state)
+                if state=={(x+1,y+1) for x,y in seed}:
+                    assert sum(1<<i for i in positions_in_seed) in keep
+    print("All ternary neighborhoods and all 1..5-cell domains passed.")
 
 
 def check(height,weight):
@@ -43,6 +81,7 @@ def check(height,weight):
 
 
 if __name__=="__main__":
+    check_sieve()
     assert check(4,0)==(311296,1048576)
     assert check(5,5)==(20040,53130)
     print("Both raw candidate domains are covered exactly once.")

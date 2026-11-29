@@ -1,0 +1,11 @@
+{
+  "fpga0_clk_ctrl": "0x200500",
+  "io_pll_ctrl": "0x1e000",
+  "linux_reference_hz": 33333333,
+  "linux_io_pll_hz": 999999990,
+  "fclk0_divisor0": 5,
+  "fclk0_divisor1": 2,
+  "fclk0_hz_from_registers": 99999999,
+  "linux_debugfs_cached_fclk0_div1_hz": 50000000,
+  "pynq_fclk0_mhz": 150.0
+}

@@ -1,0 +1,425 @@
+{
+  "int_still4": {
+    "batches": {
+      "1": {
+        "median_us": 35.154000215698034,
+        "round_medians_us": [
+          33.47700112499297,
+          35.492999813868664,
+          35.154000215698034
+        ],
+        "digest": "8a26e682196870e3eb8040cc5a1523e052f4eec8a37b83fa0c07e9575ebb8661"
+      },
+      "8": {
+        "median_us": 38.160000258358195,
+        "round_medians_us": [
+          36.46400000434369,
+          39.02700154867489,
+          38.160000258358195
+        ],
+        "digest": "46cbeddab2ae92f63034d4af865702513429cd5d4976d4516ccfd5e5860c7134"
+      },
+      "32": {
+        "median_us": 50.11400025978219,
+        "round_medians_us": [
+          47.696999899926595,
+          50.397000450175256,
+          50.11400025978219
+        ],
+        "digest": "eeca6eb582221ff672ce92ced8a496e7242277d7a74556b4f90cd8ea07b5baaf"
+      },
+      "128": {
+        "median_us": 93.41100121673662,
+        "round_medians_us": [
+          91.48800018010661,
+          93.971999376663,
+          93.41100121673662
+        ],
+        "digest": "2f2d0946e0f509ec1e55cdeff7994ef221e0c0620e5ae8e444f2afa7259d9e29"
+      }
+    },
+    "solution_count": 333,
+    "median_build_s": 0.0018166629997722339,
+    "files": [
+      "index_filter_r1.json",
+      "index_filter_r2.json",
+      "index_filter_r3.json"
+    ]
+  },
+  "int_p2_4": {
+    "batches": {
+      "1": {
+        "median_us": 35.57100171747152,
+        "round_medians_us": [
+          33.6600005539367,
+          35.57100171747152,
+          35.67299972928595
+        ],
+        "digest": "88823d4caac37b339596d34587da7e1d5b1c4f34fee757bf463351435e66fa6f"
+      },
+      "8": {
+        "median_us": 38.267999116214924,
+        "round_medians_us": [
+          36.30299943324644,
+          38.85200021613855,
+          38.267999116214924
+        ],
+        "digest": "a22a87546b88e875ff3b03e1b9acbd3de154a4b4b79af2b004ac199d665728f7"
+      },
+      "32": {
+        "median_us": 47.994000851758756,
+        "round_medians_us": [
+          46.506000217050314,
+          48.30599937122315,
+          47.994000851758756
+        ],
+        "digest": "f10aa092a3f40f3aa56f080198fdc4d91cfc6c12562a93dba367753a027bb5bb"
+      },
+      "128": {
+        "median_us": 86.84099884703755,
+        "round_medians_us": [
+          85.25399971404113,
+          87.97800001048017,
+          86.84099884703755
+        ],
+        "digest": "183331993ffe294a6c880813fe8800ac647f8b77f5239518e2a8fe6212823c38"
+      }
+    },
+    "solution_count": 38,
+    "median_build_s": 0.0020385520001582336,
+    "files": [
+      "index_filter_r1.json",
+      "index_filter_r2.json",
+      "index_filter_r3.json"
+    ]
+  },
+  "int_no_stator": {
+    "batches": {
+      "1": {
+        "median_us": 35.40299985616002,
+        "round_medians_us": [
+          33.64400072314311,
+          35.615999877336435,
+          35.40299985616002
+        ],
+        "digest": "17d4adb9d7301faec5b64c5569ab7c27fbc492c4840a846940010228cb4c0bd6"
+      },
+      "8": {
+        "median_us": 37.924999560345896,
+        "round_medians_us": [
+          35.87999890442006,
+          38.408999898820184,
+          37.924999560345896
+        ],
+        "digest": "f5151fc962ab77373600ace3c0499380327702b102016e5c15fcdb1841d5323a"
+      },
+      "32": {
+        "median_us": 47.13500129582826,
+        "round_medians_us": [
+          45.19100002653431,
+          47.56800080940593,
+          47.13500129582826
+        ],
+        "digest": "63efa738e43f57d4f5097d0b56722544dc73d55e07af642c35d89afa9d518677"
+      },
+      "128": {
+        "median_us": 82.7389994810801,
+        "round_medians_us": [
+          80.56200022110716,
+          82.9050004540477,
+          82.7389994810801
+        ],
+        "digest": "459a31a817aa16717c26988b983ac03dc5d650df4d56cd8cbb5faa14704f3abd"
+      }
+    },
+    "solution_count": 22,
+    "median_build_s": 0.0020434540001588175,
+    "files": [
+      "index_filter_r1.json",
+      "index_filter_r2.json",
+      "index_filter_r3.json"
+    ]
+  },
+  "life_still4": {
+    "batches": {
+      "1": {
+        "median_us": 35.52599991962779,
+        "round_medians_us": [
+          33.758000427042134,
+          36.018000173498876,
+          35.52599991962779
+        ],
+        "digest": "fc96ef2de219ed71634fc73f6e9fdf63cba410f0eea408007df9b8d4c8b744c1"
+      },
+      "8": {
+        "median_us": 38.32800030068029,
+        "round_medians_us": [
+          36.61499977170024,
+          38.55300019495189,
+          38.32800030068029
+        ],
+        "digest": "10d04a0753dc229132283ad87fadc1170ae296b4f39570ef4ed314dc0cc708fe"
+      },
+      "32": {
+        "median_us": 48.63600042881444,
+        "round_medians_us": [
+          46.63199979404453,
+          48.64499896939378,
+          48.63600042881444
+        ],
+        "digest": "23a520fa5f9b70e67d988a6bd68233b71bb200b57c6ba6821f4b028e2e482d52"
+      },
+      "128": {
+        "median_us": 88.6249999894062,
+        "round_medians_us": [
+          87.10200017958414,
+          89.58599937614053,
+          88.6249999894062
+        ],
+        "digest": "3df2a3de1f8c719590ae3ac3e88521157df0f08fd7145bedf32f8944b99afeb1"
+      }
+    },
+    "solution_count": 82,
+    "median_build_s": 0.0017604620006750338,
+    "files": [
+      "index_filter_r1.json",
+      "index_filter_r2.json",
+      "index_filter_r3.json"
+    ]
+  },
+  "life_empty3": {
+    "batches": {
+      "1": {
+        "median_us": 35.11800059641246,
+        "round_medians_us": [
+          33.43800017319154,
+          35.43599996191915,
+          35.11800059641246
+        ],
+        "digest": "ff84ea8c9a739be6da461634d28bbe5a82b1f41d1038319b0613ba043dba1c36"
+      },
+      "8": {
+        "median_us": 37.67400085052941,
+        "round_medians_us": [
+          35.62799975043163,
+          37.67400085052941,
+          37.68900023715105
+        ],
+        "digest": "d1a331885d731ce865899482778161ad185af0f2feaab15b21f99ca4609e6049"
+      },
+      "32": {
+        "median_us": 45.518001570599154,
+        "round_medians_us": [
+          43.478999941726215,
+          46.02599983627442,
+          45.518001570599154
+        ],
+        "digest": "ad6a17180b641ee6a8df79ecff52da41ae7c8351bd760d4d5866347cf168b370"
+      },
+      "128": {
+        "median_us": 77.18400047451723,
+        "round_medians_us": [
+          75.1530005800305,
+          77.67900024191476,
+          77.18400047451723
+        ],
+        "digest": "d63a21389a8bf42ea337ce7097e559aa198f576fbc096920a81489f586f0a89c"
+      }
+    },
+    "solution_count": 0,
+    "median_build_s": 0.000454948998594773,
+    "files": [
+      "index_filter_r1.json",
+      "index_filter_r2.json",
+      "index_filter_r3.json"
+    ]
+  },
+  "p4_no_stator": {
+    "batches": {
+      "1": {
+        "median_us": 33.51600025780499,
+        "round_medians_us": [
+          33.492000511614606,
+          33.51600025780499,
+          35.31900074449368
+        ],
+        "digest": "5c95afc3628d8df64d7e3926dab890f285f3a36a115b0e8ff7f46d18b311c3c3"
+      },
+      "8": {
+        "median_us": 36.58800051198341,
+        "round_medians_us": [
+          35.88599975046236,
+          36.58800051198341,
+          38.13900002569426
+        ],
+        "digest": "64fa08b1bf6bfcee05e6ea114dd0c8aa495eac1ec885492207f485679da81cc6"
+      },
+      "32": {
+        "median_us": 45.5190001957817,
+        "round_medians_us": [
+          45.17399975156877,
+          45.5190001957817,
+          47.715000619064085
+        ],
+        "digest": "96e3e82283d847e07adb2d6d3a3b5d244292721311035ce513783a8ab33e89fe"
+      },
+      "128": {
+        "median_us": 84.45599996775854,
+        "round_medians_us": [
+          82.59899914264679,
+          85.59000161767472,
+          84.45599996775854
+        ],
+        "digest": "1ce4c7e359bd9a8e9cb9ec4f3fbb2e5c8a4a8a05acd42b5488e64a063a6ba89d"
+      }
+    },
+    "solution_count": 8,
+    "median_build_s": 0.00044384899956639856,
+    "files": [
+      "index_filter_r1.json",
+      "index_filter_r2.json",
+      "index_filter_r3.json"
+    ]
+  },
+  "p3_no_stator": {
+    "batches": {
+      "1": {
+        "median_us": 33.71700040588621,
+        "round_medians_us": [
+          33.43500065966509,
+          33.71700040588621,
+          35.414999729255214
+        ],
+        "digest": "db951f8e9d147007ec463c8c6ebfe34ed0758145bba83fe940c9f27a215634bf"
+      },
+      "8": {
+        "median_us": 36.20999996201135,
+        "round_medians_us": [
+          36.20999996201135,
+          36.07799953897484,
+          37.90499977185391
+        ],
+        "digest": "584fc9fec6ff26c9d9e1930e33c0220e783d400f737a83334ba9af49611db1b5"
+      },
+      "32": {
+        "median_us": 45.16499939200003,
+        "round_medians_us": [
+          45.16499939200003,
+          44.97500049183145,
+          47.031000576680526
+        ],
+        "digest": "b68f0a73727d5041d0d254c8bd2803b386f4442335be91298862e3881aecbe16"
+      },
+      "128": {
+        "median_us": 80.74200013652444,
+        "round_medians_us": [
+          80.74200013652444,
+          80.4960000095889,
+          82.79699977720156
+        ],
+        "digest": "abcc62e16842ecb4072172699dc3408a380bd079db3cba93b7925dec274aeab8"
+      }
+    },
+    "solution_count": 3,
+    "median_build_s": 0.00043874500079255085,
+    "files": [
+      "index_filter_r1.json",
+      "index_filter_r2.json",
+      "index_filter_r3.json"
+    ]
+  },
+  "rectangle": {
+    "batches": {
+      "1": {
+        "median_us": 33.599999369471334,
+        "round_medians_us": [
+          33.38100032124203,
+          33.599999369471334,
+          35.355000363779254
+        ],
+        "digest": "a209a6b121daf7d97385743460d7c79f4eceb5dd124b56a69176c35678203739"
+      },
+      "8": {
+        "median_us": 36.192001061863266,
+        "round_medians_us": [
+          36.192001061863266,
+          35.909999496652745,
+          37.64999928534962
+        ],
+        "digest": "0e222eb7ccc6d12bb7a12e16aa4725d0008c7bcd493bfc4aa79051becc09a601"
+      },
+      "32": {
+        "median_us": 44.978998630540445,
+        "round_medians_us": [
+          44.978998630540445,
+          44.850001359009184,
+          46.94400013249833
+        ],
+        "digest": "b416d58f638836f8ec4725f2ca76cbbd30c67db86462198673341b7a0e92e850"
+      },
+      "128": {
+        "median_us": 80.21400026336778,
+        "round_medians_us": [
+          79.84699914231896,
+          80.21400026336778,
+          81.86400009435602
+        ],
+        "digest": "ab235c1830afc91ca08d9284e4222d610aac722049b90596bfc1bd1b8a938b99"
+      }
+    },
+    "solution_count": 4,
+    "median_build_s": 0.0005278910011838889,
+    "files": [
+      "index_filter_r1.json",
+      "index_filter_r2.json",
+      "index_filter_r3.json"
+    ]
+  },
+  "dense4": {
+    "batches": {
+      "1": {
+        "median_us": 33.317999623250216,
+        "round_medians_us": [
+          33.317999623250216,
+          33.23099917906802,
+          35.49900065991096
+        ],
+        "digest": "074c78c745b043e3ce00fe9e1f2b2f5876ca764f75b85cbd5d533207be5c02ca"
+      },
+      "8": {
+        "median_us": 35.6699983967701,
+        "round_medians_us": [
+          35.64600046956912,
+          35.6699983967701,
+          37.68299939110875
+        ],
+        "digest": "30363996d2cab5d837ac5f07efe120e3baba061775cec6d2fe79315c5ffa9d8d"
+      },
+      "32": {
+        "median_us": 44.37000097823329,
+        "round_medians_us": [
+          44.1960000898689,
+          44.37000097823329,
+          46.24499888450373
+        ],
+        "digest": "5558f24702c8d8f193a479d623668734152d215d1d67375d1af6efa697d09e02"
+      },
+      "128": {
+        "median_us": 77.4689997342648,
+        "round_medians_us": [
+          77.4689997342648,
+          77.42099842289463,
+          79.59799950185698
+        ],
+        "digest": "3fd22ce24312ddc1d2ca876da513741a76551d3102b499282e0e4c00828bedb9"
+      }
+    },
+    "solution_count": 65535,
+    "median_build_s": 0.0030884360003256006,
+    "files": [
+      "index_filter_r1.json",
+      "index_filter_r2.json",
+      "index_filter_r3.json"
+    ]
+  }
+}

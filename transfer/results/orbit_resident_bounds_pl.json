@@ -1,0 +1,6 @@
+{
+  "exact_capacity": 16384,
+  "overflow_count": 32767,
+  "checked_batch": 129,
+  "highest_bit": 9223372036854775808
+}

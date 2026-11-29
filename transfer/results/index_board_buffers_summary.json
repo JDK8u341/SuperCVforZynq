@@ -1,0 +1,425 @@
+{
+  "int_still4": {
+    "batches": {
+      "1": {
+        "median_us": 33.31399966555182,
+        "round_medians_us": [
+          33.31399966555182,
+          36.07200051192194,
+          33.22399970784318
+        ],
+        "digest": "8a26e682196870e3eb8040cc5a1523e052f4eec8a37b83fa0c07e9575ebb8661"
+      },
+      "8": {
+        "median_us": 37.78199970838614,
+        "round_medians_us": [
+          37.724999856436625,
+          41.031000364455394,
+          37.78199970838614
+        ],
+        "digest": "46cbeddab2ae92f63034d4af865702513429cd5d4976d4516ccfd5e5860c7134"
+      },
+      "32": {
+        "median_us": 55.77299998549279,
+        "round_medians_us": [
+          54.79100036609452,
+          58.14799988002051,
+          55.77299998549279
+        ],
+        "digest": "eeca6eb582221ff672ce92ced8a496e7242277d7a74556b4f90cd8ea07b5baaf"
+      },
+      "128": {
+        "median_us": 120.27199954900425,
+        "round_medians_us": [
+          119.31399967579637,
+          123.04099982429761,
+          120.27199954900425
+        ],
+        "digest": "2f2d0946e0f509ec1e55cdeff7994ef221e0c0620e5ae8e444f2afa7259d9e29"
+      }
+    },
+    "solution_count": 333,
+    "median_build_s": 0.0015221940011542756,
+    "files": [
+      "index_board_buffers.json",
+      "index_board_buffers_r2.json",
+      "index_board_buffers_r3.json"
+    ]
+  },
+  "int_p2_4": {
+    "batches": {
+      "1": {
+        "median_us": 34.22600093472283,
+        "round_medians_us": [
+          33.56100023665931,
+          36.83399881992955,
+          34.22600093472283
+        ],
+        "digest": "88823d4caac37b339596d34587da7e1d5b1c4f34fee757bf463351435e66fa6f"
+      },
+      "8": {
+        "median_us": 40.49399831274059,
+        "round_medians_us": [
+          39.90799996245187,
+          43.58100159151945,
+          40.49399831274059
+        ],
+        "digest": "a22a87546b88e875ff3b03e1b9acbd3de154a4b4b79af2b004ac199d665728f7"
+      },
+      "32": {
+        "median_us": 64.12199945771135,
+        "round_medians_us": [
+          62.85499875957612,
+          66.08400144614279,
+          64.12199945771135
+        ],
+        "digest": "f10aa092a3f40f3aa56f080198fdc4d91cfc6c12562a93dba367753a027bb5bb"
+      },
+      "128": {
+        "median_us": 151.51700063142926,
+        "round_medians_us": [
+          150.77200077939779,
+          155.4200007376494,
+          151.51700063142926
+        ],
+        "digest": "183331993ffe294a6c880813fe8800ac647f8b77f5239518e2a8fe6212823c38"
+      }
+    },
+    "solution_count": 38,
+    "median_build_s": 0.0017071450001822086,
+    "files": [
+      "index_board_buffers.json",
+      "index_board_buffers_r2.json",
+      "index_board_buffers_r3.json"
+    ]
+  },
+  "int_no_stator": {
+    "batches": {
+      "1": {
+        "median_us": 33.85799936950207,
+        "round_medians_us": [
+          33.26399928482715,
+          36.48900019470602,
+          33.85799936950207
+        ],
+        "digest": "17d4adb9d7301faec5b64c5569ab7c27fbc492c4840a846940010228cb4c0bd6"
+      },
+      "8": {
+        "median_us": 44.67899998417124,
+        "round_medians_us": [
+          49.06199865217786,
+          44.67899998417124,
+          41.42699981457554
+        ],
+        "digest": "f5151fc962ab77373600ace3c0499380327702b102016e5c15fcdb1841d5323a"
+      },
+      "32": {
+        "median_us": 66.442999013816,
+        "round_medians_us": [
+          66.35899990214966,
+          68.87100062158424,
+          66.442999013816
+        ],
+        "digest": "63efa738e43f57d4f5097d0b56722544dc73d55e07af642c35d89afa9d518677"
+      },
+      "128": {
+        "median_us": 163.6239994695643,
+        "round_medians_us": [
+          163.2509993214626,
+          165.86799938522745,
+          163.6239994695643
+        ],
+        "digest": "459a31a817aa16717c26988b983ac03dc5d650df4d56cd8cbb5faa14704f3abd"
+      }
+    },
+    "solution_count": 22,
+    "median_build_s": 0.0017042439994838787,
+    "files": [
+      "index_board_buffers.json",
+      "index_board_buffers_r2.json",
+      "index_board_buffers_r3.json"
+    ]
+  },
+  "life_still4": {
+    "batches": {
+      "1": {
+        "median_us": 33.767999411793426,
+        "round_medians_us": [
+          33.55700027896091,
+          36.422999983187765,
+          33.767999411793426
+        ],
+        "digest": "fc96ef2de219ed71634fc73f6e9fdf63cba410f0eea408007df9b8d4c8b744c1"
+      },
+      "8": {
+        "median_us": 39.72200101998169,
+        "round_medians_us": [
+          39.72200101998169,
+          42.45899981469847,
+          39.27199941244908
+        ],
+        "digest": "10d04a0753dc229132283ad87fadc1170ae296b4f39570ef4ed314dc0cc708fe"
+      },
+      "32": {
+        "median_us": 59.83200026093982,
+        "round_medians_us": [
+          59.41699964751024,
+          62.478000472765416,
+          59.83200026093982
+        ],
+        "digest": "23a520fa5f9b70e67d988a6bd68233b71bb200b57c6ba6821f4b028e2e482d52"
+      },
+      "128": {
+        "median_us": 137.92600111628417,
+        "round_medians_us": [
+          137.92600111628417,
+          140.64199967833702,
+          137.5009996991139
+        ],
+        "digest": "3df2a3de1f8c719590ae3ac3e88521157df0f08fd7145bedf32f8944b99afeb1"
+      }
+    },
+    "solution_count": 82,
+    "median_build_s": 0.0014876830009598052,
+    "files": [
+      "index_board_buffers.json",
+      "index_board_buffers_r2.json",
+      "index_board_buffers_r3.json"
+    ]
+  },
+  "life_empty3": {
+    "batches": {
+      "1": {
+        "median_us": 33.45000004628673,
+        "round_medians_us": [
+          33.05300015199464,
+          35.772000046563335,
+          33.45000004628673
+        ],
+        "digest": "ff84ea8c9a739be6da461634d28bbe5a82b1f41d1038319b0613ba043dba1c36"
+      },
+      "8": {
+        "median_us": 35.70300032151863,
+        "round_medians_us": [
+          35.37900010996964,
+          38.2289999834029,
+          35.70300032151863
+        ],
+        "digest": "d1a331885d731ce865899482778161ad185af0f2feaab15b21f99ca4609e6049"
+      },
+      "32": {
+        "median_us": 44.2769996880088,
+        "round_medians_us": [
+          43.959000322502106,
+          46.43700049200561,
+          44.2769996880088
+        ],
+        "digest": "ad6a17180b641ee6a8df79ecff52da41ae7c8351bd760d4d5866347cf168b370"
+      },
+      "128": {
+        "median_us": 77.5520002207486,
+        "round_medians_us": [
+          77.29099888820201,
+          80.14500053832307,
+          77.5520002207486
+        ],
+        "digest": "d63a21389a8bf42ea337ce7097e559aa198f576fbc096920a81489f586f0a89c"
+      }
+    },
+    "solution_count": 0,
+    "median_build_s": 0.000443544000518159,
+    "files": [
+      "index_board_buffers.json",
+      "index_board_buffers_r2.json",
+      "index_board_buffers_r3.json"
+    ]
+  },
+  "p4_no_stator": {
+    "batches": {
+      "1": {
+        "median_us": 33.1859992002137,
+        "round_medians_us": [
+          33.09800013084896,
+          35.70300032151863,
+          33.1859992002137
+        ],
+        "digest": "5c95afc3628d8df64d7e3926dab890f285f3a36a115b0e8ff7f46d18b311c3c3"
+      },
+      "8": {
+        "median_us": 35.73900175979361,
+        "round_medians_us": [
+          35.320999813848175,
+          38.03999970841687,
+          35.73900175979361
+        ],
+        "digest": "64fa08b1bf6bfcee05e6ea114dd0c8aa495eac1ec885492207f485679da81cc6"
+      },
+      "32": {
+        "median_us": 43.33700053393841,
+        "round_medians_us": [
+          43.33700053393841,
+          46.02799890562892,
+          43.30999945523217
+        ],
+        "digest": "96e3e82283d847e07adb2d6d3a3b5d244292721311035ce513783a8ab33e89fe"
+      },
+      "128": {
+        "median_us": 74.31599988194648,
+        "round_medians_us": [
+          73.93399937427603,
+          77.02699986111838,
+          74.31599988194648
+        ],
+        "digest": "1ce4c7e359bd9a8e9cb9ec4f3fbb2e5c8a4a8a05acd42b5488e64a063a6ba89d"
+      }
+    },
+    "solution_count": 8,
+    "median_build_s": 0.00044106899986218195,
+    "files": [
+      "index_board_buffers.json",
+      "index_board_buffers_r2.json",
+      "index_board_buffers_r3.json"
+    ]
+  },
+  "p3_no_stator": {
+    "batches": {
+      "1": {
+        "median_us": 33.334999898215756,
+        "round_medians_us": [
+          33.334999898215756,
+          36.04399898904376,
+          33.29999890411273
+        ],
+        "digest": "db951f8e9d147007ec463c8c6ebfe34ed0758145bba83fe940c9f27a215634bf"
+      },
+      "8": {
+        "median_us": 35.615999877336435,
+        "round_medians_us": [
+          35.615999877336435,
+          38.18100049102213,
+          35.564999052439816
+        ],
+        "digest": "584fc9fec6ff26c9d9e1930e33c0220e783d400f737a83334ba9af49611db1b5"
+      },
+      "32": {
+        "median_us": 43.63699918030761,
+        "round_medians_us": [
+          43.50200106273405,
+          46.45199987862725,
+          43.63699918030761
+        ],
+        "digest": "b68f0a73727d5041d0d254c8bd2803b386f4442335be91298862e3881aecbe16"
+      },
+      "128": {
+        "median_us": 76.22600060130935,
+        "round_medians_us": [
+          75.9979993745219,
+          78.6239997978555,
+          76.22600060130935
+        ],
+        "digest": "abcc62e16842ecb4072172699dc3408a380bd079db3cba93b7925dec274aeab8"
+      }
+    },
+    "solution_count": 3,
+    "median_build_s": 0.0004397939992486499,
+    "files": [
+      "index_board_buffers.json",
+      "index_board_buffers_r2.json",
+      "index_board_buffers_r3.json"
+    ]
+  },
+  "rectangle": {
+    "batches": {
+      "1": {
+        "median_us": 35.40499892551452,
+        "round_medians_us": [
+          33.08099985588342,
+          36.33300002547912,
+          35.40499892551452
+        ],
+        "digest": "a209a6b121daf7d97385743460d7c79f4eceb5dd124b56a69176c35678203739"
+      },
+      "8": {
+        "median_us": 38.25599924311973,
+        "round_medians_us": [
+          36.440000258153304,
+          38.98499926435761,
+          38.25599924311973
+        ],
+        "digest": "0e222eb7ccc6d12bb7a12e16aa4725d0008c7bcd493bfc4aa79051becc09a601"
+      },
+      "32": {
+        "median_us": 49.10700045002159,
+        "round_medians_us": [
+          47.29699867311865,
+          50.21399920224212,
+          49.10700045002159
+        ],
+        "digest": "b416d58f638836f8ec4725f2ca76cbbd30c67db86462198673341b7a0e92e850"
+      },
+      "128": {
+        "median_us": 89.02700028556865,
+        "round_medians_us": [
+          86.55800047563389,
+          89.7150002856506,
+          89.02700028556865
+        ],
+        "digest": "ab235c1830afc91ca08d9284e4222d610aac722049b90596bfc1bd1b8a938b99"
+      }
+    },
+    "solution_count": 4,
+    "median_build_s": 0.000523579999935464,
+    "files": [
+      "index_board_buffers.json",
+      "index_board_buffers_r2.json",
+      "index_board_buffers_r3.json"
+    ]
+  },
+  "dense4": {
+    "batches": {
+      "1": {
+        "median_us": 35.03900006762706,
+        "round_medians_us": [
+          32.960999305942096,
+          35.97900104068685,
+          35.03900006762706
+        ],
+        "digest": "074c78c745b043e3ce00fe9e1f2b2f5876ca764f75b85cbd5d533207be5c02ca"
+      },
+      "8": {
+        "median_us": 36.7519987776177,
+        "round_medians_us": [
+          34.97600118862465,
+          37.45199865079485,
+          36.7519987776177
+        ],
+        "digest": "30363996d2cab5d837ac5f07efe120e3baba061775cec6d2fe79315c5ffa9d8d"
+      },
+      "32": {
+        "median_us": 43.70399983599782,
+        "round_medians_us": [
+          41.59399941272568,
+          44.58799958229065,
+          43.70399983599782
+        ],
+        "digest": "5558f24702c8d8f193a479d623668734152d215d1d67375d1af6efa697d09e02"
+      },
+      "128": {
+        "median_us": 70.5740003468236,
+        "round_medians_us": [
+          68.49799865449313,
+          71.49299926823005,
+          70.5740003468236
+        ],
+        "digest": "3fd22ce24312ddc1d2ca876da513741a76551d3102b499282e0e4c00828bedb9"
+      }
+    },
+    "solution_count": 65535,
+    "median_build_s": 0.0025600060016586212,
+    "files": [
+      "index_board_buffers.json",
+      "index_board_buffers_r2.json",
+      "index_board_buffers_r3.json"
+    ]
+  }
+}

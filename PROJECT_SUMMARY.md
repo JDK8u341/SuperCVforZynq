@@ -1,8 +1,34 @@
-# SuperCVforZynq 阶段总结 · v0.1.0
+# SuperCVforZynq 阶段总结 · v0.2.0
+
+2026 年 11 月 29 日。本版把可编程规则的有界搜索、板上索引以及 Ryzen 和 CUDA 后端纳入公开发布。板上索引在 Zynq-7020 上以 156.25 MHz 运行，支持外总和与 Hensel 各向同性非总和规则，包括 `B2en3-an6n8/S2345a`。原有 Conway 专用引擎继续用于四代对角平移和长程前驱。[搜索器选型](SEARCH_GUIDE.md)
+
+## 交付与验证
+
+| 任务 | 已验证结果 |
+|---|---|
+| 矩形内精确搜索 | 边长 1–8，P1–P6，每轴位移 −1、0 或 1，原地无定子 P2–P6。各代和一格外圈参加校验，使用无限死背景的非 B0 规则 |
+| 在 PL 上建表并改变初态约束 | 六代流水线或二分投影直接把解写入 BRAM，八路并行返回计数和最小位图，索引上限 16,384 项。单次 MMIO 和 HP0 批量 DMA 均已实测 |
+| 正确性与时序 | 实板检查 14 个域、270 个模板、两组各 128 次顺序查询，以及索引满容量与溢出。156.25 MHz 布线后建立、保持裕量分别为 +0.005 和 +0.050 ns |
+| 开箱示例 | 非标规则无定子 P2 和正交 c/6 分别返回 28、20 个初态，最小位图分别为 33816576 和 1441792。PYNQ、Ryzen、CUDA 三端结果一致 |
+
+同一搜索域逐次提交 128 个不同模板，每次取得完整计数和最小初态后再提交下一份。含一次建表，排除会话启动，已知正交 c/6 验证域用时为 PL **2.695 ms**、CUDA **3.690 ms**、Ryzen **5.182 ms**。20 自由格非标无定子 P2 用时为 PL **3.047 ms**、CUDA **3.950 ms**、Ryzen **1.236 ms**。密集可压缩域、已有整批输入和单次首解有各自适合的方法。目前覆盖的实测不足以证明对所有搜索器普遍领先。[板上实测与限制](transfer/ORBIT_RESIDENT.md) · [桌面原始记录](transfer/results/resident_summary.json)
+
+## 获取和运行
+
+从 GitHub Release 下载带 `runtime` 的完整归档，解包后进入项目根目录。在 PYNQ 的项目环境中运行以下示例。Windows x64 在同一条命令末尾加 `--library desktop/bin/cubes_cpu.dll` 或 `--library desktop/bin/cubes_cuda.dll` 即可对比；CUDA 需要兼容的 NVIDIA 驱动。只下载源码时，可依照构建说明自行编译。[v0.2.0 发布](https://github.com/JDK8u341/SuperCVforZynq/releases/tag/v0.2.0) · [构建、接口与复现](transfer/ORBIT_RESIDENT.md)
+
+```sh
+python3 -m transfer.orbit_cubes examples/int_statorless_split.json --builder capture
+python3 -m transfer.orbit_cubes examples/c6_pipe.json --builder capture
+```
+
+---
+
+## 历史快照 · v0.1.0
 
 **2026 年 11 月 29 日。** 这是 Conway 生命游戏 **B3/S23** 结构搜索的首个阶段性稳定快照。项目从 JSON 特征出发，搜索飞船、前驱、静物、振荡器、无定子振荡器，以及满足多时刻约束的初态。已在 Zynq-7020 PYNQ、Ryzen 7 8745H 和 RTX 4060 Laptop 上运行并交叉核对。版本包含搜索源码、RTL、构建脚本、Notebook、查询示例和实测记录。
 
-## 已完成的能力
+### v0.1.0 已完成的能力
 
 | 模块 | 当前能力和验证 |
 |---|---|
@@ -12,7 +38,7 @@
 | 通用搜索 | 对固定格和自由格施加多代活死、人口、精确模板及整体平移约束。使用因果区域分解、位板枚举、组合计数和 MiniSat。34 代 Gosper 枪示例返回唯一修复 |
 | 桌面工具 | Ryzen 和 CUDA 使用统一命令行，读取相同的查询 JSON。支持完整解或计数、可复用的常驻会话，以及独立局部观测的批量精确计数。已核对两端的完整见证和长前驱计数校验和 |
 
-## 性能实测
+### v0.1.0 性能实测
 
 专用搜索的比较使用常驻会话，包含提交和结果回传。双方采用相同的几何剪枝。表内前两项返回命中数和编号和，第三项另核对了 **1,599,112** 个命中及编号和 **26,155,588,885,306**。
 
@@ -24,13 +50,13 @@
 
 同样加反射剪枝后，Windows 原生 lifealg 的前两项分别用 0.557 ms 和 0.0684 ms。小型多时刻飞船返回全部四个初态时，lifealg 的 C++ 适配器为 0.180 ms，本项目 Ryzen 和 CUDA 通用接口分别为 0.335 和 0.321 ms，后两者计入独立回放。8×8 无定子盲搜由 Ryzen 单核领先，实测 2.50 ms，CUDA 为 21.92 ms，板上 ARM 为 79.28 ms。完整配置、实测范围和 59 份逐轮记录见[复测报告](bench/accelerators/retest/RESULTS.md)。
 
-## 使用与复现
+### v0.1.0 使用与复现
 
 - **桌面**：从 [桌面工具说明](desktop/README.md) 构建所需后端，以 `python -m desktop.search` 或 `.\desktop\search.ps1` 运行自定义查询。Ryzen 适合小查询和无定子 P2 盲搜，CUDA 适合紧凑的较大批次、高周期模板修复和静物计数。
 - **实板**：先按 [FPGA 构建说明](fpga/README.md)、[四代设计](fpga_optimized/README.md) 或 [长前驱设计](long_symmetric/README.md) 生成与板卡匹配的同名 BIT/HWH。运行 `sh build_arm.sh` 构建 ARM 组件，从 [LifeSearch.ipynb](LifeSearch.ipynb) 开始搜索。
 - **独立核验**：原生精确搜索用稀疏演化核对有界解集，通用搜索用同规则独立回放，长前驱用 CPU 模型和 FPGA 捕获核对。基准包含 Golly QuickLife、HashLife、lifelib、lifealg 和 Logic Life Search。具体场景见[选型指南](SEARCH_GUIDE.md)。
 
-## 当前范围
+### v0.1.0 发布时的范围
 
 - 搜索规则固定为 **B3/S23**。非标准外总和规则与 B0 背景均待实现。
 - 16×16 种子后端会淘汰触及外圈的轨迹。矩形精确搜索要求各相位都容得下。通用多时刻搜索按因果范围或 SAT 表达建模。
@@ -38,6 +64,6 @@
 - FPGA 首次加载四代位流实测约 4.75 秒。常驻数字不含冷启动、批量完整见证导出或网络。单次任务请按实际输出量和启动开销选择后端。
 - 公开仓库提供可重建源码和实测报告。BIT/HWH 由 Vivado 生成，桌面和 ARM 的可执行文件按平台编译。第三方工具单独安装或获取，按各自上游许可使用。
 
-## 下一阶段
+### v0.1.0 发布时的计划
 
 将可配置 B/S 规则贯通精确搜索、通用约束编码和独立回放。其次，针对小型通用查询复用搜索计划，缩短完整见证路径，并在相同输出与验证口径下复测 lifealg。无定子加速以 8×8 盲搜的 Ryzen 基线为比较对象，长前驱继续以实际演化候选数和 PL 周期评估。

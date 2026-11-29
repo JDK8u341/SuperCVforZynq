@@ -1,0 +1,444 @@
+{
+  "int_still8": {
+    "query": {
+      "rule": "B2en3-an6n8/S2345a",
+      "period": 1,
+      "displacement": [
+        0,
+        0
+      ],
+      "statorless": false,
+      "initial": [
+        "........",
+        ".????...",
+        ".????...",
+        ".????...",
+        ".????...",
+        "........",
+        "......##",
+        "......##"
+      ]
+    },
+    "sha256": "afc3a6862959385147bab40e0c6e29c8021f5de5cacba6205e1693afa90c48ca",
+    "answer": {
+      "count": 268,
+      "minimum": 13889101250810609664,
+      "candidates": 65536,
+      "exhaustive": true
+    }
+  },
+  "int_p2_statorless8": {
+    "query": {
+      "rule": "B2en3-an6n8/S2345a",
+      "period": 2,
+      "displacement": [
+        0,
+        0
+      ],
+      "statorless": true,
+      "initial": [
+        "........",
+        "........",
+        ".?????..",
+        ".?????..",
+        ".?????..",
+        "........",
+        "........",
+        "........"
+      ]
+    },
+    "sha256": "5b14ee7129c0db5407e08db8abbe665651c1329c8f635bd906e42b80fd0bd328",
+    "answer": {
+      "count": 28,
+      "minimum": 33816576,
+      "candidates": 32768,
+      "exhaustive": true
+    }
+  },
+  "life_p4_glider8": {
+    "query": {
+      "rule": "B3/S23",
+      "period": 4,
+      "displacement": [
+        1,
+        1
+      ],
+      "statorless": false,
+      "initial": [
+        "........",
+        ".????...",
+        ".????...",
+        ".????...",
+        ".????...",
+        "........",
+        "........",
+        "........"
+      ]
+    },
+    "sha256": "720f1276b8696c6b887eeee5ae925b3be3ddf0a5fb98e7d6c0b120153be41601",
+    "answer": {
+      "count": 16,
+      "minimum": 67897856,
+      "candidates": 65536,
+      "exhaustive": true
+    }
+  },
+  "life_p4_glider_west": {
+    "query": {
+      "rule": "B3/S23",
+      "period": 4,
+      "displacement": [
+        -1,
+        1
+      ],
+      "statorless": false,
+      "initial": [
+        "........",
+        "..????..",
+        "..????..",
+        "..????..",
+        "..????..",
+        "........",
+        "........"
+      ]
+    },
+    "sha256": "bc3719be4b729fae3fb8181ddb629d988e86123a0f511edabc6cd2bf4c87017f",
+    "answer": {
+      "count": 16,
+      "minimum": 135009280,
+      "candidates": 65536,
+      "exhaustive": true
+    }
+  },
+  "int_orthogonal_c6": {
+    "query": {
+      "rule": "B2en3-an6n8/S2345a",
+      "period": 6,
+      "displacement": [
+        0,
+        -1
+      ],
+      "statorless": false,
+      "initial": [
+        "........",
+        ".?????..",
+        ".?????..",
+        ".?????..",
+        "........",
+        "........",
+        "........",
+        "........"
+      ]
+    },
+    "sha256": "48e133b378dcea0996793754d7202c03c7a38b321836783dc677ee2a82e3daf7",
+    "answer": {
+      "count": 0,
+      "minimum": null,
+      "candidates": 32768,
+      "exhaustive": true
+    }
+  },
+  "life_orthogonal_c6": {
+    "query": {
+      "rule": "B3/S23",
+      "period": 6,
+      "displacement": [
+        0,
+        1
+      ],
+      "statorless": false,
+      "initial": [
+        "........",
+        "........",
+        ".?????..",
+        ".?????..",
+        ".?????..",
+        "........",
+        "........",
+        "........"
+      ]
+    },
+    "sha256": "3bbd28c55c488a34a90538b0a1c55819de5413f8fa7dbd160f30aaf53d29e2c4",
+    "answer": {
+      "count": 0,
+      "minimum": null,
+      "candidates": 32768,
+      "exhaustive": true
+    }
+  },
+  "known_orthogonal_c6": {
+    "query": {
+      "rule": "B2cin3aijy6c/S02-in3i",
+      "period": 6,
+      "displacement": [
+        1,
+        0
+      ],
+      "statorless": false,
+      "initial": [
+        "........",
+        "........",
+        ".?????..",
+        ".?????..",
+        ".?????..",
+        "........",
+        "........",
+        "........"
+      ]
+    },
+    "sha256": "a62d19be26f6154303cb8b52c6e55367001274ee82ccdded44ceccd44f1f24c9",
+    "answer": {
+      "count": 20,
+      "minimum": 1441792,
+      "candidates": 32768,
+      "exhaustive": true
+    }
+  },
+  "p3_statorless8": {
+    "query": {
+      "rule": "B2e3e4c/S0",
+      "period": 3,
+      "displacement": [
+        0,
+        0
+      ],
+      "statorless": true,
+      "initial": [
+        "........",
+        "........",
+        "..????..",
+        "..????..",
+        "..????..",
+        "........",
+        "........",
+        "........"
+      ]
+    },
+    "sha256": "8430f3d6154bb37b2eaabe4f69495acac09e7fc8275fbd2b8c46aa9a9867d4d4",
+    "answer": {
+      "count": 6,
+      "minimum": 34695806976,
+      "candidates": 4096,
+      "exhaustive": true
+    }
+  },
+  "p4_statorless8": {
+    "query": {
+      "rule": "B345/S25",
+      "period": 4,
+      "displacement": [
+        0,
+        0
+      ],
+      "statorless": true,
+      "initial": [
+        "........",
+        "........",
+        ".????...",
+        ".????...",
+        ".????...",
+        "........",
+        "........",
+        "........"
+      ]
+    },
+    "sha256": "11e9e75219e608f62feb65b45a4419ff41fbc4d2ab29b8ca2b451d7f4f065ba2",
+    "answer": {
+      "count": 16,
+      "minimum": 8791523328,
+      "candidates": 4096,
+      "exhaustive": true
+    }
+  },
+  "fully_pinned_glider": {
+    "query": {
+      "rule": "B3/S23",
+      "period": 4,
+      "displacement": [
+        1,
+        1
+      ],
+      "statorless": false,
+      "initial": [
+        "........",
+        "..#.....",
+        "...#....",
+        ".###....",
+        "........",
+        "........",
+        "........",
+        "........"
+      ]
+    },
+    "sha256": "6022aff4c1b16822d8b203ce362cf22485a5155967b5b640f9c8b0e321dfe067",
+    "answer": {
+      "count": 1,
+      "minimum": 235406336,
+      "candidates": 1,
+      "exhaustive": true
+    }
+  },
+  "opposite_shift": {
+    "query": {
+      "rule": "B3/S23",
+      "period": 4,
+      "displacement": [
+        -1,
+        -1
+      ],
+      "statorless": false,
+      "initial": [
+        "........",
+        "..#.....",
+        "...#....",
+        ".###....",
+        "........",
+        "........",
+        "........",
+        "........"
+      ]
+    },
+    "sha256": "bd8a6719b7b842a6b4fdbba883fcf956f9de8c35a3208500ca62ad008b8ec756",
+    "answer": {
+      "count": 0,
+      "minimum": null,
+      "candidates": 1,
+      "exhaustive": true
+    }
+  },
+  "lwss_half_period": {
+    "query": {
+      "rule": "B3/S23",
+      "period": 2,
+      "displacement": [
+        1,
+        0
+      ],
+      "statorless": false,
+      "initial": [
+        "........",
+        "........",
+        ".#..#...",
+        ".....#..",
+        ".#...#..",
+        "..####..",
+        "........",
+        "........"
+      ]
+    },
+    "sha256": "2a487092f3fb2743e3936107255ea1c904eb6f54fb53f16f5aa0cd51ee9d729a",
+    "answer": {
+      "count": 0,
+      "minimum": null,
+      "candidates": 1,
+      "exhaustive": true
+    }
+  },
+  "forbidden_halo": {
+    "query": {
+      "rule": "B1/S",
+      "period": 1,
+      "displacement": [
+        0,
+        0
+      ],
+      "statorless": false,
+      "initial": [
+        "........",
+        "........",
+        "........",
+        "........",
+        "........",
+        "........",
+        "........",
+        ".......#"
+      ]
+    },
+    "sha256": "5bd3bd35c5cdf7120d9b9769d374d45c96b7837be74945e22c58f4a747b3935f",
+    "answer": {
+      "count": 0,
+      "minimum": null,
+      "candidates": 1,
+      "exhaustive": true
+    }
+  },
+  "p5_sparse": {
+    "query": {
+      "rule": "B/S012345678",
+      "period": 5,
+      "displacement": [
+        0,
+        0
+      ],
+      "statorless": false,
+      "initial": [
+        "?......",
+        ".......",
+        "......?"
+      ]
+    },
+    "sha256": "3b2c92243b26f7087dadb5d274c14237f0c63ab6380e5dcfa9a2fff0bdd03fff",
+    "answer": {
+      "count": 0,
+      "minimum": null,
+      "candidates": 4,
+      "exhaustive": true
+    }
+  },
+  "full_u64_min": {
+    "query": {
+      "rule": "B/S012345678",
+      "period": 1,
+      "displacement": [
+        0,
+        0
+      ],
+      "statorless": false,
+      "initial": [
+        "########",
+        "########",
+        "########",
+        "########",
+        "########",
+        "########",
+        "########",
+        "########"
+      ]
+    },
+    "sha256": "dc29d18f115b391e4c42545de63d4f7f884284351c12f097bc94f4a73cf434b4",
+    "answer": {
+      "count": 1,
+      "minimum": 18446744073709551615,
+      "candidates": 1,
+      "exhaustive": true
+    }
+  },
+  "scatter_dense": {
+    "query": {
+      "rule": "B/S012345678",
+      "period": 1,
+      "displacement": [
+        0,
+        0
+      ],
+      "statorless": false,
+      "initial": [
+        "?.....??",
+        "...???..",
+        ".??.....",
+        "...???..",
+        ".??.....",
+        "?.....??",
+        "........",
+        ".......#"
+      ]
+    },
+    "sha256": "691eaaa155fc1d9eb9975e2d96d50acf406e2f3fe01e68e37e5e22c645c5f6f1",
+    "answer": {
+      "count": 65536,
+      "minimum": 9223372036854775808,
+      "candidates": 65536,
+      "exhaustive": true
+    }
+  }
+}

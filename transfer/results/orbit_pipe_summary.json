@@ -1,0 +1,1456 @@
+{
+  "pipe": {
+    "int_still8": {
+      "count": 268,
+      "minimum": 13889101250810609664,
+      "backends": {
+        "board": {
+          "median_us": 511.4089999551652,
+          "process_medians_us": [
+            511.3909992360277,
+            512.6240012032213,
+            511.4089999551652
+          ],
+          "source_files": [
+            "orbit_pipe_board_r1.json",
+            "orbit_pipe_board_r2.json",
+            "orbit_pipe_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 37.7000542357564,
+          "process_medians_us": [
+            37.7000542357564,
+            38.70006185024977,
+            36.30004357546568
+          ],
+          "source_files": [
+            "orbit_pipe_cuda_r1.json",
+            "orbit_pipe_cuda_r2.json",
+            "orbit_pipe_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 1695.9999920800328,
+          "process_medians_us": [
+            1689.8999456316233,
+            1695.9999920800328,
+            1697.1000004559755
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen1_r1.json",
+            "orbit_pipe_ryzen1_r2.json",
+            "orbit_pipe_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 595.9999980404973,
+          "process_medians_us": [
+            564.3999902531505,
+            611.9000026956201,
+            595.9999980404973
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen8_r1.json",
+            "orbit_pipe_ryzen8_r2.json",
+            "orbit_pipe_ryzen8_r3.json"
+          ]
+        }
+      }
+    },
+    "int_p2_statorless8": {
+      "count": 28,
+      "minimum": 33816576,
+      "backends": {
+        "board": {
+          "median_us": 281.27199948357884,
+          "process_medians_us": [
+            281.27199948357884,
+            282.9909990396118,
+            280.86099882784765
+          ],
+          "source_files": [
+            "orbit_pipe_board_r1.json",
+            "orbit_pipe_board_r2.json",
+            "orbit_pipe_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 34.30002834647894,
+          "process_medians_us": [
+            34.29991193115711,
+            34.30002834647894,
+            35.30003596097231
+          ],
+          "source_files": [
+            "orbit_pipe_cuda_r1.json",
+            "orbit_pipe_cuda_r2.json",
+            "orbit_pipe_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 1611.4999307319522,
+          "process_medians_us": [
+            1622.399897314608,
+            1605.1999991759658,
+            1611.4999307319522
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen1_r1.json",
+            "orbit_pipe_ryzen1_r2.json",
+            "orbit_pipe_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 602.8999341651797,
+          "process_medians_us": [
+            647.6000417023897,
+            600.9000353515148,
+            602.8999341651797
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen8_r1.json",
+            "orbit_pipe_ryzen8_r2.json",
+            "orbit_pipe_ryzen8_r3.json"
+          ]
+        }
+      }
+    },
+    "life_p4_glider8": {
+      "count": 16,
+      "minimum": 67897856,
+      "backends": {
+        "board": {
+          "median_us": 511.12000073771924,
+          "process_medians_us": [
+            511.12000073771924,
+            511.57400048396084,
+            510.52699927822687
+          ],
+          "source_files": [
+            "orbit_pipe_board_r1.json",
+            "orbit_pipe_board_r2.json",
+            "orbit_pipe_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 64.19990677386522,
+          "process_medians_us": [
+            63.8000201433897,
+            64.19990677386522,
+            64.50002547353506
+          ],
+          "source_files": [
+            "orbit_pipe_cuda_r1.json",
+            "orbit_pipe_cuda_r2.json",
+            "orbit_pipe_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 5915.899993851781,
+          "process_medians_us": [
+            5926.700076088309,
+            5912.699969485402,
+            5915.899993851781
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen1_r1.json",
+            "orbit_pipe_ryzen1_r2.json",
+            "orbit_pipe_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 1685.100025497377,
+          "process_medians_us": [
+            1685.100025497377,
+            1734.9999397993088,
+            1661.699963733554
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen8_r1.json",
+            "orbit_pipe_ryzen8_r2.json",
+            "orbit_pipe_ryzen8_r3.json"
+          ]
+        }
+      }
+    },
+    "life_p4_glider_west": {
+      "count": 16,
+      "minimum": 135009280,
+      "backends": {
+        "board": {
+          "median_us": 511.207999807084,
+          "process_medians_us": [
+            510.5090003780788,
+            511.7900000186637,
+            511.207999807084
+          ],
+          "source_files": [
+            "orbit_pipe_board_r1.json",
+            "orbit_pipe_board_r2.json",
+            "orbit_pipe_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 70.19995246082544,
+          "process_medians_us": [
+            60.79999729990959,
+            70.19995246082544,
+            71.60007953643799
+          ],
+          "source_files": [
+            "orbit_pipe_cuda_r1.json",
+            "orbit_pipe_cuda_r2.json",
+            "orbit_pipe_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 5426.399991847575,
+          "process_medians_us": [
+            5414.800019934773,
+            5433.800048194826,
+            5426.399991847575
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen1_r1.json",
+            "orbit_pipe_ryzen1_r2.json",
+            "orbit_pipe_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 1113.1999781355262,
+          "process_medians_us": [
+            1114.9999918416142,
+            1094.199949875474,
+            1113.1999781355262
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen8_r1.json",
+            "orbit_pipe_ryzen8_r2.json",
+            "orbit_pipe_ryzen8_r3.json"
+          ]
+        }
+      }
+    },
+    "int_orthogonal_c6": {
+      "count": 0,
+      "minimum": null,
+      "backends": {
+        "board": {
+          "median_us": 281.17299916630145,
+          "process_medians_us": [
+            280.41699988534674,
+            281.7189997585956,
+            281.17299916630145
+          ],
+          "source_files": [
+            "orbit_pipe_board_r1.json",
+            "orbit_pipe_board_r2.json",
+            "orbit_pipe_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 54.0000619366765,
+          "process_medians_us": [
+            55.200071074068546,
+            54.0000619366765,
+            53.600058890879154
+          ],
+          "source_files": [
+            "orbit_pipe_cuda_r1.json",
+            "orbit_pipe_cuda_r2.json",
+            "orbit_pipe_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 4049.9999886378646,
+          "process_medians_us": [
+            4018.199979327619,
+            4049.9999886378646,
+            4066.2999963387847
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen1_r1.json",
+            "orbit_pipe_ryzen1_r2.json",
+            "orbit_pipe_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 1047.6999450474977,
+          "process_medians_us": [
+            1047.6999450474977,
+            957.1000700816512,
+            1135.4999151080847
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen8_r1.json",
+            "orbit_pipe_ryzen8_r2.json",
+            "orbit_pipe_ryzen8_r3.json"
+          ]
+        }
+      }
+    },
+    "life_orthogonal_c6": {
+      "count": 0,
+      "minimum": null,
+      "backends": {
+        "board": {
+          "median_us": 280.5459989758674,
+          "process_medians_us": [
+            280.0269994622795,
+            281.61699992779177,
+            280.5459989758674
+          ],
+          "source_files": [
+            "orbit_pipe_board_r1.json",
+            "orbit_pipe_board_r2.json",
+            "orbit_pipe_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 53.999945521354675,
+          "process_medians_us": [
+            53.999945521354675,
+            53.30005660653114,
+            54.09994628280401
+          ],
+          "source_files": [
+            "orbit_pipe_cuda_r1.json",
+            "orbit_pipe_cuda_r2.json",
+            "orbit_pipe_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 4196.299938485026,
+          "process_medians_us": [
+            4203.199991025031,
+            4185.899975709617,
+            4196.299938485026
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen1_r1.json",
+            "orbit_pipe_ryzen1_r2.json",
+            "orbit_pipe_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 1305.1999267190695,
+          "process_medians_us": [
+            1305.1999267190695,
+            986.7000626400113,
+            1360.9000016003847
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen8_r1.json",
+            "orbit_pipe_ryzen8_r2.json",
+            "orbit_pipe_ryzen8_r3.json"
+          ]
+        }
+      }
+    },
+    "known_orthogonal_c6": {
+      "count": 20,
+      "minimum": 1441792,
+      "backends": {
+        "board": {
+          "median_us": 281.61699992779177,
+          "process_medians_us": [
+            280.8699991874164,
+            281.97100073157344,
+            281.61699992779177
+          ],
+          "source_files": [
+            "orbit_pipe_board_r1.json",
+            "orbit_pipe_board_r2.json",
+            "orbit_pipe_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 52.999937906861305,
+          "process_medians_us": [
+            52.999937906861305,
+            54.49994932860136,
+            52.70005203783512
+          ],
+          "source_files": [
+            "orbit_pipe_cuda_r1.json",
+            "orbit_pipe_cuda_r2.json",
+            "orbit_pipe_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 4129.30001039058,
+          "process_medians_us": [
+            4125.899984501302,
+            4129.30001039058,
+            4175.800015218556
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen1_r1.json",
+            "orbit_pipe_ryzen1_r2.json",
+            "orbit_pipe_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 996.9000238925219,
+          "process_medians_us": [
+            943.399965763092,
+            996.9000238925219,
+            1056.40001129359
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen8_r1.json",
+            "orbit_pipe_ryzen8_r2.json",
+            "orbit_pipe_ryzen8_r3.json"
+          ]
+        }
+      }
+    },
+    "p3_statorless8": {
+      "count": 6,
+      "minimum": 34695806976,
+      "backends": {
+        "board": {
+          "median_us": 79.89599907887168,
+          "process_medians_us": [
+            79.05900019977707,
+            79.89599907887168,
+            80.1819987827912
+          ],
+          "source_files": [
+            "orbit_pipe_board_r1.json",
+            "orbit_pipe_board_r2.json",
+            "orbit_pipe_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 26.899971999228,
+          "process_medians_us": [
+            26.899971999228,
+            28.499984182417393,
+            26.499968953430653
+          ],
+          "source_files": [
+            "orbit_pipe_cuda_r1.json",
+            "orbit_pipe_cuda_r2.json",
+            "orbit_pipe_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 211.4999806508422,
+          "process_medians_us": [
+            220.10004613548517,
+            210.900092497468,
+            211.4999806508422
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen1_r1.json",
+            "orbit_pipe_ryzen1_r2.json",
+            "orbit_pipe_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 228.99999748915434,
+          "process_medians_us": [
+            239.7999633103609,
+            228.99999748915434,
+            222.19994571059942
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen8_r1.json",
+            "orbit_pipe_ryzen8_r2.json",
+            "orbit_pipe_ryzen8_r3.json"
+          ]
+        }
+      }
+    },
+    "p4_statorless8": {
+      "count": 16,
+      "minimum": 8791523328,
+      "backends": {
+        "board": {
+          "median_us": 80.22900146897882,
+          "process_medians_us": [
+            79.35299981909338,
+            81.07499888865277,
+            80.22900146897882
+          ],
+          "source_files": [
+            "orbit_pipe_board_r1.json",
+            "orbit_pipe_board_r2.json",
+            "orbit_pipe_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 28.59998494386673,
+          "process_medians_us": [
+            28.59998494386673,
+            28.20009831339121,
+            43.20009611546993
+          ],
+          "source_files": [
+            "orbit_pipe_cuda_r1.json",
+            "orbit_pipe_cuda_r2.json",
+            "orbit_pipe_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 363.2999723777175,
+          "process_medians_us": [
+            375.2999473363161,
+            360.40006671100855,
+            363.2999723777175
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen1_r1.json",
+            "orbit_pipe_ryzen1_r2.json",
+            "orbit_pipe_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 306.2000032514334,
+          "process_medians_us": [
+            306.2000032514334,
+            297.8999400511384,
+            314.00006264448166
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen8_r1.json",
+            "orbit_pipe_ryzen8_r2.json",
+            "orbit_pipe_ryzen8_r3.json"
+          ]
+        }
+      }
+    },
+    "fully_pinned_glider": {
+      "count": 1,
+      "minimum": 235406336,
+      "backends": {
+        "board": {
+          "median_us": 50.770000598276965,
+          "process_medians_us": [
+            50.066999392583966,
+            51.09300036565401,
+            50.770000598276965
+          ],
+          "source_files": [
+            "orbit_pipe_board_r1.json",
+            "orbit_pipe_board_r2.json",
+            "orbit_pipe_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 33.90002530068159,
+          "process_medians_us": [
+            33.90002530068159,
+            27.099973522126675,
+            34.800032153725624
+          ],
+          "source_files": [
+            "orbit_pipe_cuda_r1.json",
+            "orbit_pipe_cuda_r2.json",
+            "orbit_pipe_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 1.800013706088066,
+          "process_medians_us": [
+            1.800013706088066,
+            1.800013706088066,
+            1.900014467537403
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen1_r1.json",
+            "orbit_pipe_ryzen1_r2.json",
+            "orbit_pipe_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 1.8998980522155762,
+          "process_medians_us": [
+            1.8998980522155762,
+            1.800013706088066,
+            2.700020559132099
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen8_r1.json",
+            "orbit_pipe_ryzen8_r2.json",
+            "orbit_pipe_ryzen8_r3.json"
+          ]
+        }
+      }
+    },
+    "opposite_shift": {
+      "count": 0,
+      "minimum": null,
+      "backends": {
+        "board": {
+          "median_us": 50.49299943493679,
+          "process_medians_us": [
+            50.49299943493679,
+            51.21000140206888,
+            49.86600106349215
+          ],
+          "source_files": [
+            "orbit_pipe_board_r1.json",
+            "orbit_pipe_board_r2.json",
+            "orbit_pipe_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 36.400044336915016,
+          "process_medians_us": [
+            36.400044336915016,
+            27.099973522126675,
+            41.39996599406004
+          ],
+          "source_files": [
+            "orbit_pipe_cuda_r1.json",
+            "orbit_pipe_cuda_r2.json",
+            "orbit_pipe_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 1.800013706088066,
+          "process_medians_us": [
+            1.800013706088066,
+            1.800013706088066,
+            2.900022082030773
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen1_r1.json",
+            "orbit_pipe_ryzen1_r2.json",
+            "orbit_pipe_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 1.800013706088066,
+          "process_medians_us": [
+            1.800013706088066,
+            1.800013706088066,
+            1.900014467537403
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen8_r1.json",
+            "orbit_pipe_ryzen8_r2.json",
+            "orbit_pipe_ryzen8_r3.json"
+          ]
+        }
+      }
+    },
+    "lwss_half_period": {
+      "count": 0,
+      "minimum": null,
+      "backends": {
+        "board": {
+          "median_us": 50.4870004078839,
+          "process_medians_us": [
+            50.45099896960892,
+            50.54699977335986,
+            50.4870004078839
+          ],
+          "source_files": [
+            "orbit_pipe_board_r1.json",
+            "orbit_pipe_board_r2.json",
+            "orbit_pipe_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 28.499984182417393,
+          "process_medians_us": [
+            27.50009298324585,
+            31.100003980100155,
+            28.499984182417393
+          ],
+          "source_files": [
+            "orbit_pipe_cuda_r1.json",
+            "orbit_pipe_cuda_r2.json",
+            "orbit_pipe_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 1.7998972907662392,
+          "process_medians_us": [
+            1.800013706088066,
+            1.7998972907662392,
+            1.700012944638729
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen1_r1.json",
+            "orbit_pipe_ryzen1_r2.json",
+            "orbit_pipe_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 1.800013706088066,
+          "process_medians_us": [
+            1.800013706088066,
+            1.800013706088066,
+            1.800013706088066
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen8_r1.json",
+            "orbit_pipe_ryzen8_r2.json",
+            "orbit_pipe_ryzen8_r3.json"
+          ]
+        }
+      }
+    },
+    "forbidden_halo": {
+      "count": 0,
+      "minimum": null,
+      "backends": {
+        "board": {
+          "median_us": 50.058000852004625,
+          "process_medians_us": [
+            49.95099880034104,
+            50.22999903303571,
+            50.058000852004625
+          ],
+          "source_files": [
+            "orbit_pipe_board_r1.json",
+            "orbit_pipe_board_r2.json",
+            "orbit_pipe_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 28.89998722821474,
+          "process_medians_us": [
+            28.89998722821474,
+            32.400013878941536,
+            25.399960577487946
+          ],
+          "source_files": [
+            "orbit_pipe_cuda_r1.json",
+            "orbit_pipe_cuda_r2.json",
+            "orbit_pipe_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 1.700012944638729,
+          "process_medians_us": [
+            1.700012944638729,
+            1.700012944638729,
+            1.700012944638729
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen1_r1.json",
+            "orbit_pipe_ryzen1_r2.json",
+            "orbit_pipe_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 1.800013706088066,
+          "process_medians_us": [
+            1.800013706088066,
+            1.800013706088066,
+            1.700012944638729
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen8_r1.json",
+            "orbit_pipe_ryzen8_r2.json",
+            "orbit_pipe_ryzen8_r3.json"
+          ]
+        }
+      }
+    },
+    "p5_sparse": {
+      "count": 0,
+      "minimum": null,
+      "backends": {
+        "board": {
+          "median_us": 50.717999329208396,
+          "process_medians_us": [
+            50.319000365561806,
+            51.47699994267896,
+            50.717999329208396
+          ],
+          "source_files": [
+            "orbit_pipe_board_r1.json",
+            "orbit_pipe_board_r2.json",
+            "orbit_pipe_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 24.900073185563087,
+          "process_medians_us": [
+            24.900073185563087,
+            27.19997428357601,
+            24.499953724443913
+          ],
+          "source_files": [
+            "orbit_pipe_cuda_r1.json",
+            "orbit_pipe_cuda_r2.json",
+            "orbit_pipe_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 1.700012944638729,
+          "process_medians_us": [
+            1.800013706088066,
+            1.700012944638729,
+            1.700012944638729
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen1_r1.json",
+            "orbit_pipe_ryzen1_r2.json",
+            "orbit_pipe_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 1.800013706088066,
+          "process_medians_us": [
+            1.800013706088066,
+            4.600035026669502,
+            1.800013706088066
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen8_r1.json",
+            "orbit_pipe_ryzen8_r2.json",
+            "orbit_pipe_ryzen8_r3.json"
+          ]
+        }
+      }
+    },
+    "full_u64_min": {
+      "count": 1,
+      "minimum": 18446744073709551615,
+      "backends": {
+        "board": {
+          "median_us": 51.03300100017805,
+          "process_medians_us": [
+            51.159000577172264,
+            51.03300100017805,
+            50.82600000605453
+          ],
+          "source_files": [
+            "orbit_pipe_board_r1.json",
+            "orbit_pipe_board_r2.json",
+            "orbit_pipe_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 27.89997961372137,
+          "process_medians_us": [
+            32.400013878941536,
+            27.89997961372137,
+            27.399975806474686
+          ],
+          "source_files": [
+            "orbit_pipe_cuda_r1.json",
+            "orbit_pipe_cuda_r2.json",
+            "orbit_pipe_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 1.700012944638729,
+          "process_medians_us": [
+            1.700012944638729,
+            3.400025889277458,
+            1.700012944638729
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen1_r1.json",
+            "orbit_pipe_ryzen1_r2.json",
+            "orbit_pipe_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 1.800013706088066,
+          "process_medians_us": [
+            1.800013706088066,
+            1.800013706088066,
+            1.800013706088066
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen8_r1.json",
+            "orbit_pipe_ryzen8_r2.json",
+            "orbit_pipe_ryzen8_r3.json"
+          ]
+        }
+      }
+    },
+    "scatter_dense": {
+      "count": 65536,
+      "minimum": 9223372036854775808,
+      "backends": {
+        "board": {
+          "median_us": 512.3419996380107,
+          "process_medians_us": [
+            512.3419996380107,
+            511.17700058966875,
+            512.6029991515679
+          ],
+          "source_files": [
+            "orbit_pipe_board_r1.json",
+            "orbit_pipe_board_r2.json",
+            "orbit_pipe_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 38.499943912029266,
+          "process_medians_us": [
+            38.499943912029266,
+            36.99993249028921,
+            47.200010158121586
+          ],
+          "source_files": [
+            "orbit_pipe_cuda_r1.json",
+            "orbit_pipe_cuda_r2.json",
+            "orbit_pipe_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 1746.6999124735594,
+          "process_medians_us": [
+            1730.700023472309,
+            1746.6999124735594,
+            1746.9000304117799
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen1_r1.json",
+            "orbit_pipe_ryzen1_r2.json",
+            "orbit_pipe_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 864.3000619485974,
+          "process_medians_us": [
+            864.3000619485974,
+            834.5999522134662,
+            873.3000140637159
+          ],
+          "source_files": [
+            "orbit_pipe_ryzen8_r1.json",
+            "orbit_pipe_ryzen8_r2.json",
+            "orbit_pipe_ryzen8_r3.json"
+          ]
+        }
+      }
+    }
+  },
+  "factors": {
+    "wide_int_repeated": {
+      "count": 154871581942050570495,
+      "minimum": 618970019642795690565828608,
+      "backends": {
+        "board": {
+          "median_us": 602.5399998179637,
+          "process_medians_us": [
+            602.5399998179637,
+            600.1940000714967,
+            608.1860010453966
+          ],
+          "source_files": [
+            "orbit_factors_board_r1.json",
+            "orbit_factors_board_r2.json",
+            "orbit_factors_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 37.99994010478258,
+          "process_medians_us": [
+            36.400044336915016,
+            37.99994010478258,
+            41.79996903985739
+          ],
+          "source_files": [
+            "orbit_factors_cuda_r1.json",
+            "orbit_factors_cuda_r2.json",
+            "orbit_factors_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 751.8000202253461,
+          "process_medians_us": [
+            768.9999183639884,
+            751.8000202253461,
+            743.9999608322978
+          ],
+          "source_files": [
+            "orbit_factors_ryzen1_r1.json",
+            "orbit_factors_ryzen1_r2.json",
+            "orbit_factors_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 470.0000863522291,
+          "process_medians_us": [
+            470.0000863522291,
+            489.8000042885542,
+            453.3999599516392
+          ],
+          "source_files": [
+            "orbit_factors_ryzen8_r1.json",
+            "orbit_factors_ryzen8_r2.json",
+            "orbit_factors_ryzen8_r3.json"
+          ]
+        }
+      }
+    },
+    "wide_int_p2": {
+      "count": 80,
+      "minimum": 618970021948533146663256064,
+      "backends": {
+        "board": {
+          "median_us": 144.8700004402781,
+          "process_medians_us": [
+            144.8700004402781,
+            142.30800115910824,
+            149.72999997553416
+          ],
+          "source_files": [
+            "orbit_factors_board_r1.json",
+            "orbit_factors_board_r2.json",
+            "orbit_factors_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 30.700000934302807,
+          "process_medians_us": [
+            30.700000934302807,
+            35.99992487579584,
+            29.89999484270811
+          ],
+          "source_files": [
+            "orbit_factors_cuda_r1.json",
+            "orbit_factors_cuda_r2.json",
+            "orbit_factors_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 20.59992402791977,
+          "process_medians_us": [
+            20.59992402791977,
+            20.300038158893585,
+            20.89992631226778
+          ],
+          "source_files": [
+            "orbit_factors_ryzen1_r1.json",
+            "orbit_factors_ryzen1_r2.json",
+            "orbit_factors_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 20.700041204690933,
+          "process_medians_us": [
+            26.900088414549828,
+            20.400038920342922,
+            20.700041204690933
+          ],
+          "source_files": [
+            "orbit_factors_ryzen8_r1.json",
+            "orbit_factors_ryzen8_r2.json",
+            "orbit_factors_ryzen8_r3.json"
+          ]
+        }
+      }
+    },
+    "mixed_periods": {
+      "count": 24,
+      "minimum": 3670016,
+      "backends": {
+        "board": {
+          "median_us": 470.59399912541267,
+          "process_medians_us": [
+            468.3860006480245,
+            470.59399912541267,
+            480.8689991477877
+          ],
+          "source_files": [
+            "orbit_factors_board_r1.json",
+            "orbit_factors_board_r2.json",
+            "orbit_factors_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 147.30007387697697,
+          "process_medians_us": [
+            169.90001313388348,
+            147.30007387697697,
+            127.6000402867794
+          ],
+          "source_files": [
+            "orbit_factors_cuda_r1.json",
+            "orbit_factors_cuda_r2.json",
+            "orbit_factors_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 36.70004662126303,
+          "process_medians_us": [
+            36.800047382712364,
+            36.50004509836435,
+            36.70004662126303
+          ],
+          "source_files": [
+            "orbit_factors_ryzen1_r1.json",
+            "orbit_factors_ryzen1_r2.json",
+            "orbit_factors_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 36.20004281401634,
+          "process_medians_us": [
+            36.60004585981369,
+            36.20004281401634,
+            36.20004281401634
+          ],
+          "source_files": [
+            "orbit_factors_ryzen8_r1.json",
+            "orbit_factors_ryzen8_r2.json",
+            "orbit_factors_ryzen8_r3.json"
+          ]
+        }
+      }
+    },
+    "interleaved_rows": {
+      "count": 255,
+      "minimum": 1,
+      "backends": {
+        "board": {
+          "median_us": 125.81699957081582,
+          "process_medians_us": [
+            125.81699957081582,
+            124.01099957060069,
+            130.17099990975112
+          ],
+          "source_files": [
+            "orbit_factors_board_r1.json",
+            "orbit_factors_board_r2.json",
+            "orbit_factors_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 33.20001997053623,
+          "process_medians_us": [
+            33.20001997053623,
+            30.800001695752144,
+            33.50002225488424
+          ],
+          "source_files": [
+            "orbit_factors_cuda_r1.json",
+            "orbit_factors_cuda_r2.json",
+            "orbit_factors_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 3.400025889277458,
+          "process_medians_us": [
+            3.400025889277458,
+            8.600065484642982,
+            3.400025889277458
+          ],
+          "source_files": [
+            "orbit_factors_ryzen1_r1.json",
+            "orbit_factors_ryzen1_r2.json",
+            "orbit_factors_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 3.300025127828121,
+          "process_medians_us": [
+            3.300025127828121,
+            3.300025127828121,
+            3.400025889277458
+          ],
+          "source_files": [
+            "orbit_factors_ryzen8_r1.json",
+            "orbit_factors_ryzen8_r2.json",
+            "orbit_factors_ryzen8_r3.json"
+          ]
+        }
+      }
+    },
+    "isolated_200": {
+      "count": 1606938044258990275541962092341162602522202993782792835301375,
+      "minimum": 4835703278458516698824704,
+      "backends": {
+        "board": {
+          "median_us": 132.5980010733474,
+          "process_medians_us": [
+            132.5980010733474,
+            128.70700084022246,
+            137.44500029133633
+          ],
+          "source_files": [
+            "orbit_factors_board_r1.json",
+            "orbit_factors_board_r2.json",
+            "orbit_factors_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 45.79999949783087,
+          "process_medians_us": [
+            35.30003596097231,
+            51.49992648512125,
+            45.79999949783087
+          ],
+          "source_files": [
+            "orbit_factors_cuda_r1.json",
+            "orbit_factors_cuda_r2.json",
+            "orbit_factors_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 3.500026650726795,
+          "process_medians_us": [
+            3.500026650726795,
+            3.2999087125062943,
+            3.500026650726795
+          ],
+          "source_files": [
+            "orbit_factors_ryzen1_r1.json",
+            "orbit_factors_ryzen1_r2.json",
+            "orbit_factors_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 3.6999117583036423,
+          "process_medians_us": [
+            5.599926225841045,
+            3.3999094739556313,
+            3.6999117583036423
+          ],
+          "source_files": [
+            "orbit_factors_ryzen8_r1.json",
+            "orbit_factors_ryzen8_r2.json",
+            "orbit_factors_ryzen8_r3.json"
+          ]
+        }
+      }
+    },
+    "mandatory_still": {
+      "count": 12,
+      "minimum": 3541781617551674966016,
+      "backends": {
+        "board": {
+          "median_us": 215.3309997083852,
+          "process_medians_us": [
+            215.3309997083852,
+            210.95999909448437,
+            221.54200087243225
+          ],
+          "source_files": [
+            "orbit_factors_board_r1.json",
+            "orbit_factors_board_r2.json",
+            "orbit_factors_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 72.50008638948202,
+          "process_medians_us": [
+            75.10010618716478,
+            72.50008638948202,
+            60.29999349266291
+          ],
+          "source_files": [
+            "orbit_factors_cuda_r1.json",
+            "orbit_factors_cuda_r2.json",
+            "orbit_factors_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 11.300086043775082,
+          "process_medians_us": [
+            12.299977242946625,
+            11.199968867003918,
+            11.300086043775082
+          ],
+          "source_files": [
+            "orbit_factors_ryzen1_r1.json",
+            "orbit_factors_ryzen1_r2.json",
+            "orbit_factors_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 11.499971151351929,
+          "process_medians_us": [
+            11.499971151351929,
+            11.499971151351929,
+            16.900012269616127
+          ],
+          "source_files": [
+            "orbit_factors_ryzen8_r1.json",
+            "orbit_factors_ryzen8_r2.json",
+            "orbit_factors_ryzen8_r3.json"
+          ]
+        }
+      }
+    },
+    "forced_gliders": {
+      "count": 1,
+      "minimum": 290769188578627445945512756324073472,
+      "backends": {
+        "board": {
+          "median_us": 252.31000108760782,
+          "process_medians_us": [
+            252.31000108760782,
+            246.00400138297118,
+            257.9279989731731
+          ],
+          "source_files": [
+            "orbit_factors_board_r1.json",
+            "orbit_factors_board_r2.json",
+            "orbit_factors_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 71.89996540546417,
+          "process_medians_us": [
+            71.89996540546417,
+            74.99998901039362,
+            64.89991210401058
+          ],
+          "source_files": [
+            "orbit_factors_cuda_r1.json",
+            "orbit_factors_cuda_r2.json",
+            "orbit_factors_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 7.2999391704797745,
+          "process_medians_us": [
+            7.2999391704797745,
+            7.100054062902927,
+            10.79996582120657
+          ],
+          "source_files": [
+            "orbit_factors_ryzen1_r1.json",
+            "orbit_factors_ryzen1_r2.json",
+            "orbit_factors_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 7.200054824352264,
+          "process_medians_us": [
+            7.300055585801601,
+            7.200054824352264,
+            7.200054824352264
+          ],
+          "source_files": [
+            "orbit_factors_ryzen8_r1.json",
+            "orbit_factors_ryzen8_r2.json",
+            "orbit_factors_ryzen8_r3.json"
+          ]
+        }
+      }
+    },
+    "c6_scattered": {
+      "count": 0,
+      "minimum": null,
+      "backends": {
+        "board": {
+          "median_us": 160.09799946914427,
+          "process_medians_us": [
+            160.09799946914427,
+            159.2879998497665,
+            163.50099940609653
+          ],
+          "source_files": [
+            "orbit_factors_board_r1.json",
+            "orbit_factors_board_r2.json",
+            "orbit_factors_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 68.70005745440722,
+          "process_medians_us": [
+            69.69994865357876,
+            68.70005745440722,
+            66.80004298686981
+          ],
+          "source_files": [
+            "orbit_factors_cuda_r1.json",
+            "orbit_factors_cuda_r2.json",
+            "orbit_factors_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 4.700035788118839,
+          "process_medians_us": [
+            4.700035788118839,
+            4.700035788118839,
+            4.500034265220165
+          ],
+          "source_files": [
+            "orbit_factors_ryzen1_r1.json",
+            "orbit_factors_ryzen1_r2.json",
+            "orbit_factors_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 4.699919372797012,
+          "process_medians_us": [
+            4.699919372797012,
+            4.699919372797012,
+            4.599918611347675
+          ],
+          "source_files": [
+            "orbit_factors_ryzen8_r1.json",
+            "orbit_factors_ryzen8_r2.json",
+            "orbit_factors_ryzen8_r3.json"
+          ]
+        }
+      }
+    },
+    "empty_only": {
+      "count": 0,
+      "minimum": null,
+      "backends": {
+        "board": {
+          "median_us": 36.34799941210076,
+          "process_medians_us": [
+            36.34799941210076,
+            36.01200114644598,
+            36.46500044851564
+          ],
+          "source_files": [
+            "orbit_factors_board_r1.json",
+            "orbit_factors_board_r2.json",
+            "orbit_factors_board_r3.json"
+          ]
+        },
+        "cuda": {
+          "median_us": 0.700005330145359,
+          "process_medians_us": [
+            0.700005330145359,
+            0.800006091594696,
+            0.700005330145359
+          ],
+          "source_files": [
+            "orbit_factors_cuda_r1.json",
+            "orbit_factors_cuda_r2.json",
+            "orbit_factors_cuda_r3.json"
+          ]
+        },
+        "ryzen1": {
+          "median_us": 0.700005330145359,
+          "process_medians_us": [
+            0.700005330145359,
+            0.800006091594696,
+            0.700005330145359
+          ],
+          "source_files": [
+            "orbit_factors_ryzen1_r1.json",
+            "orbit_factors_ryzen1_r2.json",
+            "orbit_factors_ryzen1_r3.json"
+          ]
+        },
+        "ryzen8": {
+          "median_us": 0.700005330145359,
+          "process_medians_us": [
+            0.700005330145359,
+            0.800006091594696,
+            0.700005330145359
+          ],
+          "source_files": [
+            "orbit_factors_ryzen8_r1.json",
+            "orbit_factors_ryzen8_r2.json",
+            "orbit_factors_ryzen8_r3.json"
+          ]
+        }
+      }
+    }
+  }
+}
