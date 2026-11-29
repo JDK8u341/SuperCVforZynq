@@ -1,5 +1,7 @@
 # Zynq-7020 生命游戏结构搜索
 
+**[性能对比一览](PERFORMANCE.md)** 汇总四代飞船、非标规则静物和无定子二周期的最快已测方案，并与同任务第三方工具并列。
+
 先按规则、所需输出和模板到达方式选择搜索器，见[搜索选型向导](SEARCH_GUIDE.md)。当前 156.25 MHz 的 PYNQ 板上索引可用 `python3 -m transfer.orbit_cubes examples/int_statorless_split.json --builder capture` 运行，支持非 B0 各向同性规则、无定子 P2–P6 和单位位移飞船。[板上索引用法](transfer/ORBIT_RESIDENT.md)
 
 四代对角飞船的 PL 搜索核现已加入保守预筛。在 32 通道、100 MHz 的 Zynq-7020 上，三个完整查询比原位流快 2.16–4.48 倍。相同剪枝下，5×4 密集域与 5×5 五活格查询由 PL 更快完成，5×5 全密集域由 RTX 4060 Laptop 更快完成。[实板与 CUDA 对照](fpga_optimized/RESULTS.md)
