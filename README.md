@@ -8,6 +8,8 @@
 
 当前阶段性稳定版为 [v0.2.0](https://github.com/JDK8u341/SuperCVforZynq/releases/tag/v0.2.0)，支持范围和三端实测见[阶段总结](PROJECT_SUMMARY.md)。桌面统一入口为 `python -m desktop.search`，[查询示例和构建方法](desktop/README.md)。
 
+按任务选用 PL、Ryzen 或 CUDA 时，可参考发布后重新测量的[六种第三方引擎对照](bench/guide_v020/README.md)。报告分别列出常驻查询、准备新模板、从建表到首批返回的时间。
+
 Release 的 runtime 归档提供实测位流、板端运行库和 Windows x64 的索引后端。单独检出源码时，先为目标平台编译。PYNQ 的 BIT/HWH 由 Vivado 本地生成，桌面引擎由 LLVM 或 CUDA Toolkit 编译。构建入口和输出目录见[项目总结](PROJECT_SUMMARY.md)。
 
 | 想找的结构 | 入口 | 能指定的特征 |

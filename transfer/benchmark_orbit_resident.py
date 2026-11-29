@@ -27,9 +27,9 @@ def check(record, ref):
         raise AssertionError((record,ref))
 
 
-def distinct_workloads(refs):
+def distinct_workloads(refs, names=("int_statorless20","known_orthogonal_c6")):
     workloads={}
-    for k in ("int_statorless20","known_orthogonal_c6"):
+    for k in names:
         domain=refs[k]["domain"]
         hits=oracle(domain,witnesses=True)
         _,mode,on,off,size=encode(domain)

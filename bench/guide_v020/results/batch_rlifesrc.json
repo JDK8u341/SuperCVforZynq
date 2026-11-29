@@ -1,0 +1,224 @@
+{
+  "int_statorless20": {
+    "rebuild": [
+      {
+        "batch_ns": 7444,
+        "build_and_batch_ns": 7656695,
+        "build_ns": 7646767,
+        "seeds": 56
+      },
+      {
+        "batch_ns": 8155,
+        "build_and_batch_ns": 4896526,
+        "build_ns": 4884173,
+        "seeds": 56
+      },
+      {
+        "batch_ns": 7544,
+        "build_and_batch_ns": 5016630,
+        "build_ns": 5006190,
+        "seeds": 56
+      },
+      {
+        "batch_ns": 7183,
+        "build_and_batch_ns": 5287744,
+        "build_ns": 5277876,
+        "seeds": 56
+      },
+      {
+        "batch_ns": 16882,
+        "build_and_batch_ns": 5406716,
+        "build_ns": 5382661,
+        "seeds": 56
+      },
+      {
+        "batch_ns": 7744,
+        "build_and_batch_ns": 5612409,
+        "build_ns": 5600908,
+        "seeds": 56
+      },
+      {
+        "batch_ns": 7484,
+        "build_and_batch_ns": 4696835,
+        "build_ns": 4683320,
+        "seeds": 56
+      },
+      {
+        "batch_ns": 7394,
+        "build_and_batch_ns": 5564661,
+        "build_ns": 5553430,
+        "seeds": 56
+      },
+      {
+        "batch_ns": 45395,
+        "build_and_batch_ns": 5311048,
+        "build_ns": 5263038,
+        "seeds": 56
+      },
+      {
+        "batch_ns": 7404,
+        "build_and_batch_ns": 4640680,
+        "build_ns": 4629829,
+        "seeds": 56
+      },
+      {
+        "batch_ns": 7915,
+        "build_and_batch_ns": 5002343,
+        "build_ns": 4989749,
+        "seeds": 56
+      },
+      {
+        "batch_ns": 7283,
+        "build_and_batch_ns": 5742100,
+        "build_ns": 5731681,
+        "seeds": 56
+      },
+      {
+        "batch_ns": 7063,
+        "build_and_batch_ns": 5137195,
+        "build_ns": 5127837,
+        "seeds": 56
+      },
+      {
+        "batch_ns": 7885,
+        "build_and_batch_ns": 5130747,
+        "build_ns": 5118494,
+        "seeds": 56
+      },
+      {
+        "batch_ns": 7554,
+        "build_and_batch_ns": 4688008,
+        "build_ns": 4676336,
+        "seeds": 56
+      }
+    ],
+    "warm_batch_ns": [
+      5621,
+      4899,
+      4578,
+      4167,
+      4037,
+      4378,
+      4339,
+      4027,
+      4007,
+      4288,
+      3988,
+      4008,
+      4298,
+      4287,
+      4308
+    ]
+  },
+  "int_still20": {
+    "rebuild": [
+      {
+        "batch_ns": 108603,
+        "build_and_batch_ns": 4125807,
+        "build_ns": 4011544,
+        "seeds": 1124
+      },
+      {
+        "batch_ns": 105958,
+        "build_and_batch_ns": 4034852,
+        "build_ns": 3924737,
+        "seeds": 1124
+      },
+      {
+        "batch_ns": 123290,
+        "build_and_batch_ns": 3513341,
+        "build_ns": 3386605,
+        "seeds": 1124
+      },
+      {
+        "batch_ns": 161145,
+        "build_and_batch_ns": 4035999,
+        "build_ns": 3870887,
+        "seeds": 1124
+      },
+      {
+        "batch_ns": 132196,
+        "build_and_batch_ns": 4389342,
+        "build_ns": 4250384,
+        "seeds": 1124
+      },
+      {
+        "batch_ns": 106689,
+        "build_and_batch_ns": 4007632,
+        "build_ns": 3897467,
+        "seeds": 1124
+      },
+      {
+        "batch_ns": 107991,
+        "build_and_batch_ns": 3644325,
+        "build_ns": 3532307,
+        "seeds": 1124
+      },
+      {
+        "batch_ns": 103383,
+        "build_and_batch_ns": 3733101,
+        "build_ns": 3626011,
+        "seeds": 1124
+      },
+      {
+        "batch_ns": 107701,
+        "build_and_batch_ns": 4462418,
+        "build_ns": 4350500,
+        "seeds": 1124
+      },
+      {
+        "batch_ns": 106458,
+        "build_and_batch_ns": 3996270,
+        "build_ns": 3885634,
+        "seeds": 1124
+      },
+      {
+        "batch_ns": 106518,
+        "build_and_batch_ns": 5108331,
+        "build_ns": 4997745,
+        "seeds": 1124
+      },
+      {
+        "batch_ns": 106158,
+        "build_and_batch_ns": 4650759,
+        "build_ns": 4539271,
+        "seeds": 1124
+      },
+      {
+        "batch_ns": 108842,
+        "build_and_batch_ns": 4650498,
+        "build_ns": 4534332,
+        "seeds": 1124
+      },
+      {
+        "batch_ns": 124121,
+        "build_and_batch_ns": 3957477,
+        "build_ns": 3829078,
+        "seeds": 1124
+      },
+      {
+        "batch_ns": 106799,
+        "build_and_batch_ns": 4149937,
+        "build_ns": 4038048,
+        "seeds": 1124
+      }
+    ],
+    "warm_batch_ns": [
+      92963,
+      85219,
+      113281,
+      86311,
+      95317,
+      82764,
+      78336,
+      77785,
+      109935,
+      77734,
+      77675,
+      77404,
+      77364,
+      77304,
+      108111
+    ]
+  }
+}

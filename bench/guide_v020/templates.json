@@ -1,0 +1,1840 @@
+{
+  "int_statorless20": {
+    "domain": {
+      "rule": "B2en3-an6n8/S2345a",
+      "period": 2,
+      "displacement": [
+        0,
+        0
+      ],
+      "statorless": true,
+      "initial": [
+        "........",
+        "........",
+        ".?????..",
+        ".?????..",
+        ".?????..",
+        ".?????..",
+        "........",
+        "........"
+      ]
+    },
+    "pins": [
+      {
+        "on": 8804684005376,
+        "off": 35184372613120,
+        "count": 0,
+        "minimum": null,
+        "candidates": 32768
+      },
+      {
+        "on": 8589934592,
+        "off": 4398048083968,
+        "count": 4,
+        "minimum": 8657043456,
+        "candidates": 65536
+      },
+      {
+        "on": 8925609984,
+        "off": 2097152,
+        "count": 0,
+        "minimum": null,
+        "candidates": 32768
+      },
+      {
+        "on": 68719607808,
+        "off": 270008320,
+        "count": 3,
+        "minimum": 69323587584,
+        "candidates": 32768
+      },
+      {
+        "on": 8933531975680,
+        "off": 2233450233856,
+        "count": 0,
+        "minimum": null,
+        "candidates": 16384
+      },
+      {
+        "on": 86438313984,
+        "off": 17592320262144,
+        "count": 0,
+        "minimum": null,
+        "candidates": 16384
+      },
+      {
+        "on": 8796093022208,
+        "off": 39582418599936,
+        "count": 4,
+        "minimum": 8813272891392,
+        "candidates": 131072
+      },
+      {
+        "on": 4398046511104,
+        "off": 0,
+        "count": 8,
+        "minimum": 4406636445696,
+        "candidates": 524288
+      },
+      {
+        "on": 17717133312,
+        "off": 33554432,
+        "count": 0,
+        "minimum": null,
+        "candidates": 32768
+      },
+      {
+        "on": 10995384844288,
+        "off": 17592188141568,
+        "count": 0,
+        "minimum": null,
+        "candidates": 16384
+      },
+      {
+        "on": 37383395344384,
+        "off": 21990232555520,
+        "count": 1,
+        "minimum": 37469294690304,
+        "candidates": 65536
+      },
+      {
+        "on": 6734510817280,
+        "off": 134217728,
+        "count": 0,
+        "minimum": null,
+        "candidates": 32768
+      },
+      {
+        "on": 4406938435584,
+        "off": 52776558657536,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 33554432,
+        "off": 15393230946304,
+        "count": 10,
+        "minimum": 33816576,
+        "candidates": 16384
+      },
+      {
+        "on": 524288,
+        "off": 0,
+        "count": 4,
+        "minimum": 67633152,
+        "candidates": 524288
+      },
+      {
+        "on": 8858370048,
+        "off": 0,
+        "count": 1,
+        "minimum": 146364432384,
+        "candidates": 262144
+      },
+      {
+        "on": 2267776417792,
+        "off": 137438953472,
+        "count": 0,
+        "minimum": null,
+        "candidates": 32768
+      },
+      {
+        "on": 536870912,
+        "off": 35184372088832,
+        "count": 11,
+        "minimum": 537919488,
+        "candidates": 262144
+      },
+      {
+        "on": 77646004224,
+        "off": 8796095119360,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 34360000512,
+        "off": 13194173218816,
+        "count": 0,
+        "minimum": null,
+        "candidates": 16384
+      },
+      {
+        "on": 0,
+        "off": 214750461952,
+        "count": 20,
+        "minimum": 33816576,
+        "candidates": 65536
+      },
+      {
+        "on": 86167781376,
+        "off": 8590983168,
+        "count": 0,
+        "minimum": null,
+        "candidates": 32768
+      },
+      {
+        "on": 34460401664,
+        "off": 2207613190144,
+        "count": 0,
+        "minimum": null,
+        "candidates": 32768
+      },
+      {
+        "on": 0,
+        "off": 67108864,
+        "count": 42,
+        "minimum": 33816576,
+        "candidates": 524288
+      },
+      {
+        "on": 393216,
+        "off": 0,
+        "count": 0,
+        "minimum": null,
+        "candidates": 262144
+      },
+      {
+        "on": 35184372088832,
+        "off": 172336349184,
+        "count": 5,
+        "minimum": 35253091565568,
+        "candidates": 16384
+      },
+      {
+        "on": 19842885222400,
+        "off": 33554432,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 262144,
+        "off": 4466765987840,
+        "count": 8,
+        "minimum": 33816576,
+        "candidates": 131072
+      },
+      {
+        "on": 0,
+        "off": 536870912,
+        "count": 45,
+        "minimum": 33816576,
+        "candidates": 524288
+      },
+      {
+        "on": 17180393472,
+        "off": 131072,
+        "count": 1,
+        "minimum": 2216472084480,
+        "candidates": 131072
+      },
+      {
+        "on": 4398046773248,
+        "off": 0,
+        "count": 0,
+        "minimum": null,
+        "candidates": 262144
+      },
+      {
+        "on": 26388414332928,
+        "off": 39582418599936,
+        "count": 0,
+        "minimum": null,
+        "candidates": 16384
+      },
+      {
+        "on": 537919488,
+        "off": 68719476736,
+        "count": 6,
+        "minimum": 537919488,
+        "candidates": 131072
+      },
+      {
+        "on": 34359738368,
+        "off": 0,
+        "count": 6,
+        "minimum": 34426847232,
+        "candidates": 524288
+      },
+      {
+        "on": 2199024304128,
+        "off": 34360262656,
+        "count": 0,
+        "minimum": null,
+        "candidates": 65536
+      },
+      {
+        "on": 270532608,
+        "off": 52982750117888,
+        "count": 4,
+        "minimum": 270532608,
+        "candidates": 8192
+      },
+      {
+        "on": 302120960,
+        "off": 2199024304128,
+        "count": 0,
+        "minimum": null,
+        "candidates": 32768
+      },
+      {
+        "on": 39582419255296,
+        "off": 2097152,
+        "count": 0,
+        "minimum": null,
+        "candidates": 32768
+      },
+      {
+        "on": 154620526592,
+        "off": 34628173824,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 8589934592,
+        "off": 35390664736768,
+        "count": 4,
+        "minimum": 8657043456,
+        "candidates": 32768
+      },
+      {
+        "on": 1048576,
+        "off": 35782656,
+        "count": 6,
+        "minimum": 135266304,
+        "candidates": 65536
+      },
+      {
+        "on": 4398046511104,
+        "off": 8724152320,
+        "count": 2,
+        "minimum": 4432406249472,
+        "candidates": 131072
+      },
+      {
+        "on": 68822237184,
+        "off": 26306674688,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 8589934592,
+        "off": 0,
+        "count": 11,
+        "minimum": 8657043456,
+        "candidates": 524288
+      },
+      {
+        "on": 35165044736,
+        "off": 1048576,
+        "count": 0,
+        "minimum": null,
+        "candidates": 65536
+      },
+      {
+        "on": 35184375234560,
+        "off": 103179878400,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 4398046511104,
+        "off": 8796093022208,
+        "count": 8,
+        "minimum": 4406636445696,
+        "candidates": 262144
+      },
+      {
+        "on": 0,
+        "off": 39651945742336,
+        "count": 13,
+        "minimum": 67239936,
+        "candidates": 8192
+      },
+      {
+        "on": 17179869184,
+        "off": 402784256,
+        "count": 7,
+        "minimum": 17213423616,
+        "candidates": 65536
+      },
+      {
+        "on": 17448304640,
+        "off": 67108864,
+        "count": 6,
+        "minimum": 17483956224,
+        "candidates": 131072
+      },
+      {
+        "on": 223405408256,
+        "off": 0,
+        "count": 0,
+        "minimum": null,
+        "candidates": 65536
+      },
+      {
+        "on": 524288,
+        "off": 4415226380288,
+        "count": 3,
+        "minimum": 67633152,
+        "candidates": 131072
+      },
+      {
+        "on": 137438953472,
+        "off": 2216203124736,
+        "count": 7,
+        "minimum": 137707388928,
+        "candidates": 131072
+      },
+      {
+        "on": 13194139533312,
+        "off": 537395200,
+        "count": 0,
+        "minimum": null,
+        "candidates": 65536
+      },
+      {
+        "on": 171801837568,
+        "off": 268828672,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 536870912,
+        "off": 369098752,
+        "count": 5,
+        "minimum": 537919488,
+        "candidates": 65536
+      },
+      {
+        "on": 8796462383104,
+        "off": 0,
+        "count": 0,
+        "minimum": null,
+        "candidates": 32768
+      },
+      {
+        "on": 34896609280,
+        "off": 46179790356480,
+        "count": 1,
+        "minimum": 4432944168960,
+        "candidates": 8192
+      },
+      {
+        "on": 2233385091072,
+        "off": 8796630679552,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 262144,
+        "off": 2097152,
+        "count": 7,
+        "minimum": 33816576,
+        "candidates": 262144
+      },
+      {
+        "on": 0,
+        "off": 4398047428608,
+        "count": 30,
+        "minimum": 135266304,
+        "candidates": 65536
+      },
+      {
+        "on": 8724545536,
+        "off": 4398382055424,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 35201553661952,
+        "off": 268435456,
+        "count": 0,
+        "minimum": null,
+        "candidates": 16384
+      },
+      {
+        "on": 30924033097728,
+        "off": 67108864,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 4398048608256,
+        "off": 570425344,
+        "count": 0,
+        "minimum": null,
+        "candidates": 65536
+      },
+      {
+        "on": 537919488,
+        "off": 8813541326848,
+        "count": 6,
+        "minimum": 537919488,
+        "candidates": 32768
+      },
+      {
+        "on": 39582418599936,
+        "off": 8796361850880,
+        "count": 1,
+        "minimum": 39659728011264,
+        "candidates": 16384
+      },
+      {
+        "on": 8865349369856,
+        "off": 2216203255808,
+        "count": 0,
+        "minimum": null,
+        "candidates": 16384
+      },
+      {
+        "on": 4398046773248,
+        "off": 8724152320,
+        "count": 0,
+        "minimum": null,
+        "candidates": 65536
+      },
+      {
+        "on": 35331072589824,
+        "off": 68719476736,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 8859418624,
+        "off": 68719476736,
+        "count": 0,
+        "minimum": null,
+        "candidates": 65536
+      },
+      {
+        "on": 9002254860288,
+        "off": 33554432,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 131072,
+        "off": 536870912,
+        "count": 4,
+        "minimum": 67239936,
+        "candidates": 262144
+      },
+      {
+        "on": 2199023255552,
+        "off": 35184375496704,
+        "count": 4,
+        "minimum": 2216203124736,
+        "candidates": 32768
+      },
+      {
+        "on": 0,
+        "off": 17592219598848,
+        "count": 40,
+        "minimum": 67239936,
+        "candidates": 262144
+      },
+      {
+        "on": 68719476736,
+        "off": 0,
+        "count": 14,
+        "minimum": 68853694464,
+        "candidates": 524288
+      },
+      {
+        "on": 48412871753728,
+        "off": 134217728,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 85899870208,
+        "off": 13194206904320,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 8623489024,
+        "off": 0,
+        "count": 0,
+        "minimum": null,
+        "candidates": 262144
+      },
+      {
+        "on": 33554432,
+        "off": 8590458880,
+        "count": 11,
+        "minimum": 33816576,
+        "candidates": 131072
+      },
+      {
+        "on": 137438953472,
+        "off": 19791210348544,
+        "count": 4,
+        "minimum": 137707388928,
+        "candidates": 65536
+      },
+      {
+        "on": 4483945857024,
+        "off": 8804716511232,
+        "count": 0,
+        "minimum": null,
+        "candidates": 16384
+      },
+      {
+        "on": 131072,
+        "off": 8830452760576,
+        "count": 5,
+        "minimum": 67239936,
+        "candidates": 131072
+      },
+      {
+        "on": 17626545782784,
+        "off": 35184674078720,
+        "count": 1,
+        "minimum": 17626545782784,
+        "candidates": 32768
+      },
+      {
+        "on": 8589934592,
+        "off": 524288,
+        "count": 11,
+        "minimum": 8657043456,
+        "candidates": 262144
+      },
+      {
+        "on": 131072,
+        "off": 35184640524288,
+        "count": 4,
+        "minimum": 67239936,
+        "candidates": 131072
+      },
+      {
+        "on": 2353776295936,
+        "off": 8591245312,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 2207680299008,
+        "off": 4552665333760,
+        "count": 0,
+        "minimum": null,
+        "candidates": 16384
+      },
+      {
+        "on": 35184372088832,
+        "off": 17179869184,
+        "count": 5,
+        "minimum": 35253091565568,
+        "candidates": 262144
+      },
+      {
+        "on": 8796160262144,
+        "off": 4398046511104,
+        "count": 1,
+        "minimum": 8864879738880,
+        "candidates": 65536
+      },
+      {
+        "on": 35184439197696,
+        "off": 34361966592,
+        "count": 2,
+        "minimum": 35253159198720,
+        "candidates": 32768
+      },
+      {
+        "on": 33554432,
+        "off": 137438953472,
+        "count": 7,
+        "minimum": 33816576,
+        "candidates": 262144
+      },
+      {
+        "on": 2097152,
+        "off": 85932900352,
+        "count": 2,
+        "minimum": 270532608,
+        "candidates": 65536
+      },
+      {
+        "on": 0,
+        "off": 8589934592,
+        "count": 45,
+        "minimum": 33816576,
+        "candidates": 524288
+      },
+      {
+        "on": 0,
+        "off": 1048576,
+        "count": 48,
+        "minimum": 33816576,
+        "candidates": 524288
+      },
+      {
+        "on": 2097152,
+        "off": 35192962023424,
+        "count": 6,
+        "minimum": 270532608,
+        "candidates": 131072
+      },
+      {
+        "on": 2267742994432,
+        "off": 43980465111040,
+        "count": 0,
+        "minimum": null,
+        "candidates": 32768
+      },
+      {
+        "on": 137440002048,
+        "off": 37417755082752,
+        "count": 0,
+        "minimum": null,
+        "candidates": 32768
+      },
+      {
+        "on": 2097152,
+        "off": 35184372088832,
+        "count": 6,
+        "minimum": 270532608,
+        "candidates": 262144
+      },
+      {
+        "on": 39582418599936,
+        "off": 69290033152,
+        "count": 0,
+        "minimum": null,
+        "candidates": 16384
+      },
+      {
+        "on": 34360000512,
+        "off": 35192964644864,
+        "count": 1,
+        "minimum": 17626579599360,
+        "candidates": 16384
+      },
+      {
+        "on": 10995385237504,
+        "off": 33685504,
+        "count": 0,
+        "minimum": null,
+        "candidates": 16384
+      },
+      {
+        "on": 8589934592,
+        "off": 171798691840,
+        "count": 9,
+        "minimum": 8657043456,
+        "candidates": 131072
+      },
+      {
+        "on": 10995384713216,
+        "off": 536870912,
+        "count": 0,
+        "minimum": null,
+        "candidates": 65536
+      },
+      {
+        "on": 537395200,
+        "off": 67108864,
+        "count": 0,
+        "minimum": null,
+        "candidates": 131072
+      },
+      {
+        "on": 35184372088832,
+        "off": 0,
+        "count": 6,
+        "minimum": 35253091565568,
+        "candidates": 524288
+      },
+      {
+        "on": 137438953472,
+        "off": 4398046511104,
+        "count": 10,
+        "minimum": 137707388928,
+        "candidates": 262144
+      },
+      {
+        "on": 8796361457664,
+        "off": 8657043456,
+        "count": 1,
+        "minimum": 8813543424000,
+        "candidates": 65536
+      },
+      {
+        "on": 34359738368,
+        "off": 8796093022208,
+        "count": 6,
+        "minimum": 34426847232,
+        "candidates": 262144
+      },
+      {
+        "on": 2097152,
+        "off": 131072,
+        "count": 5,
+        "minimum": 270532608,
+        "candidates": 262144
+      },
+      {
+        "on": 0,
+        "off": 34359738368,
+        "count": 50,
+        "minimum": 33816576,
+        "candidates": 524288
+      },
+      {
+        "on": 0,
+        "off": 2199157473280,
+        "count": 44,
+        "minimum": 33816576,
+        "candidates": 262144
+      },
+      {
+        "on": 35253091827712,
+        "off": 4398048215040,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 137575268352,
+        "off": 0,
+        "count": 0,
+        "minimum": null,
+        "candidates": 131072
+      },
+      {
+        "on": 268435456,
+        "off": 17600778076160,
+        "count": 7,
+        "minimum": 268959744,
+        "candidates": 65536
+      },
+      {
+        "on": 4466766512128,
+        "off": 0,
+        "count": 0,
+        "minimum": null,
+        "candidates": 131072
+      },
+      {
+        "on": 2216773550080,
+        "off": 8592031744,
+        "count": 0,
+        "minimum": null,
+        "candidates": 16384
+      },
+      {
+        "on": 13194140581888,
+        "off": 17180000256,
+        "count": 0,
+        "minimum": null,
+        "candidates": 32768
+      },
+      {
+        "on": 69206016,
+        "off": 17738483630080,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 2621440,
+        "off": 268435456,
+        "count": 0,
+        "minimum": null,
+        "candidates": 131072
+      },
+      {
+        "on": 570425344,
+        "off": 35227590197248,
+        "count": 2,
+        "minimum": 571736064,
+        "candidates": 16384
+      },
+      {
+        "on": 17600775979008,
+        "off": 35097935872,
+        "count": 1,
+        "minimum": 22136261443584,
+        "candidates": 16384
+      },
+      {
+        "on": 34359738368,
+        "off": 33554432,
+        "count": 5,
+        "minimum": 34426847232,
+        "candidates": 262144
+      },
+      {
+        "on": 2097152,
+        "off": 2199024304128,
+        "count": 5,
+        "minimum": 270532608,
+        "candidates": 131072
+      },
+      {
+        "on": 137438953472,
+        "off": 134217728,
+        "count": 10,
+        "minimum": 137707388928,
+        "candidates": 262144
+      },
+      {
+        "on": 4398583382016,
+        "off": 52776558395392,
+        "count": 3,
+        "minimum": 4407174365184,
+        "candidates": 32768
+      },
+      {
+        "on": 8796095119360,
+        "off": 17180131328,
+        "count": 0,
+        "minimum": null,
+        "candidates": 65536
+      },
+      {
+        "on": 154619346944,
+        "off": 17627116208128,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      }
+    ]
+  },
+  "int_still20": {
+    "domain": {
+      "rule": "B2en3-an6n8/S2345a",
+      "period": 1,
+      "displacement": [
+        0,
+        0
+      ],
+      "statorless": false,
+      "initial": [
+        "........",
+        ".?????..",
+        ".?????..",
+        ".?????..",
+        ".?????..",
+        "........",
+        "......##",
+        "......##"
+      ]
+    },
+    "pins": [
+      {
+        "on": 34393296896,
+        "off": 137438955520,
+        "count": 16,
+        "minimum": 13889101285408509952,
+        "candidates": 32768
+      },
+      {
+        "on": 33554432,
+        "off": 17179875328,
+        "count": 97,
+        "minimum": 13889101250844557312,
+        "candidates": 65536
+      },
+      {
+        "on": 34865664,
+        "off": 8192,
+        "count": 43,
+        "minimum": 13889101250914686464,
+        "candidates": 32768
+      },
+      {
+        "on": 268435968,
+        "off": 1054720,
+        "count": 24,
+        "minimum": 13889101251214050816,
+        "candidates": 32768
+      },
+      {
+        "on": 34896609280,
+        "off": 8724414976,
+        "count": 8,
+        "minimum": 13889101302957342720,
+        "candidates": 16384
+      },
+      {
+        "on": 337649664,
+        "off": 68720001024,
+        "count": 65,
+        "minimum": 13889101251149701120,
+        "candidates": 16384
+      },
+      {
+        "on": 34359738368,
+        "off": 154618822656,
+        "count": 130,
+        "minimum": 13889101285371674624,
+        "candidates": 131072
+      },
+      {
+        "on": 17179869184,
+        "off": 0,
+        "count": 504,
+        "minimum": 13889101268091142144,
+        "candidates": 524288
+      },
+      {
+        "on": 69207552,
+        "off": 131072,
+        "count": 74,
+        "minimum": 13889101250880615936,
+        "candidates": 32768
+      },
+      {
+        "on": 42950722048,
+        "off": 68719484928,
+        "count": 0,
+        "minimum": null,
+        "candidates": 16384
+      },
+      {
+        "on": 146028888064,
+        "off": 85899345920,
+        "count": 0,
+        "minimum": null,
+        "candidates": 65536
+      },
+      {
+        "on": 26306682880,
+        "off": 524288,
+        "count": 10,
+        "minimum": 13889101277420598784,
+        "candidates": 32768
+      },
+      {
+        "on": 17214603264,
+        "off": 206158432256,
+        "count": 50,
+        "minimum": 13889101268092596224,
+        "candidates": 8192
+      },
+      {
+        "on": 131072,
+        "off": 60129808384,
+        "count": 16,
+        "minimum": 13889101250810742272,
+        "candidates": 16384
+      },
+      {
+        "on": 2048,
+        "off": 0,
+        "count": 212,
+        "minimum": 13889101250810874880,
+        "candidates": 524288
+      },
+      {
+        "on": 34603008,
+        "off": 0,
+        "count": 385,
+        "minimum": 13889101250845619200,
+        "candidates": 262144
+      },
+      {
+        "on": 8858501632,
+        "off": 536870912,
+        "count": 15,
+        "minimum": 13889101276919236096,
+        "candidates": 32768
+      },
+      {
+        "on": 2097152,
+        "off": 137438953472,
+        "count": 678,
+        "minimum": 13889101250812719104,
+        "candidates": 262144
+      },
+      {
+        "on": 303304704,
+        "off": 34359746560,
+        "count": 32,
+        "minimum": 13889101251116142592,
+        "candidates": 8192
+      },
+      {
+        "on": 134218752,
+        "off": 51539739136,
+        "count": 7,
+        "minimum": 13889101250945614848,
+        "candidates": 16384
+      },
+      {
+        "on": 0,
+        "off": 838868992,
+        "count": 162,
+        "minimum": 13889101250810609664,
+        "candidates": 65536
+      },
+      {
+        "on": 336592896,
+        "off": 33558528,
+        "count": 61,
+        "minimum": 13889101251149692928,
+        "candidates": 32768
+      },
+      {
+        "on": 134610944,
+        "off": 8623489024,
+        "count": 106,
+        "minimum": 13889101250945745408,
+        "candidates": 32768
+      },
+      {
+        "on": 0,
+        "off": 262144,
+        "count": 355,
+        "minimum": 13889101250810609664,
+        "candidates": 524288
+      },
+      {
+        "on": 1536,
+        "off": 0,
+        "count": 244,
+        "minimum": 13889101250810742272,
+        "candidates": 262144
+      },
+      {
+        "on": 137438953472,
+        "off": 673188864,
+        "count": 0,
+        "minimum": null,
+        "candidates": 16384
+      },
+      {
+        "on": 77511270400,
+        "off": 131072,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 1024,
+        "off": 17448304640,
+        "count": 123,
+        "minimum": 13889101250810742272,
+        "candidates": 131072
+      },
+      {
+        "on": 0,
+        "off": 2097152,
+        "count": 446,
+        "minimum": 13889101250810609664,
+        "candidates": 524288
+      },
+      {
+        "on": 67110912,
+        "off": 512,
+        "count": 124,
+        "minimum": 13889101250878114816,
+        "candidates": 131072
+      },
+      {
+        "on": 17179870208,
+        "off": 0,
+        "count": 217,
+        "minimum": 13889101268091929600,
+        "candidates": 262144
+      },
+      {
+        "on": 103079743488,
+        "off": 154618822656,
+        "count": 0,
+        "minimum": null,
+        "candidates": 16384
+      },
+      {
+        "on": 2101248,
+        "off": 268435456,
+        "count": 214,
+        "minimum": 13889101250812719104,
+        "candidates": 131072
+      },
+      {
+        "on": 134217728,
+        "off": 0,
+        "count": 375,
+        "minimum": 13889101250945613824,
+        "candidates": 524288
+      },
+      {
+        "on": 8589938688,
+        "off": 134219776,
+        "count": 103,
+        "minimum": 13889101259502530560,
+        "candidates": 65536
+      },
+      {
+        "on": 1056768,
+        "off": 206963867648,
+        "count": 76,
+        "minimum": 13889101250811670528,
+        "candidates": 8192
+      },
+      {
+        "on": 1180160,
+        "off": 8589938688,
+        "count": 44,
+        "minimum": 13889101250813896192,
+        "candidates": 32768
+      },
+      {
+        "on": 154618825216,
+        "off": 8192,
+        "count": 0,
+        "minimum": null,
+        "candidates": 32768
+      },
+      {
+        "on": 603986432,
+        "off": 135266304,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 33554432,
+        "off": 138244784128,
+        "count": 94,
+        "minimum": 13889101250844557312,
+        "candidates": 32768
+      },
+      {
+        "on": 4096,
+        "off": 139776,
+        "count": 112,
+        "minimum": 13889101250811140096,
+        "candidates": 65536
+      },
+      {
+        "on": 17179869184,
+        "off": 34078720,
+        "count": 208,
+        "minimum": 13889101268191805440,
+        "candidates": 131072
+      },
+      {
+        "on": 268836864,
+        "off": 102760448,
+        "count": 6,
+        "minimum": 13889101251617370624,
+        "candidates": 8192
+      },
+      {
+        "on": 33554432,
+        "off": 0,
+        "count": 472,
+        "minimum": 13889101250844557312,
+        "candidates": 524288
+      },
+      {
+        "on": 137363456,
+        "off": 4096,
+        "count": 82,
+        "minimum": 13889101250948505600,
+        "candidates": 65536
+      },
+      {
+        "on": 137438965760,
+        "off": 403046400,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 17179869184,
+        "off": 34359738368,
+        "count": 389,
+        "minimum": 13889101268091142144,
+        "candidates": 262144
+      },
+      {
+        "on": 0,
+        "off": 154890413056,
+        "count": 45,
+        "minimum": 13889101250810609664,
+        "candidates": 8192
+      },
+      {
+        "on": 67108864,
+        "off": 1573376,
+        "count": 63,
+        "minimum": 13889101250878111744,
+        "candidates": 65536
+      },
+      {
+        "on": 68157440,
+        "off": 262144,
+        "count": 197,
+        "minimum": 13889101250912458752,
+        "candidates": 131072
+      },
+      {
+        "on": 872677376,
+        "off": 0,
+        "count": 124,
+        "minimum": 13889101251684466688,
+        "candidates": 65536
+      },
+      {
+        "on": 2048,
+        "off": 17246978048,
+        "count": 55,
+        "minimum": 13889101250810874880,
+        "candidates": 131072
+      },
+      {
+        "on": 536870912,
+        "off": 8657043456,
+        "count": 84,
+        "minimum": 13889101251350626304,
+        "candidates": 131072
+      },
+      {
+        "on": 51539607552,
+        "off": 2099200,
+        "count": 30,
+        "minimum": 13889101302417326080,
+        "candidates": 65536
+      },
+      {
+        "on": 671100928,
+        "off": 1050112,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 2097152,
+        "off": 1441792,
+        "count": 10,
+        "minimum": 13889101250812719104,
+        "candidates": 65536
+      },
+      {
+        "on": 34361181184,
+        "off": 0,
+        "count": 40,
+        "minimum": 13889101285375218688,
+        "candidates": 32768
+      },
+      {
+        "on": 136314880,
+        "off": 180389806080,
+        "count": 4,
+        "minimum": 13889101250947724288,
+        "candidates": 8192
+      },
+      {
+        "on": 8724160512,
+        "off": 34361838592,
+        "count": 3,
+        "minimum": 13889101259637010432,
+        "candidates": 8192
+      },
+      {
+        "on": 1024,
+        "off": 8192,
+        "count": 317,
+        "minimum": 13889101250810742272,
+        "candidates": 262144
+      },
+      {
+        "on": 0,
+        "off": 17179872768,
+        "count": 225,
+        "minimum": 13889101250810609664,
+        "candidates": 65536
+      },
+      {
+        "on": 34080256,
+        "off": 17181179904,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 137506068992,
+        "off": 1048576,
+        "count": 0,
+        "minimum": null,
+        "candidates": 16384
+      },
+      {
+        "on": 120797004288,
+        "off": 262144,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 17179877376,
+        "off": 2228224,
+        "count": 27,
+        "minimum": 13889101268092465152,
+        "candidates": 65536
+      },
+      {
+        "on": 2101248,
+        "off": 34427895808,
+        "count": 12,
+        "minimum": 13889101250812719104,
+        "candidates": 32768
+      },
+      {
+        "on": 154618822656,
+        "off": 34360788480,
+        "count": 0,
+        "minimum": null,
+        "candidates": 16384
+      },
+      {
+        "on": 34630270976,
+        "off": 8657043968,
+        "count": 23,
+        "minimum": 13889101285576146944,
+        "candidates": 16384
+      },
+      {
+        "on": 17179870208,
+        "off": 34078720,
+        "count": 106,
+        "minimum": 13889101268192199680,
+        "candidates": 65536
+      },
+      {
+        "on": 138012002304,
+        "off": 268435456,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 34607104,
+        "off": 268435456,
+        "count": 101,
+        "minimum": 13889101250845619200,
+        "candidates": 65536
+      },
+      {
+        "on": 35165058048,
+        "off": 131072,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 512,
+        "off": 2097152,
+        "count": 110,
+        "minimum": 13889101250810742272,
+        "candidates": 262144
+      },
+      {
+        "on": 8589934592,
+        "off": 137438966784,
+        "count": 65,
+        "minimum": 13889101259501207552,
+        "candidates": 32768
+      },
+      {
+        "on": 0,
+        "off": 68719607808,
+        "count": 594,
+        "minimum": 13889101250810609664,
+        "candidates": 262144
+      },
+      {
+        "on": 268435456,
+        "off": 0,
+        "count": 544,
+        "minimum": 13889101251080617984,
+        "candidates": 524288
+      },
+      {
+        "on": 189112780288,
+        "off": 524288,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 335546368,
+        "off": 51539870720,
+        "count": 6,
+        "minimum": 13889101251181414400,
+        "candidates": 8192
+      },
+      {
+        "on": 33685504,
+        "off": 0,
+        "count": 183,
+        "minimum": 13889101250844557312,
+        "candidates": 262144
+      },
+      {
+        "on": 131072,
+        "off": 33556480,
+        "count": 301,
+        "minimum": 13889101250810742272,
+        "candidates": 131072
+      },
+      {
+        "on": 536870912,
+        "off": 77309415424,
+        "count": 152,
+        "minimum": 13889101251350626304,
+        "candidates": 65536
+      },
+      {
+        "on": 17515413504,
+        "off": 34393423872,
+        "count": 35,
+        "minimum": 13889101268460765184,
+        "candidates": 16384
+      },
+      {
+        "on": 512,
+        "off": 34493956096,
+        "count": 235,
+        "minimum": 13889101250810742272,
+        "candidates": 131072
+      },
+      {
+        "on": 68853694464,
+        "off": 137440133120,
+        "count": 0,
+        "minimum": null,
+        "candidates": 32768
+      },
+      {
+        "on": 33554432,
+        "off": 2048,
+        "count": 377,
+        "minimum": 13889101250844557312,
+        "candidates": 262144
+      },
+      {
+        "on": 512,
+        "off": 137440002048,
+        "count": 58,
+        "minimum": 13889101250810742272,
+        "candidates": 131072
+      },
+      {
+        "on": 9194438656,
+        "off": 33559552,
+        "count": 3,
+        "minimum": 13889101277188327424,
+        "candidates": 8192
+      },
+      {
+        "on": 8623751168,
+        "off": 17783848960,
+        "count": 0,
+        "minimum": null,
+        "candidates": 16384
+      },
+      {
+        "on": 137438953472,
+        "off": 67108864,
+        "count": 0,
+        "minimum": null,
+        "candidates": 262144
+      },
+      {
+        "on": 34360001024,
+        "off": 17179869184,
+        "count": 32,
+        "minimum": 13889101285371938304,
+        "candidates": 65536
+      },
+      {
+        "on": 137439215616,
+        "off": 134226432,
+        "count": 0,
+        "minimum": null,
+        "candidates": 32768
+      },
+      {
+        "on": 131072,
+        "off": 536870912,
+        "count": 341,
+        "minimum": 13889101250810742272,
+        "candidates": 262144
+      },
+      {
+        "on": 8192,
+        "off": 335675392,
+        "count": 27,
+        "minimum": 13889101250811670528,
+        "candidates": 65536
+      },
+      {
+        "on": 0,
+        "off": 33554432,
+        "count": 652,
+        "minimum": 13889101250810609664,
+        "candidates": 524288
+      },
+      {
+        "on": 0,
+        "off": 4096,
+        "count": 618,
+        "minimum": 13889101250810609664,
+        "candidates": 524288
+      },
+      {
+        "on": 8192,
+        "off": 137472507904,
+        "count": 189,
+        "minimum": 13889101250811670528,
+        "candidates": 131072
+      },
+      {
+        "on": 8858371072,
+        "off": 171798691840,
+        "count": 75,
+        "minimum": 13889101259773052416,
+        "candidates": 32768
+      },
+      {
+        "on": 536875008,
+        "off": 146163105792,
+        "count": 85,
+        "minimum": 13889101251350630400,
+        "candidates": 32768
+      },
+      {
+        "on": 8192,
+        "off": 137438953472,
+        "count": 332,
+        "minimum": 13889101250811670528,
+        "candidates": 262144
+      },
+      {
+        "on": 154618822656,
+        "off": 270664192,
+        "count": 0,
+        "minimum": null,
+        "candidates": 16384
+      },
+      {
+        "on": 134218752,
+        "off": 137472518144,
+        "count": 77,
+        "minimum": 13889101250945614848,
+        "candidates": 16384
+      },
+      {
+        "on": 42950723584,
+        "off": 131584,
+        "count": 1,
+        "minimum": 13889101293998315520,
+        "candidates": 16384
+      },
+      {
+        "on": 33554432,
+        "off": 671088640,
+        "count": 236,
+        "minimum": 13889101250844557312,
+        "candidates": 131072
+      },
+      {
+        "on": 42950721536,
+        "off": 2097152,
+        "count": 0,
+        "minimum": null,
+        "candidates": 65536
+      },
+      {
+        "on": 2099200,
+        "off": 262144,
+        "count": 41,
+        "minimum": 13889101250813761536,
+        "candidates": 131072
+      },
+      {
+        "on": 137438953472,
+        "off": 0,
+        "count": 0,
+        "minimum": null,
+        "candidates": 524288
+      },
+      {
+        "on": 536870912,
+        "off": 17179869184,
+        "count": 189,
+        "minimum": 13889101251350626304,
+        "candidates": 262144
+      },
+      {
+        "on": 34360786944,
+        "off": 33816576,
+        "count": 52,
+        "minimum": 13889101285373247488,
+        "candidates": 65536
+      },
+      {
+        "on": 134217728,
+        "off": 34359738368,
+        "count": 176,
+        "minimum": 13889101250945613824,
+        "candidates": 262144
+      },
+      {
+        "on": 8192,
+        "off": 512,
+        "count": 215,
+        "minimum": 13889101250811670528,
+        "candidates": 262144
+      },
+      {
+        "on": 0,
+        "off": 134217728,
+        "count": 749,
+        "minimum": 13889101250810609664,
+        "candidates": 524288
+      },
+      {
+        "on": 0,
+        "off": 8590458880,
+        "count": 588,
+        "minimum": 13889101250810609664,
+        "candidates": 262144
+      },
+      {
+        "on": 137707389952,
+        "off": 17179875840,
+        "count": 0,
+        "minimum": null,
+        "candidates": 8192
+      },
+      {
+        "on": 537403392,
+        "off": 0,
+        "count": 0,
+        "minimum": null,
+        "candidates": 131072
+      },
+      {
+        "on": 1048576,
+        "off": 68753039360,
+        "count": 320,
+        "minimum": 13889101250811664384,
+        "candidates": 65536
+      },
+      {
+        "on": 17448306688,
+        "off": 0,
+        "count": 35,
+        "minimum": 13889101268361152512,
+        "candidates": 131072
+      },
+      {
+        "on": 8659271680,
+        "off": 33562624,
+        "count": 39,
+        "minimum": 13889101276651065344,
+        "candidates": 16384
+      },
+      {
+        "on": 51539611648,
+        "off": 67109376,
+        "count": 11,
+        "minimum": 13889101302486011904,
+        "candidates": 32768
+      },
+      {
+        "on": 270336,
+        "off": 69290951680,
+        "count": 7,
+        "minimum": 13889101250813112832,
+        "candidates": 8192
+      },
+      {
+        "on": 10240,
+        "off": 1048576,
+        "count": 0,
+        "minimum": null,
+        "candidates": 131072
+      },
+      {
+        "on": 2228224,
+        "off": 137607774208,
+        "count": 13,
+        "minimum": 13889101250812851712,
+        "candidates": 16384
+      },
+      {
+        "on": 68753031168,
+        "off": 137101312,
+        "count": 0,
+        "minimum": null,
+        "candidates": 16384
+      },
+      {
+        "on": 134217728,
+        "off": 131072,
+        "count": 204,
+        "minimum": 13889101250945613824,
+        "candidates": 262144
+      },
+      {
+        "on": 8192,
+        "off": 8589938688,
+        "count": 91,
+        "minimum": 13889101250813763584,
+        "candidates": 131072
+      },
+      {
+        "on": 536870912,
+        "off": 524288,
+        "count": 300,
+        "minimum": 13889101251350626304,
+        "candidates": 262144
+      },
+      {
+        "on": 17181966336,
+        "off": 206158431232,
+        "count": 162,
+        "minimum": 13889101268094554112,
+        "candidates": 32768
+      },
+      {
+        "on": 34359746560,
+        "off": 67109888,
+        "count": 12,
+        "minimum": 13889101285574062080,
+        "candidates": 65536
+      },
+      {
+        "on": 603981824,
+        "off": 68855922688,
+        "count": 4,
+        "minimum": 13889101260308088832,
+        "candidates": 8192
+      }
+    ]
+  }
+}

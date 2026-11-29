@@ -1,14 +1,16 @@
 # 生命游戏结构搜索选型建议
 
+v0.2.0 发布后重新测了飞船、非标规则单模板和 128 模板批处理，加入了同候选的多线程 lifealg，以及 rlifesrc 全枚举后复用解集的对照。下表中的时间均为墙钟。[同任务选型实测、全部模板及复现方法](bench/guide_v020/README.md)
+
 ## 按任务选搜索器
 
 下表针对需要**完整计数和最小初态**的有界搜索。先看规则和搜索域能否复用，再看下一份模板何时得到。举例所用的无定子 P2 是 `B2en3-an6n8/S2345a` 的 20 自由格域，正交 c/6 是 `B2cin3aijy6c/S02-in3i` 的 15 自由格域。硬件为 Zynq-7020、Ryzen 7 8745H 单线程和 RTX 4060 Laptop。
 
 | 要做的事 | 优先选择 | 同任务实测 |
 |---|---|---|
-| 在板上直接查一份静物或原地 P2 模板，至多 20 个自由格 | `transfer.orbit_pipe --ternary`，连续任务尽量复用规则 | 规则常驻、模板已准备时，无定子 P2 的四路三值 PL 用 **42.2 µs**，最快已测 CUDA 用 51.8 µs。换规则的成本另计。[三值搜索](transfer/ORBIT_TERNARY.md) |
+| 查一份静物或原地 P2 模板，至多 20 个自由格 | 板上用 `transfer.orbit_pipe --ternary`，连续任务尽量复用规则。桌面接收新模板时优先试 CUDA | 规则常驻时，20 自由格无定子 P2 的准备好模板为 PL **41.83 µs**、三值 CUDA 53.10 µs；每次从解析好的模板重新准备并搜索为 CUDA **59.90 µs**、PL 292.38 µs。换规则与设备启动另计。[三值搜索](transfer/ORBIT_TERNARY.md) |
 | 同域内逐次改变钉死格，每次要等答案再提交下一份 | **正交 c/6 验证域选 Zynq 的板上索引；无定子 P2 验证域有桌面可用时选 Ryzen 符号索引** | 128 次请求含一次建表。c/6 为 **PL 2.695 ms**、CUDA 3.690 ms、Ryzen 5.182 ms；无定子 P2 为 **Ryzen 1.236 ms**、PL 3.047 ms、CUDA 3.950 ms。PL 使用 156.25 MHz，各平台取本次已测的最快路径。[板上实测](transfer/ORBIT_RESIDENT.md) · [桌面对照](transfer/results/resident_summary.json) |
-| 128 份模板可以一起提交，索引已建好 | 用 `index.batch(128)`；无定子 P2 示例选 **Ryzen**，解集较大的静物示例选 **CUDA** | 20 自由格无定子 P2 为 Ryzen **9.7 µs**、CUDA 24.8 µs、板端 DMA 81.0 µs；同规则 1,124 解静物域为 CUDA **25.0 µs**、Ryzen 91.3 µs、板端 DMA 201.0 µs。此组使用 142.857 MHz DMA 位流。[批量接口与数据](transfer/ORBIT_CUBES.md) |
+| 同时来 128 份不同模板 | 只查一批且需要建表，两例都选 **Ryzen**。反复使用索引时，56 解 P2 可直接在 CPU 过滤见证；1,124 解静物优先 **CUDA** | 从建表到首批结束，项目 Ryzen 两例为 **0.808、1.673 ms**。复用时，P2 的项目 Ryzen 为 9.70 µs，rlifesrc 枚举后用 Rust 过滤为 **4.29 µs**；静物的项目 CUDA 为 **26.30 µs**，项目 Ryzen 为 127.90 µs。板上用 `index.batch(128)` 复用 DMA 缓冲。[128 个新模板的对照](bench/guide_v020/README.md) |
 | 单次搜索原地 P3–P6 或每轴至多移动一格的飞船 | 板上用 `transfer.orbit_pipe` 的六代流水线；反复更换同域模板时可转用板上索引 | 适用边长 1–8 的矩形及无限死背景上的非 B0 各向同性二态 Moore 规则。更大框且区域可独立演化时可用 `--factor`。已知 c/6 示例验证六代平移一格，灰船内部结构需要另外指定。[规则、位移和示例](transfer/ORBIT_PIPE.md) |
 
 **在板上建表**可从项目根目录运行下列命令。快照中的示例有 15 个自由格，预期得到 28 个无定子 P2 初态，最小位图为 33816576。命令行需要显式写 `--builder capture`；通过 Python 长期复用时，`compiler_session()` 默认选择板上建表，一次 `build(domain)` 后可多次调用 `index.query(pins)`。
@@ -33,7 +35,7 @@ python3 -m transfer.orbit_cubes examples/int_statorless_split.json --builder cap
 
 | 要搜什么 | 优先选择 | 实测依据 |
 |---|---|---|
-| 反复搜四代对角飞船，只取命中数与编号和 | **PYNQ FPGA，保持位流常驻** | 密集域 **103.89 µs** 对 CUDA 145.00 µs。五活格域 **13.27 µs** 对 24.50 µs。两端使用相同反射剪枝 |
+| 反复搜四代对角飞船，只取命中数与编号和 | **5×4 密集域选常驻 PL；5×5 五活格可就近用 PL 或八线程 lifealg；5×5 全密集域优先 CUDA** | v0.2.0 同候选实测：5×4 的 PL **23.25 µs**、CUDA 33.90 µs、lifealg 107.60 µs；五活格的 PL **6.23 µs**、lifealg **6.20 µs**，PL 跨进程更稳定。5×5 全密集域由 CUDA **715.5 µs** 先于 PL 801.9 µs 完成。[多工具对照](bench/guide_v020/README.md) |
 | 5×5 全域中搜索 256 代闪烁器前驱 | **PYNQ FPGA 的八向消重引擎** | 同样启用八向剪枝，FPGA **32.84 ms**、CUDA 64.31 ms、Ryzen 494.04 ms。仅逐号搜索时，CUDA **147.53 ms**、FPGA 248.38 ms |
 | 从空白框盲搜无定子 P2 | **Ryzen 的双相逐行搜索** | 8×8 的全部解为 Phoenix 1 两个相位。Ryzen **2.50 ms**、CUDA 21.92 ms、PYNQ ARM 79.28 ms。6×6 零解的查询也由 Ryzen 最早完成 |
 | 静物或普通 P2，只求总数，尺寸接近受测范围 | **CUDA 的逐行计数** | 8×8 静物 **4.82 ms** 对 Ryzen 41.37 ms。5×10 最小 P2 **10.46 ms** 对 12.38 ms，差距较小 |
@@ -42,8 +44,8 @@ python3 -m transfer.orbit_cubes examples/int_statorless_split.json --builder cap
 | 大量输入位、观察点之间相互独立 | **Ryzen，先做因果分解或组合计数** | 预备布局后一张模板约 **0.2 µs**，一批 256 张 **11.20 µs**，低于 CUDA 的 15.35 和 32.55 µs。若只能在板上运行，低延迟单模板可用 ARM 的预备接口 |
 | 人口、连通或对称等复合筛选，或通用 CUDA 工作区超限 | **Ryzen 原生精确搜索或 MiniSat** | 矩形内的静物和振荡器用原生逐行搜索。任意坐标的多时刻问题先运行因果分解和位板，必要时交给 MiniSat。MiniSat 也可独立核对完备性 |
 
-对一次性查询，按从启动到取得所需输出的时间选。复测中四代 FPGA 首次加载位流约 **4.75 秒**，所以板上已加载相应位流时最能发挥优势。CUDA 的子进程也有上下文初始化开销。短模板只提交一次时，先用 Ryzen；持续处理同类任务时再复用 CUDA 扫描器或预备计划。五活格查询若取完整统计字典，CUDA **23.10 µs**、FPGA 42.10 µs。大量见证的读回、排序或回放应按实际输出量单独计时。
+对一次性查询，按从启动到取得所需输出的时间选。v0.2.0 四代 PL 首轮加载位流并打开会话用了 **5.14 秒**。CUDA 首轮打开用了 140 ms，5×5 五活格候选表另需 209 ms。只有在相应位流、设备和候选表可复用时，才适用表中的热查询延迟。大量见证的读回、排序或回放应按实际输出量单独计时。
 
-在这批搜索中，Golly QuickLife、HashLife、lifelib 和 lifealg 可作独立演化对照。四代密集搜索给它们也加了反射剪枝，最快的 Windows lifealg 用 **0.557 ms**，仍高于专用 FPGA 和 CUDA。LLS 与 MiniSat 适合用独立约束编码复核边界、周期和完整解集。[第三方工具的逐项记录](bench/accelerators/retest/RESULTS.md)
+Golly QuickLife、HashLife、lifelib 和 lifealg 可作独立演化对照。LLS 与 MiniSat 可用独立约束编码复核边界、周期和完整解集。v0.2.0 的 LLS + PicoSAT 分别在 1.402 s、2.630 s 内列出上述两个飞船域的全部初态并确认搜索耗尽。[第三方实测和原始见证](bench/guide_v020/README.md)
 
 板上专用搜索从 [PYNQ Notebook](LifeSearch.ipynb) 进入。桌面用 `python -m desktop.search`，通过 `--backend ryzen` 或 `--backend cuda` 选择，同一份查询 JSON 可以两边复跑。[命令、构建和参数范围](desktop/README.md)
